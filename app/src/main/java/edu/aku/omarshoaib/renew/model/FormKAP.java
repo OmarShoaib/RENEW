@@ -104,7 +104,7 @@ public class FormKAP extends FormBaseModel {
         return sB1;
     }
 
-    public void setSB1(SB1 sB1){
+    public void setSB1(SB1 sB1) {
         this.sB1 = sB1;
     }
 
@@ -112,7 +112,7 @@ public class FormKAP extends FormBaseModel {
         return sB2;
     }
 
-    public void setSB2(SB2 sB2){
+    public void setSB2(SB2 sB2) {
         this.sB2 = sB2;
     }
 
@@ -120,7 +120,7 @@ public class FormKAP extends FormBaseModel {
         return sB3;
     }
 
-    public void setSB3(SB3 sB3){
+    public void setSB3(SB3 sB3) {
         this.sB3 = sB3;
     }
 
@@ -128,7 +128,7 @@ public class FormKAP extends FormBaseModel {
         return sB4;
     }
 
-    public void setSB4(SB4 sB4){
+    public void setSB4(SB4 sB4) {
         this.sB4 = sB4;
     }
 
@@ -136,7 +136,7 @@ public class FormKAP extends FormBaseModel {
         return sC;
     }
 
-    public void setSC(SC sC){
+    public void setSC(SC sC) {
         this.sC = sC;
     }
 
@@ -144,7 +144,7 @@ public class FormKAP extends FormBaseModel {
         return sD;
     }
 
-    public void setSD(SD sD){
+    public void setSD(SD sD) {
         this.sD = sD;
     }
 
@@ -152,7 +152,7 @@ public class FormKAP extends FormBaseModel {
         return sE1;
     }
 
-    public void setSE1(SE1 sE1){
+    public void setSE1(SE1 sE1) {
         this.sE1 = sE1;
     }
 
@@ -160,7 +160,7 @@ public class FormKAP extends FormBaseModel {
         return sE2;
     }
 
-    public void setSE2(SE2 sE2){
+    public void setSE2(SE2 sE2) {
         this.sE2 = sE2;
     }
 
@@ -336,7 +336,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setA106(String a106) {
             this.a106 = a106;
-            if(!a106.equals("1")) {
+            if (!a106.equals("1")) {
                 setA107(_EMPTY_);
                 setA108(_EMPTY_);
                 setA113(_EMPTY_);
@@ -712,6 +712,7 @@ public class FormKAP extends FormBaseModel {
         public void setA210(String a210) {
             this.a210 = a210;
             setA21096x(a210.equals("96") ? this.a21096x : _EMPTY_);
+            setA211(a210.equals("5") ? _EMPTY_ : this.a211);
             notifyPropertyChanged(BR.a210);
         }
 
@@ -783,7 +784,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setA21304(String a21304) {
             this.a21304 = a21304;
-            if(a21304.equals("4")) {
+            if (a21304.equals("4")) {
                 setA21301(_EMPTY_);
                 setA21302(_EMPTY_);
                 setA21303(_EMPTY_);
@@ -1315,8 +1316,7 @@ public class FormKAP extends FormBaseModel {
             if (a301m.equals("98")) {
                 setA301d("98");
                 setA302(_EMPTY_);
-            }
-            else setAgeA302();
+            } else setAgeA302();
             notifyPropertyChanged(BR.a301m);
         }
 
@@ -1330,8 +1330,7 @@ public class FormKAP extends FormBaseModel {
             if (a301y.equals("9998")) {
                 setA301m("98");
                 setA302(_EMPTY_);
-            }
-            else setAgeA302();
+            } else setAgeA302();
             notifyPropertyChanged(BR.a301y);
         }
 
@@ -1401,7 +1400,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setA305(String a305) {
             this.a305 = a305;
-            if(!a305.equals("1")) {
+            if (!a305.equals("1")) {
                 setA306(_EMPTY_);
                 setA307(_EMPTY_);
             }
@@ -1516,7 +1515,8 @@ public class FormKAP extends FormBaseModel {
 
         public static class DataConverter extends AppDatabase.BaseConverter<SB1> {
             public DataConverter() {
-                super(new TypeToken<SB1>() {}.getType());
+                super(new TypeToken<SB1>() {
+                }.getType());
             }
         }
 
@@ -1548,7 +1548,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB102(String b102) {
             this.b102 = b102;
-            if(!b102.equals("1")) {
+            if (!b102.equals("1")) {
                 setB102a01(_EMPTY_);
                 setB102a02(_EMPTY_);
                 setB102a03(_EMPTY_);
@@ -1625,6 +1625,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB104(String b104) {
             this.b104 = b104;
+            setB105(b104.equals("1") ? this.b105 : _EMPTY_);
             notifyPropertyChanged(BR.b104);
         }
 
@@ -1750,7 +1751,8 @@ public class FormKAP extends FormBaseModel {
 
         public static class DataConverter extends AppDatabase.BaseConverter<SB2> {
             public DataConverter() {
-                super(new TypeToken<SB2>() {}.getType());
+                super(new TypeToken<SB2>() {
+                }.getType());
             }
         }
 
@@ -1822,7 +1824,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB206(String b206) {
             this.b206 = b206;
-            if(!b206.equals("1")) {
+            if (!b206.equals("1")) {
                 setB206a01(_EMPTY_);
                 setB206a02(_EMPTY_);
                 setB206a96(_EMPTY_);
@@ -1906,9 +1908,8 @@ public class FormKAP extends FormBaseModel {
 
     /**
      * B3. HEAT EMERGENCY AWARENESS AND TREATMENT (HEAT)
-
      */
-    public static class SB3 extends BaseObservable {
+    /*public static class SB3 extends BaseObservable {
         private String b301 = _EMPTY_;
         private String b302 = _EMPTY_;
         private String b303 = _EMPTY_;
@@ -1960,11 +1961,862 @@ public class FormKAP extends FormBaseModel {
             notifyPropertyChanged(BR.b303);
         }
 
+    }*/
+
+    public static class SB3 extends BaseObservable {
+        private String b301 = _EMPTY_;
+        private String b302 = _EMPTY_;
+        private String b303 = _EMPTY_;
+        private String b30401 = _EMPTY_;
+        private String b30402 = _EMPTY_;
+        private String b30403 = _EMPTY_;
+        private String b30404 = _EMPTY_;
+        private String b30405 = _EMPTY_;
+        private String b30406 = _EMPTY_;
+        private String b30407 = _EMPTY_;
+        private String b30408 = _EMPTY_;
+        private String b30409 = _EMPTY_;
+        private String b30410 = _EMPTY_;
+        private String b30411 = _EMPTY_;
+        private String b30497 = _EMPTY_;
+        private String b30496 = _EMPTY_;
+        private String b30496x = _EMPTY_;
+        private String b30501 = _EMPTY_;
+        private String b30502 = _EMPTY_;
+        private String b30503 = _EMPTY_;
+        private String b30504 = _EMPTY_;
+        private String b30505 = _EMPTY_;
+        private String b30506 = _EMPTY_;
+        private String b30507 = _EMPTY_;
+        private String b30508 = _EMPTY_;
+        private String b30509 = _EMPTY_;
+        private String b30510 = _EMPTY_;
+        private String b30596 = _EMPTY_;
+        private String b30596x = _EMPTY_;
+        private String b306 = _EMPTY_;
+        private String b307 = _EMPTY_;
+        private String b308p1 = _EMPTY_;
+        private String b308p2 = _EMPTY_;
+        private String b308p3 = _EMPTY_;
+        private String b30901 = _EMPTY_;
+        private String b30902 = _EMPTY_;
+        private String b30903 = _EMPTY_;
+        private String b30904 = _EMPTY_;
+        private String b30905 = _EMPTY_;
+        private String b30906 = _EMPTY_;
+        private String b30907 = _EMPTY_;
+        private String b30908 = _EMPTY_;
+        private String b30909 = _EMPTY_;
+        private String b30910 = _EMPTY_;
+        private String b30998 = _EMPTY_;
+        private String b30996 = _EMPTY_;
+        private String b30996x = _EMPTY_;
+        private String b310 = _EMPTY_;
+        private String b301b = _EMPTY_;
+        private String b302b = _EMPTY_;
+        private String b303b = _EMPTY_;
+        private String b304b01 = _EMPTY_;
+        private String b304b02 = _EMPTY_;
+        private String b304b03 = _EMPTY_;
+        private String b304b04 = _EMPTY_;
+        private String b304b05 = _EMPTY_;
+        private String b304b06 = _EMPTY_;
+        private String b304b07 = _EMPTY_;
+        private String b304b08 = _EMPTY_;
+        private String b304b09 = _EMPTY_;
+        private String b304b10 = _EMPTY_;
+        private String b304b96 = _EMPTY_;
+        private String b304b96x = _EMPTY_;
+        private String b305b = _EMPTY_;
+        private String b306b = _EMPTY_;
+        private String b306b96x = _EMPTY_;
+        private String b301c = _EMPTY_;
+        private String b302c = _EMPTY_;
+        private String b303c = _EMPTY_;
+        private String b303c96x = _EMPTY_;
+        private String b304c = _EMPTY_;
+
+        public static class DataConverter extends AppDatabase.BaseConverter<SB3> {
+            public DataConverter() {
+                super(new TypeToken<SB3>() {
+                }.getType());
+            }
+        }
+
+        // Save section object as json object in db
+        public static int saveData(SB3 data) {
+            MainApp.formKAP.setSB3(data);
+            return AppDatabase.getDBInstance().formKAPDao().update(MainApp.formKAP);
+        }
+
+        // Get section object by parsing json
+        public static SB3 getData() {
+            return MainApp.formKAP.getSB3();
+        }
+
+        @Bindable
+        public String getB301() {
+            return b301;
+        }
+
+        public void setB301(String b301) {
+            this.b301 = b301;
+            notifyPropertyChanged(BR.b301);
+        }
+
+        @Bindable
+        public String getB302() {
+            return b302;
+        }
+
+        public void setB302(String b302) {
+            this.b302 = b302;
+            notifyPropertyChanged(BR.b302);
+        }
+
+        @Bindable
+        public String getB303() {
+            return b303;
+        }
+
+        public void setB303(String b303) {
+            this.b303 = b303;
+            notifyPropertyChanged(BR.b303);
+        }
+
+        @Bindable
+        public String getB30401() {
+            return b30401;
+        }
+
+        public void setB30401(String b30401) {
+            this.b30401 = b30401;
+            notifyPropertyChanged(BR.b30401);
+        }
+
+        @Bindable
+        public String getB30402() {
+            return b30402;
+        }
+
+        public void setB30402(String b30402) {
+            this.b30402 = b30402;
+            notifyPropertyChanged(BR.b30402);
+        }
+
+        @Bindable
+        public String getB30403() {
+            return b30403;
+        }
+
+        public void setB30403(String b30403) {
+            this.b30403 = b30403;
+            notifyPropertyChanged(BR.b30403);
+        }
+
+        @Bindable
+        public String getB30404() {
+            return b30404;
+        }
+
+        public void setB30404(String b30404) {
+            this.b30404 = b30404;
+            notifyPropertyChanged(BR.b30404);
+        }
+
+        @Bindable
+        public String getB30405() {
+            return b30405;
+        }
+
+        public void setB30405(String b30405) {
+            this.b30405 = b30405;
+            notifyPropertyChanged(BR.b30405);
+        }
+
+        @Bindable
+        public String getB30406() {
+            return b30406;
+        }
+
+        public void setB30406(String b30406) {
+            this.b30406 = b30406;
+            notifyPropertyChanged(BR.b30406);
+        }
+
+        @Bindable
+        public String getB30407() {
+            return b30407;
+        }
+
+        public void setB30407(String b30407) {
+            this.b30407 = b30407;
+            notifyPropertyChanged(BR.b30407);
+        }
+
+        @Bindable
+        public String getB30408() {
+            return b30408;
+        }
+
+        public void setB30408(String b30408) {
+            this.b30408 = b30408;
+            notifyPropertyChanged(BR.b30408);
+        }
+
+        @Bindable
+        public String getB30409() {
+            return b30409;
+        }
+
+        public void setB30409(String b30409) {
+            this.b30409 = b30409;
+            notifyPropertyChanged(BR.b30409);
+        }
+
+        @Bindable
+        public String getB30410() {
+            return b30410;
+        }
+
+        public void setB30410(String b30410) {
+            this.b30410 = b30410;
+            notifyPropertyChanged(BR.b30410);
+        }
+
+        @Bindable
+        public String getB30411() {
+            return b30411;
+        }
+
+        public void setB30411(String b30411) {
+            this.b30411 = b30411;
+            notifyPropertyChanged(BR.b30411);
+        }
+
+        @Bindable
+        public String getB30497() {
+            return b30497;
+        }
+
+        public void setB30497(String b30497) {
+            this.b30497 = b30497;
+            if (b30497.equals("97")) {
+                setB30401(_EMPTY_);
+                setB30402(_EMPTY_);
+                setB30403(_EMPTY_);
+                setB30404(_EMPTY_);
+                setB30405(_EMPTY_);
+                setB30406(_EMPTY_);
+                setB30407(_EMPTY_);
+                setB30408(_EMPTY_);
+                setB30409(_EMPTY_);
+                setB30410(_EMPTY_);
+                setB30411(_EMPTY_);
+                setB30496(_EMPTY_);
+            }
+            notifyPropertyChanged(BR.b30497);
+        }
+
+        @Bindable
+        public String getB30496() {
+            return b30496;
+        }
+
+        public void setB30496(String b30496) {
+            this.b30496 = b30496;
+            setB30496x(b30496.equals("96") ? this.b30496x : _EMPTY_);
+            notifyPropertyChanged(BR.b30496);
+        }
+
+        @Bindable
+        public String getB30496x() {
+            return b30496x;
+        }
+
+        public void setB30496x(String b30496x) {
+            this.b30496x = b30496x;
+            notifyPropertyChanged(BR.b30496x);
+        }
+
+        @Bindable
+        public String getB30501() {
+            return b30501;
+        }
+
+        public void setB30501(String b30501) {
+            this.b30501 = b30501;
+            notifyPropertyChanged(BR.b30501);
+        }
+
+        @Bindable
+        public String getB30502() {
+            return b30502;
+        }
+
+        public void setB30502(String b30502) {
+            this.b30502 = b30502;
+            notifyPropertyChanged(BR.b30502);
+        }
+
+        @Bindable
+        public String getB30503() {
+            return b30503;
+        }
+
+        public void setB30503(String b30503) {
+            this.b30503 = b30503;
+            notifyPropertyChanged(BR.b30503);
+        }
+
+        @Bindable
+        public String getB30504() {
+            return b30504;
+        }
+
+        public void setB30504(String b30504) {
+            this.b30504 = b30504;
+            notifyPropertyChanged(BR.b30504);
+        }
+
+        @Bindable
+        public String getB30505() {
+            return b30505;
+        }
+
+        public void setB30505(String b30505) {
+            this.b30505 = b30505;
+            notifyPropertyChanged(BR.b30505);
+        }
+
+        @Bindable
+        public String getB30506() {
+            return b30506;
+        }
+
+        public void setB30506(String b30506) {
+            this.b30506 = b30506;
+            notifyPropertyChanged(BR.b30506);
+        }
+
+        @Bindable
+        public String getB30507() {
+            return b30507;
+        }
+
+        public void setB30507(String b30507) {
+            this.b30507 = b30507;
+            notifyPropertyChanged(BR.b30507);
+        }
+
+        @Bindable
+        public String getB30508() {
+            return b30508;
+        }
+
+        public void setB30508(String b30508) {
+            this.b30508 = b30508;
+            notifyPropertyChanged(BR.b30508);
+        }
+
+        @Bindable
+        public String getB30509() {
+            return b30509;
+        }
+
+        public void setB30509(String b30509) {
+            this.b30509 = b30509;
+            notifyPropertyChanged(BR.b30509);
+        }
+
+        @Bindable
+        public String getB30510() {
+            return b30510;
+        }
+
+        public void setB30510(String b30510) {
+            this.b30510 = b30510;
+            notifyPropertyChanged(BR.b30510);
+        }
+
+        @Bindable
+        public String getB30596() {
+            return b30596;
+        }
+
+        public void setB30596(String b30596) {
+            this.b30596 = b30596;
+            setB30596x(b30596.equals("96") ? this.b30596x : _EMPTY_);
+            notifyPropertyChanged(BR.b30596);
+        }
+
+        @Bindable
+        public String getB30596x() {
+            return b30596x;
+        }
+
+        public void setB30596x(String b30596x) {
+            this.b30596x = b30596x;
+            notifyPropertyChanged(BR.b30596x);
+        }
+
+        @Bindable
+        public String getB306() {
+            return b306;
+        }
+
+        public void setB306(String b306) {
+            this.b306 = b306;
+            notifyPropertyChanged(BR.b306);
+        }
+
+        @Bindable
+        public String getB307() {
+            return b307;
+        }
+
+        public void setB307(String b307) {
+            this.b307 = b307;
+            notifyPropertyChanged(BR.b307);
+        }
+
+        @Bindable
+        public String getB308p1() {
+            return b308p1;
+        }
+
+        public void setB308p1(String b308p1) {
+            this.b308p1 = b308p1;
+            setB308p2( b308p1.equals(this.b308p2) ? _EMPTY_ : this.b308p2);
+            setB308p3( b308p1.equals(this.b308p3) ? _EMPTY_ : this.b308p3);
+            notifyPropertyChanged(BR.b308p1);
+        }
+
+        @Bindable
+        public String getB308p2() {
+            return b308p2;
+        }
+
+        public void setB308p2(String b308p2) {
+            this.b308p2 = b308p2;
+            setB308p3( b308p2.equals(this.b308p3) ? _EMPTY_ : this.b308p3);
+            notifyPropertyChanged(BR.b308p2);
+        }
+
+        @Bindable
+        public String getB308p3() {
+            return b308p3;
+        }
+
+        public void setB308p3(String b308p3) {
+            this.b308p3 = b308p3;
+            notifyPropertyChanged(BR.b308p3);
+        }
+
+        @Bindable
+        public String getB30901() {
+            return b30901;
+        }
+
+        public void setB30901(String b30901) {
+            this.b30901 = b30901;
+            notifyPropertyChanged(BR.b30901);
+        }
+
+        @Bindable
+        public String getB30902() {
+            return b30902;
+        }
+
+        public void setB30902(String b30902) {
+            this.b30902 = b30902;
+            notifyPropertyChanged(BR.b30902);
+        }
+
+        @Bindable
+        public String getB30903() {
+            return b30903;
+        }
+
+        public void setB30903(String b30903) {
+            this.b30903 = b30903;
+            notifyPropertyChanged(BR.b30903);
+        }
+
+        @Bindable
+        public String getB30904() {
+            return b30904;
+        }
+
+        public void setB30904(String b30904) {
+            this.b30904 = b30904;
+            notifyPropertyChanged(BR.b30904);
+        }
+
+        @Bindable
+        public String getB30905() {
+            return b30905;
+        }
+
+        public void setB30905(String b30905) {
+            this.b30905 = b30905;
+            notifyPropertyChanged(BR.b30905);
+        }
+
+        @Bindable
+        public String getB30906() {
+            return b30906;
+        }
+
+        public void setB30906(String b30906) {
+            this.b30906 = b30906;
+            notifyPropertyChanged(BR.b30906);
+        }
+
+        @Bindable
+        public String getB30907() {
+            return b30907;
+        }
+
+        public void setB30907(String b30907) {
+            this.b30907 = b30907;
+            notifyPropertyChanged(BR.b30907);
+        }
+
+        @Bindable
+        public String getB30908() {
+            return b30908;
+        }
+
+        public void setB30908(String b30908) {
+            this.b30908 = b30908;
+            notifyPropertyChanged(BR.b30908);
+        }
+
+        @Bindable
+        public String getB30909() {
+            return b30909;
+        }
+
+        public void setB30909(String b30909) {
+            this.b30909 = b30909;
+            notifyPropertyChanged(BR.b30909);
+        }
+
+        @Bindable
+        public String getB30910() {
+            return b30910;
+        }
+
+        public void setB30910(String b30910) {
+            this.b30910 = b30910;
+            notifyPropertyChanged(BR.b30910);
+        }
+
+        @Bindable
+        public String getB30998() {
+            return b30998;
+        }
+
+        public void setB30998(String b30998) {
+            this.b30998 = b30998;
+            if (b30998.equals("98")) {
+                setB30901(_EMPTY_);
+                setB30902(_EMPTY_);
+                setB30903(_EMPTY_);
+                setB30904(_EMPTY_);
+                setB30905(_EMPTY_);
+                setB30906(_EMPTY_);
+                setB30907(_EMPTY_);
+                setB30908(_EMPTY_);
+                setB30909(_EMPTY_);
+                setB30910(_EMPTY_);
+                setB30996(_EMPTY_);
+            }
+            notifyPropertyChanged(BR.b30998);
+        }
+
+        @Bindable
+        public String getB30996() {
+            return b30996;
+        }
+
+        public void setB30996(String b30996) {
+            this.b30996 = b30996;
+            setB30996x(b30996.equals("96") ? this.b30996x : _EMPTY_);
+            notifyPropertyChanged(BR.b30996);
+        }
+
+        @Bindable
+        public String getB30996x() {
+            return b30996x;
+        }
+
+        public void setB30996x(String b30996x) {
+            this.b30996x = b30996x;
+            notifyPropertyChanged(BR.b30996x);
+        }
+
+        @Bindable
+        public String getB310() {
+            return b310;
+        }
+
+        public void setB310(String b310) {
+            this.b310 = b310;
+            notifyPropertyChanged(BR.b310);
+        }
+
+        @Bindable
+        public String getB301b() {
+            return b301b;
+        }
+
+        public void setB301b(String b301b) {
+            this.b301b = b301b;
+            notifyPropertyChanged(BR.b301b);
+        }
+
+        @Bindable
+        public String getB302b() {
+            return b302b;
+        }
+
+        public void setB302b(String b302b) {
+            this.b302b = b302b;
+            notifyPropertyChanged(BR.b302b);
+        }
+
+        @Bindable
+        public String getB303b() {
+            return b303b;
+        }
+
+        public void setB303b(String b303b) {
+            this.b303b = b303b;
+            if(!b303b.equals("1")) {
+                setB304b01(_EMPTY_);
+                setB304b02(_EMPTY_);
+                setB304b03(_EMPTY_);
+                setB304b04(_EMPTY_);
+                setB304b05(_EMPTY_);
+                setB304b06(_EMPTY_);
+                setB304b07(_EMPTY_);
+                setB304b08(_EMPTY_);
+                setB304b09(_EMPTY_);
+                setB304b10(_EMPTY_);
+                setB304b96(_EMPTY_);
+            }
+            notifyPropertyChanged(BR.b303b);
+        }
+
+        @Bindable
+        public String getB304b01() {
+            return b304b01;
+        }
+
+        public void setB304b01(String b304b01) {
+            this.b304b01 = b304b01;
+            notifyPropertyChanged(BR.b304b01);
+        }
+
+        @Bindable
+        public String getB304b02() {
+            return b304b02;
+        }
+
+        public void setB304b02(String b304b02) {
+            this.b304b02 = b304b02;
+            notifyPropertyChanged(BR.b304b02);
+        }
+
+        @Bindable
+        public String getB304b03() {
+            return b304b03;
+        }
+
+        public void setB304b03(String b304b03) {
+            this.b304b03 = b304b03;
+            notifyPropertyChanged(BR.b304b03);
+        }
+
+        @Bindable
+        public String getB304b04() {
+            return b304b04;
+        }
+
+        public void setB304b04(String b304b04) {
+            this.b304b04 = b304b04;
+            notifyPropertyChanged(BR.b304b04);
+        }
+
+        @Bindable
+        public String getB304b05() {
+            return b304b05;
+        }
+
+        public void setB304b05(String b304b05) {
+            this.b304b05 = b304b05;
+            notifyPropertyChanged(BR.b304b05);
+        }
+
+        @Bindable
+        public String getB304b06() {
+            return b304b06;
+        }
+
+        public void setB304b06(String b304b06) {
+            this.b304b06 = b304b06;
+            notifyPropertyChanged(BR.b304b06);
+        }
+
+        @Bindable
+        public String getB304b07() {
+            return b304b07;
+        }
+
+        public void setB304b07(String b304b07) {
+            this.b304b07 = b304b07;
+            notifyPropertyChanged(BR.b304b07);
+        }
+
+        @Bindable
+        public String getB304b08() {
+            return b304b08;
+        }
+
+        public void setB304b08(String b304b08) {
+            this.b304b08 = b304b08;
+            notifyPropertyChanged(BR.b304b08);
+        }
+
+        @Bindable
+        public String getB304b09() {
+            return b304b09;
+        }
+
+        public void setB304b09(String b304b09) {
+            this.b304b09 = b304b09;
+            notifyPropertyChanged(BR.b304b09);
+        }
+
+        @Bindable
+        public String getB304b10() {
+            return b304b10;
+        }
+
+        public void setB304b10(String b304b10) {
+            this.b304b10 = b304b10;
+            notifyPropertyChanged(BR.b304b10);
+        }
+
+        @Bindable
+        public String getB304b96() {
+            return b304b96;
+        }
+
+        public void setB304b96(String b304b96) {
+            this.b304b96 = b304b96;
+            setB304b96x(b304b96.equals("96") ? this.b304b96x : _EMPTY_);
+            notifyPropertyChanged(BR.b304b96);
+        }
+
+        @Bindable
+        public String getB304b96x() {
+            return b304b96x;
+        }
+
+        public void setB304b96x(String b304b96x) {
+            this.b304b96x = b304b96x;
+            notifyPropertyChanged(BR.b304b96x);
+        }
+
+        @Bindable
+        public String getB305b() {
+            return b305b;
+        }
+
+        public void setB305b(String b305b) {
+            this.b305b = b305b;
+            notifyPropertyChanged(BR.b305b);
+        }
+
+        @Bindable
+        public String getB306b() {
+            return b306b;
+        }
+
+        public void setB306b(String b306b) {
+            this.b306b = b306b;
+            setB306b96x(b306b.equals("96") ? this.b306b96x : _EMPTY_);
+            notifyPropertyChanged(BR.b306b);
+        }
+
+        @Bindable
+        public String getB306b96x() {
+            return b306b96x;
+        }
+
+        public void setB306b96x(String b306b96x) {
+            this.b306b96x = b306b96x;
+            notifyPropertyChanged(BR.b306b96x);
+        }
+
+        @Bindable
+        public String getB301c() {
+            return b301c;
+        }
+
+        public void setB301c(String b301c) {
+            this.b301c = b301c;
+            notifyPropertyChanged(BR.b301c);
+        }
+
+        @Bindable
+        public String getB302c() {
+            return b302c;
+        }
+
+        public void setB302c(String b302c) {
+            this.b302c = b302c;
+            notifyPropertyChanged(BR.b302c);
+        }
+
+        @Bindable
+        public String getB303c() {
+            return b303c;
+        }
+
+        public void setB303c(String b303c) {
+            this.b303c = b303c;
+            setB303c96x(b303c.equals("96") ? this.b303c96x : _EMPTY_);
+            notifyPropertyChanged(BR.b303c);
+        }
+
+        @Bindable
+        public String getB303c96x() {
+            return b303c96x;
+        }
+
+        public void setB303c96x(String b303c96x) {
+            this.b303c96x = b303c96x;
+            notifyPropertyChanged(BR.b303c96x);
+        }
+
+        @Bindable
+        public String getB304c() {
+            return b304c;
+        }
+
+        public void setB304c(String b304c) {
+            this.b304c = b304c;
+            notifyPropertyChanged(BR.b304c);
+        }
+
     }
 
     /**
      * B4. CLIMATE-SENSITIVE DISEASES
-
      */
     public static class SB4 extends BaseObservable {
         private String b40101 = _EMPTY_;
@@ -2025,7 +2877,8 @@ public class FormKAP extends FormBaseModel {
 
         public static class DataConverter extends AppDatabase.BaseConverter<SB4> {
             public DataConverter() {
-                super(new TypeToken<SB4>() {}.getType());
+                super(new TypeToken<SB4>() {
+                }.getType());
             }
         }
 
@@ -2127,7 +2980,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB40198(String b40198) {
             this.b40198 = b40198;
-            if(b40198.equals("98")) {
+            if (b40198.equals("98")) {
                 setB40101(_EMPTY_);
                 setB40102(_EMPTY_);
                 setB40103(_EMPTY_);
@@ -2259,7 +3112,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB40298(String b40298) {
             this.b40298 = b40298;
-            if(b40298.equals("98")) {
+            if (b40298.equals("98")) {
                 setB40201(_EMPTY_);
                 setB40202(_EMPTY_);
                 setB40203(_EMPTY_);
@@ -2372,7 +3225,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB40398(String b40398) {
             this.b40398 = b40398;
-            if(b40398.equals("98")) {
+            if (b40398.equals("98")) {
                 setB40301(_EMPTY_);
                 setB40302(_EMPTY_);
                 setB40303(_EMPTY_);
@@ -2463,7 +3316,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB40498(String b40498) {
             this.b40498 = b40498;
-            if(b40498.equals("98")) {
+            if (b40498.equals("98")) {
                 setB40401(_EMPTY_);
                 setB40402(_EMPTY_);
                 setB40403(_EMPTY_);
@@ -2612,7 +3465,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setB40598(String b40598) {
             this.b40598 = b40598;
-            if(b40598.equals("98")) {
+            if (b40598.equals("98")) {
                 setB40501(_EMPTY_);
                 setB40502(_EMPTY_);
                 setB40503(_EMPTY_);
@@ -2654,7 +3507,6 @@ public class FormKAP extends FormBaseModel {
 
     /**
      * C. NUTRITION IN EMERGENCIES - FOOD AND AGRICULTURE ORGANIZATION (FAO) - ADAPTED FORM
-
      */
     public static class SC extends BaseObservable {
         private String c101 = _EMPTY_;
@@ -2720,7 +3572,8 @@ public class FormKAP extends FormBaseModel {
 
         public static class DataConverter extends AppDatabase.BaseConverter<SC> {
             public DataConverter() {
-                super(new TypeToken<SC>() {}.getType());
+                super(new TypeToken<SC>() {
+                }.getType());
             }
         }
 
@@ -2752,7 +3605,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC101(String c101) {
             this.c101 = c101;
-            setC10196x(c101.equals("96") ? this.c10196x: _EMPTY_);
+            setC10196x(c101.equals("96") ? this.c10196x : _EMPTY_);
             notifyPropertyChanged(BR.c101);
         }
 
@@ -2763,7 +3616,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC102(String c102) {
             this.c102 = c102;
-            setC10296x(c102.equals("96") ? this.c10296x: _EMPTY_);
+            setC10296x(c102.equals("96") ? this.c10296x : _EMPTY_);
             notifyPropertyChanged(BR.c102);
         }
 
@@ -2784,7 +3637,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC103(String c103) {
             this.c103 = c103;
-            setC10396x(c103.equals("96") ? this.c10396x: _EMPTY_);
+            setC10396x(c103.equals("96") ? this.c10396x : _EMPTY_);
             notifyPropertyChanged(BR.c103);
         }
 
@@ -2865,7 +3718,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC10498(String c10498) {
             this.c10498 = c10498;
-            if(c10498.equals("98")) {
+            if (c10498.equals("98")) {
                 setC10401(_EMPTY_);
                 setC10402(_EMPTY_);
                 setC10403(_EMPTY_);
@@ -2893,7 +3746,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC106(String c106) {
             this.c106 = c106;
-            setC10696x(c106.equals("96") ? this.c10696x: _EMPTY_);
+            setC10696x(c106.equals("96") ? this.c10696x : _EMPTY_);
             notifyPropertyChanged(BR.c106);
         }
 
@@ -2914,7 +3767,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC107(String c107) {
             this.c107 = c107;
-            setC10796x(c107.equals("96") ? this.c10796x: _EMPTY_);
+            setC10796x(c107.equals("96") ? this.c10796x : _EMPTY_);
             notifyPropertyChanged(BR.c107);
         }
 
@@ -2995,7 +3848,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC10998(String c10998) {
             this.c10998 = c10998;
-            if(c10998.equals("98")) {
+            if (c10998.equals("98")) {
                 setC10901(_EMPTY_);
                 setC10902(_EMPTY_);
                 setC10903(_EMPTY_);
@@ -3105,7 +3958,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC11198(String c11198) {
             this.c11198 = c11198;
-            if(c11198.equals("98")) {
+            if (c11198.equals("98")) {
                 setC11101(_EMPTY_);
                 setC11102(_EMPTY_);
                 setC11103(_EMPTY_);
@@ -3162,7 +4015,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC11298(String c11298) {
             this.c11298 = c11298;
-            if(c11298.equals("98")) {
+            if (c11298.equals("98")) {
                 setC11201(_EMPTY_);
                 setC11202(_EMPTY_);
                 setC11203(_EMPTY_);
@@ -3270,7 +4123,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC11498(String c11498) {
             this.c11498 = c11498;
-            if(c11498.equals("98")) {
+            if (c11498.equals("98")) {
                 setC11401(_EMPTY_);
                 setC11402(_EMPTY_);
                 setC11403(_EMPTY_);
@@ -3310,7 +4163,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC115(String c115) {
             this.c115 = c115;
-            setC11596x(c115.equals("96") ? this.c11596x: _EMPTY_);
+            setC11596x(c115.equals("96") ? this.c11596x : _EMPTY_);
             notifyPropertyChanged(BR.c115);
         }
 
@@ -3331,7 +4184,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC116(String c116) {
             this.c116 = c116;
-            setC11696x(c116.equals("96") ? this.c11696x: _EMPTY_);
+            setC11696x(c116.equals("96") ? this.c11696x : _EMPTY_);
             notifyPropertyChanged(BR.c116);
         }
 
@@ -3352,7 +4205,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC117(String c117) {
             this.c117 = c117;
-            setC11796x(c117.equals("96") ? this.c11796x: _EMPTY_);
+            setC11796x(c117.equals("96") ? this.c11796x : _EMPTY_);
             notifyPropertyChanged(BR.c117);
         }
 
@@ -3373,7 +4226,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setC118(String c118) {
             this.c118 = c118;
-            setC11896x(c118.equals("96") ? this.c11896x: _EMPTY_);
+            setC11896x(c118.equals("96") ? this.c11896x : _EMPTY_);
             notifyPropertyChanged(BR.c118);
         }
 
@@ -3457,7 +4310,8 @@ public class FormKAP extends FormBaseModel {
 
         public static class DataConverter extends AppDatabase.BaseConverter<SD> {
             public DataConverter() {
-                super(new TypeToken<SD>() {}.getType());
+                super(new TypeToken<SD>() {
+                }.getType());
             }
         }
 
@@ -3609,7 +4463,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10297(String d10297) {
             this.d10297 = d10297;
-            if(d10297.equals("97")) {
+            if (d10297.equals("97")) {
                 setD10201(_EMPTY_);
                 setD10202(_EMPTY_);
                 setD10203(_EMPTY_);
@@ -3635,7 +4489,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10298(String d10298) {
             this.d10298 = d10298;
-            if(d10298.equals("98")) {
+            if (d10298.equals("98")) {
                 setD10201(_EMPTY_);
                 setD10202(_EMPTY_);
                 setD10203(_EMPTY_);
@@ -3762,7 +4616,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10497(String d10497) {
             this.d10497 = d10497;
-            if(d10497.equals("97")) {
+            if (d10497.equals("97")) {
                 setD10401(_EMPTY_);
                 setD10402(_EMPTY_);
                 setD10403(_EMPTY_);
@@ -3783,7 +4637,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10498(String d10498) {
             this.d10498 = d10498;
-            if(d10498.equals("98")) {
+            if (d10498.equals("98")) {
                 setD10401(_EMPTY_);
                 setD10402(_EMPTY_);
                 setD10403(_EMPTY_);
@@ -3935,7 +4789,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10697(String d10697) {
             this.d10697 = d10697;
-            if(d10697.equals("97")) {
+            if (d10697.equals("97")) {
                 setD10601(_EMPTY_);
                 setD10602(_EMPTY_);
                 setD10603(_EMPTY_);
@@ -3959,7 +4813,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10698(String d10698) {
             this.d10698 = d10698;
-            if(d10698.equals("98")) {
+            if (d10698.equals("98")) {
                 setD10601(_EMPTY_);
                 setD10602(_EMPTY_);
                 setD10603(_EMPTY_);
@@ -4124,7 +4978,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10897(String d10897) {
             this.d10897 = d10897;
-            if(d10897.equals("97")) {
+            if (d10897.equals("97")) {
                 setD10801(_EMPTY_);
                 setD10802(_EMPTY_);
                 setD10803(_EMPTY_);
@@ -4149,7 +5003,7 @@ public class FormKAP extends FormBaseModel {
 
         public void setD10898(String d10898) {
             this.d10898 = d10898;
-            if(d10898.equals("98")) {
+            if (d10898.equals("98")) {
                 setD10801(_EMPTY_);
                 setD10802(_EMPTY_);
                 setD10803(_EMPTY_);
@@ -4201,7 +5055,6 @@ public class FormKAP extends FormBaseModel {
 
     /**
      * E1. MENTAL HEALTH AND GENDER-BASED VIOLENCE
-
      */
     public static class SE1 extends BaseObservable {
         private String e101 = _EMPTY_;
@@ -4223,7 +5076,8 @@ public class FormKAP extends FormBaseModel {
 
         public static class DataConverter extends AppDatabase.BaseConverter<SE1> {
             public DataConverter() {
-                super(new TypeToken<SE1>() {}.getType());
+                super(new TypeToken<SE1>() {
+                }.getType());
             }
         }
 
@@ -4402,7 +5256,6 @@ public class FormKAP extends FormBaseModel {
 
     /**
      * E2. PDHS ATTITUDES TOWARD GBV
-
      */
     public static class SE2 extends BaseObservable {
         private String e201 = _EMPTY_;
@@ -4414,7 +5267,8 @@ public class FormKAP extends FormBaseModel {
 
         public static class DataConverter extends AppDatabase.BaseConverter<SE2> {
             public DataConverter() {
-                super(new TypeToken<SE2>() {}.getType());
+                super(new TypeToken<SE2>() {
+                }.getType());
             }
         }
 

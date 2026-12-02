@@ -1329,7 +1329,8 @@
                 <!-- a211 Radio -->
                 <androidx.cardview.widget.CardView
                     android:id="@+id/fldGrpCVa211"
-                    style="@style/cardView">
+                    style="@style/cardView"
+                    android:visibility="@{form.a210.equals(`5`) ? View.GONE : View.VISIBLE}">
 
                     <LinearLayout
                         android:layout_width="match_parent"

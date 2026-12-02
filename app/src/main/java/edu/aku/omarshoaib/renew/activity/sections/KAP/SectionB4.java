@@ -13,6 +13,7 @@ import edu.aku.omarshoaib.renew.activity.BaseActivity;
 import edu.aku.omarshoaib.renew.database.AppDatabase;
 import edu.aku.omarshoaib.renew.databinding.ActivitySectionB4Binding;
 import edu.aku.omarshoaib.renew.global.AppConstants;
+import edu.aku.omarshoaib.renew.global.MainApp;
 import edu.aku.omarshoaib.renew.model.FormKAP;
 
 public class SectionB4 extends BaseActivity {
@@ -49,7 +50,8 @@ public class SectionB4 extends BaseActivity {
     public void btnContinue(View view) {
         if (!formValidation()) return;
         FormKAP.SB4.saveData(sB4);
-        AppConstants.gotoActivity(activity, SectionC.class, true);
+        AppConstants.gotoActivity(activity, Integer.parseInt(MainApp.formKAP.getSA1().getA103m()) < 6 ?
+                SectionC.class : SectionD.class, true);
     }
 
     public void btnEnd(View view) {

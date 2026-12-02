@@ -1453,6 +1453,24 @@
     <string name="b20802">No</string>
 
     <!-- B3. HEAT EMERGENCY AWARENESS AND TREATMENT (HEAT) -->
+   <!-- <string name="b3t1">SectionB3</string>
+    <string name="b3t12">HEAT EMERGENCY AWARENESS AND TREATMENT (HEAT)</string>
+    <string name="b3t2">SECTION A: KNOWLEDGE</string>
+    <string name="b301">What is the distance from your home to the nearest health care facility?</string>
+    <string name="b30101">Less than 1 km</string>
+    <string name="b30102">1–5 km</string>
+    <string name="b30103">6–10 km</string>
+    <string name="b30104">More than 10 km</string>
+    <string name="b30198">Don’t know</string>
+    <string name="b302">Do you think exposure to extreme heat can cause health problems?</string>
+    <string name="b30201">Yes</string>
+    <string name="b30202">No</string>
+    <string name="b303">Have you heard about “Heat–stroke”?</string>
+    <string name="b30301">Yes</string>
+    <string name="b30302">No</string>-->
+
+    <!-- B3. HEAT EMERGENCY AWARENESS AND TREATMENT (HEAT) -->
+
     <string name="b3t1">SectionB3</string>
     <string name="b3t12">HEAT EMERGENCY AWARENESS AND TREATMENT (HEAT)</string>
     <string name="b3t2">SECTION A: KNOWLEDGE</string>
@@ -1468,6 +1486,141 @@
     <string name="b303">Have you heard about “Heat–stroke”?</string>
     <string name="b30301">Yes</string>
     <string name="b30302">No</string>
+    <string name="b304">What was your source of information about Heat–Illnesses? (more than one response is possible) (Note for data
+collectors: don’t prompt; tick all that the respondents
+mentions)</string>
+    <string name="b30401">Newspapers and Magazines</string>
+    <string name="b30402">Radio</string>
+    <string name="b30403">TV</string>
+    <string name="b30404">Billboards</string>
+    <string name="b30405">Social Media</string>
+    <string name="b30406">Family, Friends, Neighbors, Coworkers</string>
+    <string name="b30407">Religious Leaders</string>
+    <string name="b30408">Announcements in the Mosque</string>
+    <string name="b30409">Doctors</string>
+    <string name="b30410">LHWs</string>
+    <string name="b30411">AKU Project team</string>
+    <string name="b30497">None</string>
+    <string name="b30496">Others, please specify:</string>
+    <string name="b305">What are the symptoms of “Heat Stroke”? (Note for the
+data collectors: Let the respondent give you as many as
+they can remember. Don’t prompt them. For those not on the list, write under “others”)</string>
+    <string name="b30501">High body temperature</string>
+    <string name="b30502">Altered mental status/behavior</string>
+    <string name="b30503">Loss of consciousness/syncope</string>
+    <string name="b30504">Nausea and vomiting</string>
+    <string name="b30505">Muscle aches and cramping</string>
+    <string name="b30506">Headache</string>
+    <string name="b30507">Increased heart rate</string>
+    <string name="b30508">Weakness/exhaustion</string>
+    <string name="b30509">Seizures</string>
+    <string name="b30510">Diarrhea</string>
+    <string name="b30596">Others, please specify:</string>
+    <string name="b306">Do you believe that “Heat–Illnesses such as...” be prevented?</string>
+    <string name="b30601">Yes</string>
+    <string name="b30602">No</string>
+    <string name="b30698">Don’t know</string>
+    <string name="b307">Do you think, “Heat–Illnesses “can be
+managed/cured/treated completely if addressed promptly?</string>
+    <string name="b30701">Yes</string>
+    <string name="b30702">No</string>
+    <string name="b30798">Don’t know</string>
+    <string name="b308">Which three population groups do you consider most prone to developing heat–related illnesses? Please rank your top three groups in order of priority, with 1 being the highest priority and 3 being the third priority.</string>
+    <string name="b308p1">Highest Priority</string>
+    <string name="b308p2">Second Priority</string>
+    <string name="b308p3">Third Priority</string>
+    <string name="b308p101">Children Under 5 years</string>
+    <string name="b308p201">Children Under 5 years</string>
+    <string name="b308p301">Children Under 5 years</string>
+    <string name="b308p102">Adolescent (10–19 years)</string>
+    <string name="b308p202">Adolescent (10–19 years)</string>
+    <string name="b308p302">Adolescent (10–19 years)</string>
+    <string name="b308p103">Adults (&gt;18 – &lt;60)</string>
+    <string name="b308p203">Adults (&gt;18 – &lt;60)</string>
+    <string name="b308p303">Adults (&gt;18 – &lt;60)</string>
+    <string name="b308p104">Elderly (&gt;=60)</string>
+    <string name="b308p204">Elderly (&gt;=60)</string>
+    <string name="b308p304">Elderly (&gt;=60)</string>
+    <string name="b308p105">Pregnant Women</string>
+    <string name="b308p205">Pregnant Women</string>
+    <string name="b308p305">Pregnant Women</string>
+    <string name="b309">Can you tell me, what are the some important actions to be taken for immediate management of Heat illnesses before a patient is taken to a hospital? (do not probe, multiple answers are possible)</string>
+    <string name="b30901">Cold shower/bath</string>
+    <string name="b30902">Use of fans</string>
+    <string name="b30903">Wet sponging the skin</string>
+    <string name="b30904">Mobilization of patient to a cooler area</string>
+    <string name="b30905">Oral rehydration therapy (ORS/Nimcol)</string>
+    <string name="b30906">Drink fluids/juices</string>
+    <string name="b30907">Removal of tight clothing</string>
+    <string name="b30908">Ask the patient to lay down and elevate his/her feet</string>
+    <string name="b30909">Apply ice packs to patient’s armpit, groin, neck and back</string>
+    <string name="b30910">Home Remedie</string>
+    <string name="b30998">Don’t know anything</string>
+    <string name="b30996">Others, please specify</string>
+    <string name="b310">Do you think, climate changes in the future will be the
+main cause of HEAT waves in your area?</string>
+    <string name="b31001">Yes</string>
+    <string name="b31002">No</string>
+    <string name="b31098">Don’t know</string>
+    <string name="b3t3">SECTION B: PRACTICES</string>
+    <string name="b301b">Do you drink water regularly during the day when it’s hot?</string>
+    <string name="b301b01">Yes regularly</string>
+    <string name="b301b02">No, only when thirsty</string>
+    <string name="b302b">Do you avoid going outside when it’s hot and sunny?</string>
+    <string name="b302b01">Yes</string>
+    <string name="b302b02">No</string>
+    <string name="b303b">Do you use additional measures to keep cool during the summer?</string>
+    <string name="b303b01">Yes</string>
+    <string name="b303b02">No</string>
+    <string name="b304b">If yes, explain what measure(s) do you take</string>
+    <string name="b304b01">Applied sunscreen</string>
+    <string name="b304b02">Used fan/air conditioner</string>
+    <string name="b304b03">Closed curtains</string>
+    <string name="b304b04">Kept windows closed during the day</string>
+    <string name="b304b05">Opened windows at night</string>
+    <string name="b304b06">Drank plenty of water and cold drinks</string>
+    <string name="b304b07">Avoided physical exertion in sunlight</string>
+    <string name="b304b08">Stayed in the shade</string>
+    <string name="b304b09">Kept out of the sun between 11 am and 3 pm</string>
+    <string name="b304b10">Avoid working in kitchen</string>
+    <string name="b304b96">Any other, write it down</string>
+    <string name="b305b">Do you cut down on the time spent in the kitchen, when it’s very hot outside?</string>
+    <string name="b305b01">Yes</string>
+    <string name="b305b02">No</string>
+    <string name="b305b97">Not Applicable</string>
+    <string name="b306b">If you saw someone feeling unwell due to extreme heat what would be the first thing you do?</string>
+    <string name="b306b01">Give water/fluid to drink</string>
+    <string name="b306b02">Give cold shower/bath</string>
+    <string name="b306b03">Provide cool air (AC) if available/use of fan</string>
+    <string name="b306b04">Give ORS/Nimcol</string>
+    <string name="b306b05">Mobilization of patient to a cooler area</string>
+    <string name="b306b06">Removal of tight clothing</string>
+    <string name="b306b07">Ask the patient to lay down and elevate his/her feet</string>
+    <string name="b306b08">Apply ice packs to patient’s armpit, groin, neck and back</string>
+    <string name="b306b09">Take him immediately to nearest health facility</string>
+    <string name="b306b98">Don’t know</string>
+    <string name="b306b96">Any other, specify</string>
+    <string name="b3t4">SECTION C: ATTITUDE</string>
+    <string name="b301c">What do you think, should women cut down on the time spent in the kitchen, when it’s very hot outside?</string>
+    <string name="b301c01">Yes</string>
+    <string name="b301c02">No</string>
+    <string name="b302c">What do you think, while fasting during hot summer season if someone experiences symptoms of a “Heat–Illnesses” which might cause death, should he/she break the fast?</string>
+    <string name="b302c01">Yes</string>
+    <string name="b302c02">No</string>
+    <string name="b303c">If you or any member in your family feel sick because of
+the heat, at what point would you go to a healthcare
+facility?</string>
+    <string name="b303c01">Immediately</string>
+    <string name="b303c02">When self–remedy/self–administered care does not work</string>
+    <string name="b303c03">As soon as I realize my symptoms indicate a Heat–Illness</string>
+    <string name="b303c04">As soon as I feel I cannot continue my daily routine work/household chores</string>
+    <string name="b303c05">I would not go to a doctor</string>
+    <string name="b303c96">Other, please specify</string>
+    <string name="b304c">If you find any guidelines related to the prevention and
+management of “Heat–Illnesses”, will you follow them in case of heat emergency?</string>
+    <string name="b304c01">Yes</string>
+    <string name="b304c02">No</string>
+
 
     <!-- B4. CLIMATE-SENSITIVE DISEASES -->
     <string name="b4t1">SectionB4</string>
@@ -1822,6 +1975,7 @@ For a lactating woman: How should a lactating woman eat in comparison with a non
     <string name="e11605">Strongly agree</string>
 
     <!-- E2. PDHS ATTITUDES TOWARD GBV -->
+    <string name="e2t2">In your Opinion, is a husband justified in hitting or beating his wife in the following situations?</string>
     <string name="e2t1">Section E2</string>
     <string name="e2t12">PDHS ATTITUDES TOWARD GBV</string>
     <string name="e201">If she goes out without telling him?</string>
@@ -2242,11 +2396,38 @@ For a lactating woman: How should a lactating woman eat in comparison with a non
     <string name='Q_b207' translatable='false'>b207</string>
     <string name='Q_b208' translatable='false'>b208</string>
     <string name='Q_b2t1' translatable='false'>b2t1</string>
+<!--    <string name='Q_b301' translatable='false'>b301</string>-->
+<!--    <string name='Q_b302' translatable='false'>b302</string>-->
+<!--    <string name='Q_b303' translatable='false'>b303</string>-->
+<!--    <string name='Q_b3t1' translatable='false'>b3t1</string>-->
+<!--    <string name='Q_b3t2' translatable='false'>b3t2</string>-->
     <string name='Q_b301' translatable='false'>b301</string>
+    <string name='Q_b301b' translatable='false'>b301b</string>
+    <string name='Q_b301c' translatable='false'>b301c</string>
     <string name='Q_b302' translatable='false'>b302</string>
+    <string name='Q_b302b' translatable='false'>b302b</string>
+    <string name='Q_b302c' translatable='false'>b302c</string>
     <string name='Q_b303' translatable='false'>b303</string>
+    <string name='Q_b303b' translatable='false'>b303b</string>
+    <string name='Q_b303c' translatable='false'>b303c</string>
+    <string name='Q_b304' translatable='false'>b304</string>
+    <string name='Q_b304b' translatable='false'>b304b</string>
+    <string name='Q_b304c' translatable='false'>b304c</string>
+    <string name='Q_b305' translatable='false'>b305</string>
+    <string name='Q_b305b' translatable='false'>b305b</string>
+    <string name='Q_b306' translatable='false'>b306</string>
+    <string name='Q_b306b' translatable='false'>b306b</string>
+    <string name='Q_b307' translatable='false'>b307</string>
+    <string name='Q_b308' translatable='false'>b308</string>
+    <string name='Q_b308p1' translatable='false'>b308p1</string>
+    <string name='Q_b308p2' translatable='false'>b308p2</string>
+    <string name='Q_b308p3' translatable='false'>b308p3</string>
+    <string name='Q_b309' translatable='false'>b309</string>
+    <string name='Q_b310' translatable='false'>b310</string>
     <string name='Q_b3t1' translatable='false'>b3t1</string>
     <string name='Q_b3t2' translatable='false'>b3t2</string>
+    <string name='Q_b3t3' translatable='false'>b3t3</string>
+    <string name='Q_b3t4' translatable='false'>b3t4</string>
     <string name='Q_b401' translatable='false'>b401</string>
     <string name='Q_b402' translatable='false'>b402</string>
     <string name='Q_b403' translatable='false'>b403</string>
