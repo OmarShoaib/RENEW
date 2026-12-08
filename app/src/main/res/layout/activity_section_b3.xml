@@ -247,8 +247,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b304}"
-                                tools:text="@string/b304" />
+                                android:text="@string/b304" />
                         </LinearLayout>
 
                         <LinearLayout
@@ -265,8 +264,7 @@
                                 android:checked="@{form.b30401.equals(`1`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30401(form.b30401.equals(`1`)?``:`1`)}"
-                                android:text="@{@string/b30401}"
-                                tools:text="@string/b30401" />
+                                android:text="@string/b30401" />
 
                             <CheckBox
                                 android:id="@+id/b30402"
@@ -275,8 +273,7 @@
                                 android:checked="@{form.b30402.equals(`2`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30402(form.b30402.equals(`2`)?``:`2`)}"
-                                android:text="@{@string/b30402}"
-                                tools:text="@string/b30402" />
+                                android:text="@string/b30402" />
 
                             <CheckBox
                                 android:id="@+id/b30403"
@@ -285,8 +282,7 @@
                                 android:checked="@{form.b30403.equals(`3`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30403(form.b30403.equals(`3`)?``:`3`)}"
-                                android:text="@{@string/b30403}"
-                                tools:text="@string/b30403" />
+                                android:text="@string/b30403" />
 
                             <CheckBox
                                 android:id="@+id/b30404"
@@ -295,8 +291,7 @@
                                 android:checked="@{form.b30404.equals(`4`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30404(form.b30404.equals(`4`)?``:`4`)}"
-                                android:text="@{@string/b30404}"
-                                tools:text="@string/b30404" />
+                                android:text="@string/b30404" />
 
                             <CheckBox
                                 android:id="@+id/b30405"
@@ -305,8 +300,7 @@
                                 android:checked="@{form.b30405.equals(`5`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30405(form.b30405.equals(`5`)?``:`5`)}"
-                                android:text="@{@string/b30405}"
-                                tools:text="@string/b30405" />
+                                android:text="@string/b30405" />
 
                             <CheckBox
                                 android:id="@+id/b30406"
@@ -315,8 +309,7 @@
                                 android:checked="@{form.b30406.equals(`6`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30406(form.b30406.equals(`6`)?``:`6`)}"
-                                android:text="@{@string/b30406}"
-                                tools:text="@string/b30406" />
+                                android:text="@string/b30406" />
 
                             <CheckBox
                                 android:id="@+id/b30407"
@@ -325,8 +318,7 @@
                                 android:checked="@{form.b30407.equals(`7`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30407(form.b30407.equals(`7`)?``:`7`)}"
-                                android:text="@{@string/b30407}"
-                                tools:text="@string/b30407" />
+                                android:text="@string/b30407" />
 
                             <CheckBox
                                 android:id="@+id/b30408"
@@ -335,8 +327,7 @@
                                 android:checked="@{form.b30408.equals(`8`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30408(form.b30408.equals(`8`)?``:`8`)}"
-                                android:text="@{@string/b30408}"
-                                tools:text="@string/b30408" />
+                                android:text="@string/b30408" />
 
                             <CheckBox
                                 android:id="@+id/b30409"
@@ -345,8 +336,7 @@
                                 android:checked="@{form.b30409.equals(`9`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30409(form.b30409.equals(`9`)?``:`9`)}"
-                                android:text="@{@string/b30409}"
-                                tools:text="@string/b30409" />
+                                android:text="@string/b30409" />
 
                             <CheckBox
                                 android:id="@+id/b30410"
@@ -355,8 +345,7 @@
                                 android:checked="@{form.b30410.equals(`10`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30410(form.b30410.equals(`10`)?``:`10`)}"
-                                android:text="@{@string/b30410}"
-                                tools:text="@string/b30410" />
+                                android:text="@string/b30410" />
 
                             <CheckBox
                                 android:id="@+id/b30411"
@@ -365,8 +354,7 @@
                                 android:checked="@{form.b30411.equals(`11`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30411(form.b30411.equals(`11`)?``:`11`)}"
-                                android:text="@{@string/b30411}"
-                                tools:text="@string/b30411" />
+                                android:text="@string/b30411" />
 
                             <CheckBox
                                 android:id="@+id/b30497"
@@ -376,8 +364,7 @@
                                 android:checked="@{form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30497(form.b30497.equals(`97`)?``:`97`)}"
 
-                                android:text="@{@string/b30497}"
-                                tools:text="@string/b30497" />
+                                android:text="@string/b30497" />
 
                             <CheckBox
                                 android:id="@+id/b30496"
@@ -386,8 +373,7 @@
                                 android:checked="@{form.b30496.equals(`96`)}"
                                 android:enabled="@{!form.b30497.equals(`97`)}"
                                 android:onClick="@{()->form.setB30496(form.b30496.equals(`96`)?``:`96`)}"
-                                android:text="@{@string/b30496}"
-                                tools:text="@string/b30496" />
+                                android:text="@string/b30496" />
 
                             <EditText
                                 android:id="@+id/b30496x"
@@ -432,8 +418,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b305}"
-                                tools:text="@string/b305" />
+                                android:text="@string/b305" />
                         </LinearLayout>
 
                         <LinearLayout
@@ -450,8 +435,7 @@
                                 android:checked="@{form.b30501.equals(`1`)}"
                                 android:onClick="@{()->form.setB30501(form.b30501.equals(`1`)?``:`1`)}"
 
-                                android:text="@{@string/b30501}"
-                                tools:text="@string/b30501" />
+                                android:text="@string/b30501" />
 
                             <CheckBox
                                 android:id="@+id/b30502"
@@ -460,8 +444,7 @@
                                 android:checked="@{form.b30502.equals(`2`)}"
                                 android:onClick="@{()->form.setB30502(form.b30502.equals(`2`)?``:`2`)}"
 
-                                android:text="@{@string/b30502}"
-                                tools:text="@string/b30502" />
+                                android:text="@string/b30502" />
 
                             <CheckBox
                                 android:id="@+id/b30503"
@@ -470,8 +453,7 @@
                                 android:checked="@{form.b30503.equals(`3`)}"
                                 android:onClick="@{()->form.setB30503(form.b30503.equals(`3`)?``:`3`)}"
 
-                                android:text="@{@string/b30503}"
-                                tools:text="@string/b30503" />
+                                android:text="@string/b30503" />
 
                             <CheckBox
                                 android:id="@+id/b30504"
@@ -480,8 +462,7 @@
                                 android:checked="@{form.b30504.equals(`4`)}"
                                 android:onClick="@{()->form.setB30504(form.b30504.equals(`4`)?``:`4`)}"
 
-                                android:text="@{@string/b30504}"
-                                tools:text="@string/b30504" />
+                                android:text="@string/b30504" />
 
                             <CheckBox
                                 android:id="@+id/b30505"
@@ -490,8 +471,7 @@
                                 android:checked="@{form.b30505.equals(`5`)}"
                                 android:onClick="@{()->form.setB30505(form.b30505.equals(`5`)?``:`5`)}"
 
-                                android:text="@{@string/b30505}"
-                                tools:text="@string/b30505" />
+                                android:text="@string/b30505" />
 
                             <CheckBox
                                 android:id="@+id/b30506"
@@ -500,8 +480,7 @@
                                 android:checked="@{form.b30506.equals(`6`)}"
                                 android:onClick="@{()->form.setB30506(form.b30506.equals(`6`)?``:`6`)}"
 
-                                android:text="@{@string/b30506}"
-                                tools:text="@string/b30506" />
+                                android:text="@string/b30506" />
 
                             <CheckBox
                                 android:id="@+id/b30507"
@@ -510,8 +489,7 @@
                                 android:checked="@{form.b30507.equals(`7`)}"
                                 android:onClick="@{()->form.setB30507(form.b30507.equals(`7`)?``:`7`)}"
 
-                                android:text="@{@string/b30507}"
-                                tools:text="@string/b30507" />
+                                android:text="@string/b30507" />
 
                             <CheckBox
                                 android:id="@+id/b30508"
@@ -520,8 +498,7 @@
                                 android:checked="@{form.b30508.equals(`8`)}"
                                 android:onClick="@{()->form.setB30508(form.b30508.equals(`8`)?``:`8`)}"
 
-                                android:text="@{@string/b30508}"
-                                tools:text="@string/b30508" />
+                                android:text="@string/b30508" />
 
                             <CheckBox
                                 android:id="@+id/b30509"
@@ -530,8 +507,7 @@
                                 android:checked="@{form.b30509.equals(`9`)}"
                                 android:onClick="@{()->form.setB30509(form.b30509.equals(`9`)?``:`9`)}"
 
-                                android:text="@{@string/b30509}"
-                                tools:text="@string/b30509" />
+                                android:text="@string/b30509" />
 
                             <CheckBox
                                 android:id="@+id/b30510"
@@ -540,8 +516,7 @@
                                 android:checked="@{form.b30510.equals(`10`)}"
                                 android:onClick="@{()->form.setB30510(form.b30510.equals(`10`)?``:`10`)}"
 
-                                android:text="@{@string/b30510}"
-                                tools:text="@string/b30510" />
+                                android:text="@string/b30510" />
 
                             <CheckBox
                                 android:id="@+id/b30596"
@@ -550,8 +525,7 @@
 
                                 android:checked="@{form.b30596.equals(`96`)}"
                                 android:onClick="@{()->form.setB30596(form.b30596.equals(`96`)?``:`96`)}"
-                                android:text="@{@string/b30596}"
-                                tools:text="@string/b30596" />
+                                android:text="@string/b30596" />
 
                             <EditText
                                 android:id="@+id/b30596x"
@@ -596,8 +570,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b306}"
-                                tools:text="@string/b306" />
+                                android:text="@string/b306" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -613,8 +586,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b306.equals(`1`)}"
                                 android:onClick="@{()->form.setB306(`1`)}"
-                                android:text="@{@string/b30601"
-                                tools:text="@string/b30601" />
+                                android:text="@string/b30601" />
 
                             <RadioButton
                                 android:id="@+id/b30602"
@@ -623,8 +595,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b306.equals(`2`)}"
                                 android:onClick="@{()->form.setB306(`2`)}"
-                                android:text="@{@string/b30602"
-                                tools:text="@string/b30602" />
+                                android:text="@string/b30602" />
 
                             <RadioButton
                                 android:id="@+id/b30698"
@@ -634,8 +605,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b306.equals(`98`)}"
                                 android:onClick="@{()->form.setB306(`98`)}"
-                                android:text="@{@string/b30698"
-                                tools:text="@string/b30698" />
+                                android:text="@string/b30698" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -665,8 +635,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b307}"
-                                tools:text="@string/b307" />
+                                android:text="@string/b307" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -682,8 +651,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b307.equals(`1`)}"
                                 android:onClick="@{()->form.setB307(`1`)}"
-                                android:text="@{@string/b30701"
-                                tools:text="@string/b30701" />
+                                android:text="@string/b30701" />
 
                             <RadioButton
                                 android:id="@+id/b30702"
@@ -692,8 +660,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b307.equals(`2`)}"
                                 android:onClick="@{()->form.setB307(`2`)}"
-                                android:text="@{@string/b30702"
-                                tools:text="@string/b30702" />
+                                android:text="@string/b30702" />
 
                             <RadioButton
                                 android:id="@+id/b30798"
@@ -703,8 +670,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b307.equals(`98`)}"
                                 android:onClick="@{()->form.setB307(`98`)}"
-                                android:text="@{@string/b30798"
-                                tools:text="@string/b30798" />
+                                android:text="@string/b30798" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -714,8 +680,7 @@
                     style="@style/info"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@{@string/b308}"
-                    tools:text="@string/b308" />
+                    android:text="@string/b308" />
 
                 <!-- b308p1 Radio -->
                 <androidx.cardview.widget.CardView
@@ -742,8 +707,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b308p1}"
-                                tools:text="@string/b308p1" />
+                                android:text="@string/b308p1" />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
@@ -759,8 +723,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b308p1.equals(`1`)}"
                                 android:onClick="@{()->form.setB308p1(`1`)}"
-                                android:text="@{@string/b308p101"
-                                tools:text="@string/b308p101" />
+                                android:text="@string/b308p101" />
 
                             <RadioButton
                                 android:id="@+id/b308p102"
@@ -768,8 +731,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b308p1.equals(`2`)}"
                                 android:onClick="@{()->form.setB308p1(`2`)}"
-                                android:text="@{@string/b308p102"
-                                tools:text="@string/b308p102" />
+                                android:text="@string/b308p102" />
 
                             <RadioButton
                                 android:id="@+id/b308p103"
@@ -777,8 +739,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b308p1.equals(`3`)}"
                                 android:onClick="@{()->form.setB308p1(`3`)}"
-                                android:text="@{@string/b308p103"
-                                tools:text="@string/b308p103" />
+                                android:text="@string/b308p103" />
 
                             <RadioButton
                                 android:id="@+id/b308p104"
@@ -786,8 +747,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b308p1.equals(`4`)}"
                                 android:onClick="@{()->form.setB308p1(`4`)}"
-                                android:text="@{@string/b308p104"
-                                tools:text="@string/b308p104" />
+                                android:text="@string/b308p104" />
 
                             <RadioButton
                                 android:id="@+id/b308p105"
@@ -795,8 +755,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b308p1.equals(`5`)}"
                                 android:onClick="@{()->form.setB308p1(`5`)}"
-                                android:text="@{@string/b308p105"
-                                tools:text="@string/b308p105" />
+                                android:text="@string/b308p105" />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -826,8 +785,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b308p2}"
-                                tools:text="@string/b308p2" />
+                                android:text="@string/b308p2" />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
@@ -844,8 +802,7 @@
                                 android:checked="@{form.b308p2.equals(`1`)}"
                                 android:enabled="@{!form.b308p1.equals(`1`)}"
                                 android:onClick="@{()->form.setB308p2(`1`)}"
-                                android:text="@{@string/b308p201"
-                                tools:text="@string/b308p201" />
+                                android:text="@string/b308p201" />
 
                             <RadioButton
                                 android:id="@+id/b308p202"
@@ -854,8 +811,7 @@
                                 android:checked="@{form.b308p2.equals(`2`)}"
                                 android:enabled="@{!form.b308p1.equals(`2`)}"
                                 android:onClick="@{()->form.setB308p2(`2`)}"
-                                android:text="@{@string/b308p202"
-                                tools:text="@string/b308p202" />
+                                android:text="@string/b308p202" />
 
                             <RadioButton
                                 android:id="@+id/b308p203"
@@ -864,8 +820,7 @@
                                 android:checked="@{form.b308p2.equals(`3`)}"
                                 android:enabled="@{!form.b308p1.equals(`3`)}"
                                 android:onClick="@{()->form.setB308p2(`3`)}"
-                                android:text="@{@string/b308p203"
-                                tools:text="@string/b308p203" />
+                                android:text="@string/b308p203" />
 
                             <RadioButton
                                 android:id="@+id/b308p204"
@@ -874,8 +829,7 @@
                                 android:checked="@{form.b308p2.equals(`4`)}"
                                 android:enabled="@{!form.b308p1.equals(`4`)}"
                                 android:onClick="@{()->form.setB308p2(`4`)}"
-                                android:text="@{@string/b308p204"
-                                tools:text="@string/b308p204" />
+                                android:text="@string/b308p204" />
 
                             <RadioButton
                                 android:id="@+id/b308p205"
@@ -884,8 +838,7 @@
                                 android:checked="@{form.b308p2.equals(`5`)}"
                                 android:enabled="@{!form.b308p1.equals(`5`)}"
                                 android:onClick="@{()->form.setB308p2(`5`)}"
-                                android:text="@{@string/b308p205"
-                                tools:text="@string/b308p205" />
+                                android:text="@string/b308p205" />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -915,8 +868,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b308p3}"
-                                tools:text="@string/b308p3" />
+                                android:text="@string/b308p3" />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
@@ -933,8 +885,7 @@
                                 android:checked="@{form.b308p3.equals(`1`)}"
                                 android:enabled="@{!(form.b308p1.equals(`1`) || form.b308p2.equals(`1`))}"
                                 android:onClick="@{()->form.setB308p3(`1`)}"
-                                android:text="@{@string/b308p301"
-                                tools:text="@string/b308p301" />
+                                android:text="@string/b308p301" />
 
                             <RadioButton
                                 android:id="@+id/b308p302"
@@ -943,8 +894,7 @@
                                 android:checked="@{form.b308p3.equals(`2`)}"
                                 android:enabled="@{!(form.b308p1.equals(`2`) || form.b308p2.equals(`2`))}"
                                 android:onClick="@{()->form.setB308p3(`2`)}"
-                                android:text="@{@string/b308p302"
-                                tools:text="@string/b308p302" />
+                                android:text="@string/b308p302" />
 
                             <RadioButton
                                 android:id="@+id/b308p303"
@@ -953,8 +903,7 @@
                                 android:checked="@{form.b308p3.equals(`3`)}"
                                 android:enabled="@{!(form.b308p1.equals(`3`) || form.b308p2.equals(`3`))}"
                                 android:onClick="@{()->form.setB308p3(`3`)}"
-                                android:text="@{@string/b308p303"
-                                tools:text="@string/b308p303" />
+                                android:text="@string/b308p303" />
 
                             <RadioButton
                                 android:id="@+id/b308p304"
@@ -963,8 +912,7 @@
                                 android:checked="@{form.b308p3.equals(`4`)}"
                                 android:enabled="@{!(form.b308p1.equals(`4`) || form.b308p2.equals(`4`))}"
                                 android:onClick="@{()->form.setB308p3(`4`)}"
-                                android:text="@{@string/b308p304"
-                                tools:text="@string/b308p304" />
+                                android:text="@string/b308p304" />
 
                             <RadioButton
                                 android:id="@+id/b308p305"
@@ -973,8 +921,7 @@
                                 android:checked="@{form.b308p3.equals(`5`)}"
                                 android:enabled="@{!(form.b308p1.equals(`5`) || form.b308p2.equals(`5`))}"
                                 android:onClick="@{()->form.setB308p3(`5`)}"
-                                android:text="@{@string/b308p305"
-                                tools:text="@string/b308p305" />
+                                android:text="@string/b308p305" />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1004,8 +951,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b309}"
-                                tools:text="@string/b309" />
+                                android:text="@string/b309" />
                         </LinearLayout>
 
                         <LinearLayout
@@ -1022,8 +968,7 @@
                                 android:checked="@{form.b30901.equals(`1`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30901(form.b30901.equals(`1`)?``:`1`)}"
-                                android:text="@{@string/b30901}"
-                                tools:text="@string/b30901" />
+                                android:text="@string/b30901" />
 
                             <CheckBox
                                 android:id="@+id/b30902"
@@ -1032,8 +977,7 @@
                                 android:checked="@{form.b30902.equals(`2`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30902(form.b30902.equals(`2`)?``:`2`)}"
-                                android:text="@{@string/b30902}"
-                                tools:text="@string/b30902" />
+                                android:text="@string/b30902" />
 
                             <CheckBox
                                 android:id="@+id/b30903"
@@ -1042,8 +986,7 @@
                                 android:checked="@{form.b30903.equals(`3`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30903(form.b30903.equals(`3`)?``:`3`)}"
-                                android:text="@{@string/b30903}"
-                                tools:text="@string/b30903" />
+                                android:text="@string/b30903" />
 
                             <CheckBox
                                 android:id="@+id/b30904"
@@ -1052,8 +995,7 @@
                                 android:checked="@{form.b30904.equals(`4`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30904(form.b30904.equals(`4`)?``:`4`)}"
-                                android:text="@{@string/b30904}"
-                                tools:text="@string/b30904" />
+                                android:text="@string/b30904" />
 
                             <CheckBox
                                 android:id="@+id/b30905"
@@ -1062,8 +1004,7 @@
                                 android:checked="@{form.b30905.equals(`5`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30905(form.b30905.equals(`5`)?``:`5`)}"
-                                android:text="@{@string/b30905}"
-                                tools:text="@string/b30905" />
+                                android:text="@string/b30905" />
 
                             <CheckBox
                                 android:id="@+id/b30906"
@@ -1072,8 +1013,7 @@
                                 android:checked="@{form.b30906.equals(`6`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30906(form.b30906.equals(`6`)?``:`6`)}"
-                                android:text="@{@string/b30906}"
-                                tools:text="@string/b30906" />
+                                android:text="@string/b30906" />
 
                             <CheckBox
                                 android:id="@+id/b30907"
@@ -1082,8 +1022,7 @@
                                 android:checked="@{form.b30907.equals(`7`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30907(form.b30907.equals(`7`)?``:`7`)}"
-                                android:text="@{@string/b30907}"
-                                tools:text="@string/b30907" />
+                                android:text="@string/b30907" />
 
                             <CheckBox
                                 android:id="@+id/b30908"
@@ -1092,8 +1031,7 @@
                                 android:checked="@{form.b30908.equals(`8`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30908(form.b30908.equals(`8`)?``:`8`)}"
-                                android:text="@{@string/b30908}"
-                                tools:text="@string/b30908" />
+                                android:text="@string/b30908" />
 
                             <CheckBox
                                 android:id="@+id/b30909"
@@ -1102,8 +1040,7 @@
                                 android:checked="@{form.b30909.equals(`9`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30909(form.b30909.equals(`9`)?``:`9`)}"
-                                android:text="@{@string/b30909}"
-                                tools:text="@string/b30909" />
+                                android:text="@string/b30909" />
 
                             <CheckBox
                                 android:id="@+id/b30910"
@@ -1112,8 +1049,7 @@
                                 android:checked="@{form.b30910.equals(`10`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30910(form.b30910.equals(`10`)?``:`10`)}"
-                                android:text="@{@string/b30910}"
-                                tools:text="@string/b30910" />
+                                android:text="@string/b30910" />
 
                             <CheckBox
                                 android:id="@+id/b30998"
@@ -1123,8 +1059,7 @@
                                 android:checked="@{form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30998(form.b30998.equals(`98`)?``:`98`)}"
 
-                                android:text="@{@string/b30998}"
-                                tools:text="@string/b30998" />
+                                android:text="@string/b30998" />
 
                             <CheckBox
                                 android:id="@+id/b30996"
@@ -1133,8 +1068,7 @@
                                 android:checked="@{form.b30996.equals(`96`)}"
                                 android:enabled="@{!form.b30998.equals(`98`)}"
                                 android:onClick="@{()->form.setB30996(form.b30996.equals(`96`)?``:`96`)}"
-                                android:text="@{@string/b30996}"
-                                tools:text="@string/b30996" />
+                                android:text="@string/b30996" />
 
                             <EditText
                                 android:id="@+id/b30996x"
@@ -1179,8 +1113,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b310}"
-                                tools:text="@string/b310" />
+                                android:text="@string/b310" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -1196,8 +1129,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b310.equals(`1`)}"
                                 android:onClick="@{()->form.setB310(`1`)}"
-                                android:text="@{@string/b31001"
-                                tools:text="@string/b31001" />
+                                android:text="@string/b31001" />
 
                             <RadioButton
                                 android:id="@+id/b31002"
@@ -1206,8 +1138,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b310.equals(`2`)}"
                                 android:onClick="@{()->form.setB310(`2`)}"
-                                android:text="@{@string/b31002"
-                                tools:text="@string/b31002" />
+                                android:text="@string/b31002" />
 
                             <RadioButton
                                 android:id="@+id/b31098"
@@ -1217,8 +1148,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b310.equals(`98`)}"
                                 android:onClick="@{()->form.setB310(`98`)}"
-                                android:text="@{@string/b31098"
-                                tools:text="@string/b31098" />
+                                android:text="@string/b31098" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1228,8 +1158,7 @@
                     style="@style/info"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@{@string/b3t3}"
-                    tools:text="@string/b3t3" />
+                    android:text="@string/b3t3" />
 
                 <!-- b301b Radio -->
                 <androidx.cardview.widget.CardView
@@ -1256,8 +1185,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b301b}"
-                                tools:text="@string/b301b" />
+                                android:text="@string/b301b" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -1273,8 +1201,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b301b.equals(`1`)}"
                                 android:onClick="@{()->form.setB301b(`1`)}"
-                                android:text="@{@string/b301b01"
-                                tools:text="@string/b301b01" />
+                                android:text="@string/b301b01" />
 
                             <RadioButton
                                 android:id="@+id/b301b02"
@@ -1283,8 +1210,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b301b.equals(`2`)}"
                                 android:onClick="@{()->form.setB301b(`2`)}"
-                                android:text="@{@string/b301b02"
-                                tools:text="@string/b301b02" />
+                                android:text="@string/b301b02" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1314,8 +1240,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b302b}"
-                                tools:text="@string/b302b" />
+                                android:text="@string/b302b" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -1331,8 +1256,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b302b.equals(`1`)}"
                                 android:onClick="@{()->form.setB302b(`1`)}"
-                                android:text="@{@string/b302b01"
-                                tools:text="@string/b302b01" />
+                                android:text="@string/b302b01" />
 
                             <RadioButton
                                 android:id="@+id/b302b02"
@@ -1341,8 +1265,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b302b.equals(`2`)}"
                                 android:onClick="@{()->form.setB302b(`2`)}"
-                                android:text="@{@string/b302b02"
-                                tools:text="@string/b302b02" />
+                                android:text="@string/b302b02" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1372,8 +1295,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b303b}"
-                                tools:text="@string/b303b" />
+                                android:text="@string/b303b" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -1389,8 +1311,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b303b.equals(`1`)}"
                                 android:onClick="@{()->form.setB303b(`1`)}"
-                                android:text="@{@string/b303b01"
-                                tools:text="@string/b303b01" />
+                                android:text="@string/b303b01" />
 
                             <RadioButton
                                 android:id="@+id/b303b02"
@@ -1399,8 +1320,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b303b.equals(`2`)}"
                                 android:onClick="@{()->form.setB303b(`2`)}"
-                                android:text="@{@string/b303b02"
-                                tools:text="@string/b303b02" />
+                                android:text="@string/b303b02" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1431,8 +1351,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b304b}"
-                                tools:text="@string/b304b" />
+                                android:text="@string/b304b" />
                         </LinearLayout>
 
                         <LinearLayout
@@ -1449,8 +1368,7 @@
                                 android:checked="@{form.b304b01.equals(`1`)}"
                                 android:onClick="@{()->form.setB304b01(form.b304b01.equals(`1`)?``:`1`)}"
 
-                                android:text="@{@string/b304b01}"
-                                tools:text="@string/b304b01" />
+                                android:text="@string/b304b01" />
 
                             <CheckBox
                                 android:id="@+id/b304b02"
@@ -1459,8 +1377,7 @@
                                 android:checked="@{form.b304b02.equals(`2`)}"
                                 android:onClick="@{()->form.setB304b02(form.b304b02.equals(`2`)?``:`2`)}"
 
-                                android:text="@{@string/b304b02}"
-                                tools:text="@string/b304b02" />
+                                android:text="@string/b304b02" />
 
                             <CheckBox
                                 android:id="@+id/b304b03"
@@ -1469,8 +1386,7 @@
                                 android:checked="@{form.b304b03.equals(`3`)}"
                                 android:onClick="@{()->form.setB304b03(form.b304b03.equals(`3`)?``:`3`)}"
 
-                                android:text="@{@string/b304b03}"
-                                tools:text="@string/b304b03" />
+                                android:text="@string/b304b03" />
 
                             <CheckBox
                                 android:id="@+id/b304b04"
@@ -1479,8 +1395,7 @@
                                 android:checked="@{form.b304b04.equals(`4`)}"
                                 android:onClick="@{()->form.setB304b04(form.b304b04.equals(`4`)?``:`4`)}"
 
-                                android:text="@{@string/b304b04}"
-                                tools:text="@string/b304b04" />
+                                android:text="@string/b304b04" />
 
                             <CheckBox
                                 android:id="@+id/b304b05"
@@ -1489,8 +1404,7 @@
                                 android:checked="@{form.b304b05.equals(`5`)}"
                                 android:onClick="@{()->form.setB304b05(form.b304b05.equals(`5`)?``:`5`)}"
 
-                                android:text="@{@string/b304b05}"
-                                tools:text="@string/b304b05" />
+                                android:text="@string/b304b05" />
 
                             <CheckBox
                                 android:id="@+id/b304b06"
@@ -1499,8 +1413,7 @@
                                 android:checked="@{form.b304b06.equals(`6`)}"
                                 android:onClick="@{()->form.setB304b06(form.b304b06.equals(`6`)?``:`6`)}"
 
-                                android:text="@{@string/b304b06}"
-                                tools:text="@string/b304b06" />
+                                android:text="@string/b304b06" />
 
                             <CheckBox
                                 android:id="@+id/b304b07"
@@ -1509,8 +1422,7 @@
                                 android:checked="@{form.b304b07.equals(`7`)}"
                                 android:onClick="@{()->form.setB304b07(form.b304b07.equals(`7`)?``:`7`)}"
 
-                                android:text="@{@string/b304b07}"
-                                tools:text="@string/b304b07" />
+                                android:text="@string/b304b07" />
 
                             <CheckBox
                                 android:id="@+id/b304b08"
@@ -1519,8 +1431,7 @@
                                 android:checked="@{form.b304b08.equals(`8`)}"
                                 android:onClick="@{()->form.setB304b08(form.b304b08.equals(`8`)?``:`8`)}"
 
-                                android:text="@{@string/b304b08}"
-                                tools:text="@string/b304b08" />
+                                android:text="@string/b304b08" />
 
                             <CheckBox
                                 android:id="@+id/b304b09"
@@ -1529,8 +1440,7 @@
                                 android:checked="@{form.b304b09.equals(`9`)}"
                                 android:onClick="@{()->form.setB304b09(form.b304b09.equals(`9`)?``:`9`)}"
 
-                                android:text="@{@string/b304b09}"
-                                tools:text="@string/b304b09" />
+                                android:text="@string/b304b09" />
 
                             <CheckBox
                                 android:id="@+id/b304b10"
@@ -1539,8 +1449,7 @@
                                 android:checked="@{form.b304b10.equals(`10`)}"
                                 android:onClick="@{()->form.setB304b10(form.b304b10.equals(`10`)?``:`10`)}"
 
-                                android:text="@{@string/b304b10}"
-                                tools:text="@string/b304b10" />
+                                android:text="@string/b304b10" />
 
                             <CheckBox
                                 android:id="@+id/b304b96"
@@ -1549,8 +1458,7 @@
 
                                 android:checked="@{form.b304b96.equals(`96`)}"
                                 android:onClick="@{()->form.setB304b96(form.b304b96.equals(`96`)?``:`96`)}"
-                                android:text="@{@string/b304b96}"
-                                tools:text="@string/b304b96" />
+                                android:text="@string/b304b96" />
 
                             <EditText
                                 android:id="@+id/b304b96x"
@@ -1595,8 +1503,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b305b}"
-                                tools:text="@string/b305b" />
+                                android:text="@string/b305b" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -1612,8 +1519,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b305b.equals(`1`)}"
                                 android:onClick="@{()->form.setB305b(`1`)}"
-                                android:text="@{@string/b305b01"
-                                tools:text="@string/b305b01" />
+                                android:text="@string/b305b01" />
 
                             <RadioButton
                                 android:id="@+id/b305b02"
@@ -1622,8 +1528,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b305b.equals(`2`)}"
                                 android:onClick="@{()->form.setB305b(`2`)}"
-                                android:text="@{@string/b305b02"
-                                tools:text="@string/b305b02" />
+                                android:text="@string/b305b02" />
 
                             <RadioButton
                                 android:id="@+id/b305b97"
@@ -1633,8 +1538,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b305b.equals(`97`)}"
                                 android:onClick="@{()->form.setB305b(`97`)}"
-                                android:text="@{@string/b305b97"
-                                tools:text="@string/b305b97" />
+                                android:text="@string/b305b97" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1664,8 +1568,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b306b}"
-                                tools:text="@string/b306b" />
+                                android:text="@string/b306b" />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
@@ -1681,8 +1584,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`1`)}"
                                 android:onClick="@{()->form.setB306b(`1`)}"
-                                android:text="@{@string/b306b01"
-                                tools:text="@string/b306b01" />
+                                android:text="@string/b306b01" />
 
                             <RadioButton
                                 android:id="@+id/b306b02"
@@ -1690,8 +1592,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`2`)}"
                                 android:onClick="@{()->form.setB306b(`2`)}"
-                                android:text="@{@string/b306b02"
-                                tools:text="@string/b306b02" />
+                                android:text="@string/b306b02" />
 
                             <RadioButton
                                 android:id="@+id/b306b03"
@@ -1699,8 +1600,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`3`)}"
                                 android:onClick="@{()->form.setB306b(`3`)}"
-                                android:text="@{@string/b306b03"
-                                tools:text="@string/b306b03" />
+                                android:text="@string/b306b03" />
 
                             <RadioButton
                                 android:id="@+id/b306b04"
@@ -1708,8 +1608,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`4`)}"
                                 android:onClick="@{()->form.setB306b(`4`)}"
-                                android:text="@{@string/b306b04"
-                                tools:text="@string/b306b04" />
+                                android:text="@string/b306b04" />
 
                             <RadioButton
                                 android:id="@+id/b306b05"
@@ -1717,8 +1616,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`5`)}"
                                 android:onClick="@{()->form.setB306b(`5`)}"
-                                android:text="@{@string/b306b05"
-                                tools:text="@string/b306b05" />
+                                android:text="@string/b306b05" />
 
                             <RadioButton
                                 android:id="@+id/b306b06"
@@ -1726,8 +1624,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`6`)}"
                                 android:onClick="@{()->form.setB306b(`6`)}"
-                                android:text="@{@string/b306b06"
-                                tools:text="@string/b306b06" />
+                                android:text="@string/b306b06" />
 
                             <RadioButton
                                 android:id="@+id/b306b07"
@@ -1735,8 +1632,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`7`)}"
                                 android:onClick="@{()->form.setB306b(`7`)}"
-                                android:text="@{@string/b306b07"
-                                tools:text="@string/b306b07" />
+                                android:text="@string/b306b07" />
 
                             <RadioButton
                                 android:id="@+id/b306b08"
@@ -1744,8 +1640,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`8`)}"
                                 android:onClick="@{()->form.setB306b(`8`)}"
-                                android:text="@{@string/b306b08"
-                                tools:text="@string/b306b08" />
+                                android:text="@string/b306b08" />
 
                             <RadioButton
                                 android:id="@+id/b306b09"
@@ -1753,8 +1648,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`9`)}"
                                 android:onClick="@{()->form.setB306b(`9`)}"
-                                android:text="@{@string/b306b09"
-                                tools:text="@string/b306b09" />
+                                android:text="@string/b306b09" />
 
                             <RadioButton
                                 android:id="@+id/b306b98"
@@ -1763,8 +1657,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`98`)}"
                                 android:onClick="@{()->form.setB306b(`98`)}"
-                                android:text="@{@string/b306b98"
-                                tools:text="@string/b306b98" />
+                                android:text="@string/b306b98" />
 
                             <RadioButton
                                 android:id="@+id/b306b96"
@@ -1772,8 +1665,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b306b.equals(`96`)}"
                                 android:onClick="@{()->form.setB306b(`96`)}"
-                                android:text="@{@string/b306b96}"
-                                tools:text="@string/b306b96" />
+                                android:text="@string/b306b96" />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
@@ -1798,8 +1690,7 @@
                     style="@style/info"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@{@string/b3t4}"
-                    tools:text="@string/b3t4" />
+                    android:text="@string/b3t4" />
 
                 <!-- b301c Radio -->
                 <androidx.cardview.widget.CardView
@@ -1826,8 +1717,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b301c}"
-                                tools:text="@string/b301c" />
+                                android:text="@string/b301c" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -1843,8 +1733,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b301c.equals(`1`)}"
                                 android:onClick="@{()->form.setB301c(`1`)}"
-                                android:text="@{@string/b301c01"
-                                tools:text="@string/b301c01" />
+                                android:text="@string/b301c01" />
 
                             <RadioButton
                                 android:id="@+id/b301c02"
@@ -1853,8 +1742,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b301c.equals(`2`)}"
                                 android:onClick="@{()->form.setB301c(`2`)}"
-                                android:text="@{@string/b301c02"
-                                tools:text="@string/b301c02" />
+                                android:text="@string/b301c02" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1884,8 +1772,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b302c}"
-                                tools:text="@string/b302c" />
+                                android:text="@string/b302c" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -1901,8 +1788,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b302c.equals(`1`)}"
                                 android:onClick="@{()->form.setB302c(`1`)}"
-                                android:text="@{@string/b302c01"
-                                tools:text="@string/b302c01" />
+                                android:text="@string/b302c01" />
 
                             <RadioButton
                                 android:id="@+id/b302c02"
@@ -1911,8 +1797,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b302c.equals(`2`)}"
                                 android:onClick="@{()->form.setB302c(`2`)}"
-                                android:text="@{@string/b302c02"
-                                tools:text="@string/b302c02" />
+                                android:text="@string/b302c02" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -1942,8 +1827,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b303c}"
-                                tools:text="@string/b303c" />
+                                android:text="@string/b303c" />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
@@ -1959,8 +1843,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b303c.equals(`1`)}"
                                 android:onClick="@{()->form.setB303c(`1`)}"
-                                android:text="@{@string/b303c01"
-                                tools:text="@string/b303c01" />
+                                android:text="@string/b303c01" />
 
                             <RadioButton
                                 android:id="@+id/b303c02"
@@ -1968,8 +1851,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b303c.equals(`2`)}"
                                 android:onClick="@{()->form.setB303c(`2`)}"
-                                android:text="@{@string/b303c02"
-                                tools:text="@string/b303c02" />
+                                android:text="@string/b303c02" />
 
                             <RadioButton
                                 android:id="@+id/b303c03"
@@ -1977,8 +1859,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b303c.equals(`3`)}"
                                 android:onClick="@{()->form.setB303c(`3`)}"
-                                android:text="@{@string/b303c03"
-                                tools:text="@string/b303c03" />
+                                android:text="@string/b303c03" />
 
                             <RadioButton
                                 android:id="@+id/b303c04"
@@ -1986,8 +1867,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b303c.equals(`4`)}"
                                 android:onClick="@{()->form.setB303c(`4`)}"
-                                android:text="@{@string/b303c04"
-                                tools:text="@string/b303c04" />
+                                android:text="@string/b303c04" />
 
                             <RadioButton
                                 android:id="@+id/b303c05"
@@ -1995,8 +1875,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b303c.equals(`5`)}"
                                 android:onClick="@{()->form.setB303c(`5`)}"
-                                android:text="@{@string/b303c05"
-                                tools:text="@string/b303c05" />
+                                android:text="@string/b303c05" />
 
                             <RadioButton
                                 android:id="@+id/b303c96"
@@ -2004,8 +1883,7 @@
                                 android:layout_height="match_parent"
                                 android:checked="@{form.b303c.equals(`96`)}"
                                 android:onClick="@{()->form.setB303c(`96`)}"
-                                android:text="@{@string/b303c96}"
-                                tools:text="@string/b303c96" />
+                                android:text="@string/b303c96" />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
@@ -2050,8 +1928,7 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@{@string/b304c}"
-                                tools:text="@string/b304c" />
+                                android:text="@string/b304c" />
                         </LinearLayout>
 
                         <RadioGroup
@@ -2067,8 +1944,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b304c.equals(`1`)}"
                                 android:onClick="@{()->form.setB304c(`1`)}"
-                                android:text="@{@string/b304c01"
-                                tools:text="@string/b304c01" />
+                                android:text="@string/b304c01" />
 
                             <RadioButton
                                 android:id="@+id/b304c02"
@@ -2077,8 +1953,7 @@
                                 android:layout_weight="1"
                                 android:checked="@{form.b304c.equals(`2`)}"
                                 android:onClick="@{()->form.setB304c(`2`)}"
-                                android:text="@{@string/b304c02"
-                                tools:text="@string/b304c02" />
+                                android:text="@string/b304c02" />
                         </RadioGroup>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>

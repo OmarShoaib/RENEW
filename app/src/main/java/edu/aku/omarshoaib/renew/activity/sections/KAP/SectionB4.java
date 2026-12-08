@@ -50,8 +50,7 @@ public class SectionB4 extends BaseActivity {
     public void btnContinue(View view) {
         if (!formValidation()) return;
         FormKAP.SB4.saveData(sB4);
-        AppConstants.gotoActivity(activity, Integer.parseInt(MainApp.formKAP.getSA1().getA103m()) < 6 ?
-                SectionC.class : SectionD.class, true);
+        AppConstants.gotoActivity(activity, SectionC.class, true);
     }
 
     public void btnEnd(View view) {

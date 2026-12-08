@@ -13,6 +13,7 @@ import edu.aku.omarshoaib.renew.activity.BaseActivity;
 import edu.aku.omarshoaib.renew.database.AppDatabase;
 import edu.aku.omarshoaib.renew.databinding.ActivitySectionC1Binding;
 import edu.aku.omarshoaib.renew.global.AppConstants;
+import edu.aku.omarshoaib.renew.global.MainApp;
 import edu.aku.omarshoaib.renew.model.FormKAP;
 
 public class SectionC extends BaseActivity {
@@ -40,7 +41,9 @@ public class SectionC extends BaseActivity {
         initUI();
     }
 
-    private void initUI() {}
+    private void initUI() {
+        bi.fldGrpCVc104.setVisibility(Integer.parseInt(MainApp.formKAP.getSA1().getA103m()) < 6 ? View.VISIBLE : View.GONE);
+    }
 
     private boolean formValidation() {
         return Validator.emptyCheckingContainer(activity, bi.GrpName);

@@ -43,7 +43,14 @@ public class SectionA3 extends BaseActivity {
     private void initUI() {}
 
     private boolean formValidation() {
-        return Validator.emptyCheckingContainer(activity, bi.GrpName);
+        if(!Validator.emptyCheckingContainer(this, bi.GrpName)) return false;
+
+        int age = Integer.parseInt(sA3.getA302());
+        if(age < 18) {
+            return Validator.emptyCustomTextBox(activity, bi.a301y, "Age cannot be less then 18");
+        }
+
+        return true;
     }
 
     public void btnContinue(View view) {
