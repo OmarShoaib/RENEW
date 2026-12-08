@@ -37,7 +37,7 @@
                     style="@style/info"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/c1t2"/>
+                    android:text="@string/c1t2" />
 
                 <!-- c101 Radio -->
                 <androidx.cardview.widget.CardView
@@ -371,6 +371,15 @@
                                 android:text="@string/c10406" />
 
                             <CheckBox
+                                android:id="@+id/c10407"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c10407.equals(`7`)}"
+                                android:enabled="@{!form.c10498.equals(`98`)}"
+                                android:onClick="@{()->form.setC10407(form.c10407.equals(`7`)?``:`7`)}"
+                                android:text="@string/c10407" />
+
+                            <CheckBox
                                 android:id="@+id/c10498"
                                 style="@style/dont_know"
                                 android:layout_width="match_parent"
@@ -641,6 +650,35 @@
                                 android:text="@string/c108" />
                         </LinearLayout>
 
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:adjustViewBounds="true"
+                                android:scaleType="fitCenter"
+                                android:padding="6dp"
+                                android:background="@{form.c108.equals(`1`) ? @color/primary_color_accent : @android:color/transparent}"
+                                android:onClick="@{() -> form.setC108(`1`)}"
+                                android:src="@drawable/c10801" />
+
+                            <ImageView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:adjustViewBounds="true"
+                                android:scaleType="fitCenter"
+                                android:padding="6dp"
+                                android:background="@{form.c108.equals(`2`) ? @color/primary_color_accent : @android:color/transparent}"
+                                android:onClick="@{() -> form.setC108(`2`)}"
+                                android:src="@drawable/c10802" />
+
+                        </LinearLayout>
+
                         <RadioGroup
                             android:id="@+id/c108"
                             android:layout_width="match_parent"
@@ -827,13 +865,12 @@
                             android:id="@+id/c110"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="horizontal">
+                            android:orientation="vertical">
 
                             <RadioButton
                                 android:id="@+id/c110n"
-                                android:layout_width="0dp"
-                                android:layout_height="match_parent"
-                                android:layout_weight="1"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
                                 android:checked="@{form.c110.equals(`1`)}"
                                 android:onClick="@{()->form.setC110(`1`)}"
                                 android:text="@string/c110n" />
@@ -841,27 +878,33 @@
                             <com.edittextpicker.aliazaz.EditTextPicker
                                 android:id="@+id/c110nx"
                                 style="@style/Theme.AppStructure.EditTextStyle"
-                                android:layout_width="0dp"
-                                android:layout_height="match_parent"
-                                android:layout_weight="1"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
                                 android:digits="@string/digits_number"
+                                android:enabled="@{form.c110.equals(`1`)}"
                                 android:gravity="center"
                                 android:hint="#"
                                 android:inputType="number"
                                 android:maxLength="2"
                                 android:tag="c110n"
                                 android:text="@={form.c110nx}"
-                                android:enabled="@{form.c110.equals(`1`)}"
                                 app:maxValue="10"
                                 app:minValue="0"
                                 app:type="range" />
 
                             <RadioButton
+                                android:id="@+id/c11002"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c110.equals(`2`)}"
+                                android:onClick="@{()->form.setC110(`2`)}"
+                                android:text="@string/c11002" />
+
+                            <RadioButton
                                 android:id="@+id/c11098"
                                 style="@style/dont_know"
-                                android:layout_width="0dp"
-                                android:layout_height="match_parent"
-                                android:layout_weight="1"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
                                 android:checked="@{form.c110.equals(`98`)}"
                                 android:onClick="@{()->form.setC110(`98`)}"
                                 android:text="@string/c11098" />
@@ -1072,6 +1115,114 @@
                                 android:text="@={form.c11296x}"
                                 android:visibility="@{form.c11296.equals(`96`) ? View.VISIBLE : View.GONE}"
                                 tools:hint="@string/c11296"
+                                tools:ignore="Autofill" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- c112a CheckBox -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/fldGrpCVc112a"
+                    style="@style/cardView">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/quesNum"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="@string/Q_c112a" />
+
+                            <TextView
+                                style="@style/labels"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:text="@string/c112a" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/c112acheck"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:tag="0">
+
+                            <CheckBox
+                                android:id="@+id/c112a01"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c112a01.equals(`1`)}"
+                                android:enabled="@{!form.c112a98.equals(`98`)}"
+                                android:onClick="@{()->form.setC112a01(form.c112a01.equals(`1`)?``:`1`)}"
+                                android:text="@string/c112a01" />
+
+                            <CheckBox
+                                android:id="@+id/c112a02"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c112a02.equals(`2`)}"
+                                android:enabled="@{!form.c112a98.equals(`98`)}"
+                                android:onClick="@{()->form.setC112a02(form.c112a02.equals(`2`)?``:`2`)}"
+                                android:text="@string/c112a02" />
+
+                            <CheckBox
+                                android:id="@+id/c112a03"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c112a03.equals(`3`)}"
+                                android:enabled="@{!form.c112a98.equals(`98`)}"
+                                android:onClick="@{()->form.setC112a03(form.c112a03.equals(`3`)?``:`3`)}"
+                                android:text="@string/c112a03" />
+
+                            <CheckBox
+                                android:id="@+id/c112a04"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c112a04.equals(`4`)}"
+                                android:enabled="@{!form.c112a98.equals(`98`)}"
+                                android:onClick="@{()->form.setC112a04(form.c112a04.equals(`4`)?``:`4`)}"
+                                android:text="@string/c112a04" />
+
+                            <CheckBox
+                                android:id="@+id/c112a98"
+                                style="@style/dont_know"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c112a98.equals(`98`)}"
+                                android:onClick="@{()->form.setC112a98(form.c112a98.equals(`98`)?``:`98`)}"
+
+                                android:text="@string/c112a98" />
+
+                            <CheckBox
+                                android:id="@+id/c112a96"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c112a96.equals(`96`)}"
+                                android:enabled="@{!form.c112a98.equals(`98`)}"
+                                android:onClick="@{()->form.setC112a96(form.c112a96.equals(`96`)?``:`96`)}"
+                                android:text="@string/c112a96" />
+
+                            <EditText
+                                android:id="@+id/c112a96x"
+                                style="@style/Theme.AppStructure.EditTextStyle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:digits="@string/digits_all"
+                                android:hint="@string/c112a96"
+                                android:inputType="text"
+                                android:maxLength="250"
+                                android:tag="c112a96"
+                                android:text="@={form.c112a96x}"
+                                android:visibility="@{form.c112a96.equals(`96`) ? View.VISIBLE : View.GONE}"
+                                tools:hint="@string/c112a96"
                                 tools:ignore="Autofill" />
                         </LinearLayout>
                     </LinearLayout>
@@ -1545,7 +1696,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- c118 Radio -->
+                <!-- c118 CheckBox -->
                 <androidx.cardview.widget.CardView
                     android:id="@+id/fldGrpCVc118"
                     style="@style/cardView">
@@ -1570,106 +1721,251 @@
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/c118" />
+                                android:text="@{@string/c118}"
+                                tools:text="@string/c118" />
                         </LinearLayout>
 
-                        <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-                            android:id="@+id/c118"
+                        <LinearLayout
+                            android:id="@+id/c118check"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="vertical"
-                            app:columnCount="2">
+                            android:tag="0">
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11801"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`1`)}"
-                                android:onClick="@{()->form.setC118(`1`)}"
-                                android:text="@string/c11801" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11801.equals(`1`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11801(form.c11801.equals(`1`)?``:`1`)}"
+                                android:text="@{@string/c11801}"
+                                tools:text="@string/c11801" />
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11802"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`2`)}"
-                                android:onClick="@{()->form.setC118(`2`)}"
-                                android:text="@string/c11802" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11802.equals(`2`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11802(form.c11802.equals(`2`)?``:`2`)}"
+                                android:text="@{@string/c11802}"
+                                tools:text="@string/c11802" />
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11803"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`3`)}"
-                                android:onClick="@{()->form.setC118(`3`)}"
-                                android:text="@string/c11803" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11803.equals(`3`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11803(form.c11803.equals(`3`)?``:`3`)}"
+                                android:text="@{@string/c11803}"
+                                tools:text="@string/c11803" />
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11804"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`4`)}"
-                                android:onClick="@{()->form.setC118(`4`)}"
-                                android:text="@string/c11804" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11804.equals(`4`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11804(form.c11804.equals(`4`)?``:`4`)}"
+                                android:text="@{@string/c11804}"
+                                tools:text="@string/c11804" />
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11805"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`5`)}"
-                                android:onClick="@{()->form.setC118(`5`)}"
-                                android:text="@string/c11805" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11805.equals(`5`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11805(form.c11805.equals(`5`)?``:`5`)}"
+                                android:text="@{@string/c11805}"
+                                tools:text="@string/c11805" />
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11806"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`6`)}"
-                                android:onClick="@{()->form.setC118(`6`)}"
-                                android:text="@string/c11806" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11806.equals(`6`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11806(form.c11806.equals(`6`)?``:`6`)}"
+                                android:text="@{@string/c11806}"
+                                tools:text="@string/c11806" />
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11807"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`7`)}"
-                                android:onClick="@{()->form.setC118(`7`)}"
-                                android:text="@string/c11807" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11807.equals(`7`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11807(form.c11807.equals(`7`)?``:`7`)}"
+                                android:text="@{@string/c11807}"
+                                tools:text="@string/c11807" />
 
-                            <RadioButton
+                            <CheckBox
                                 android:id="@+id/c11898"
                                 style="@style/dont_know"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`98`)}"
-                                android:onClick="@{()->form.setC118(`98`)}"
-                                android:text="@string/c11898" />
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11898(form.c11898.equals(`98`)?``:`98`)}"
 
-                            <RadioButton
+                                android:text="@{@string/c11898}"
+                                tools:text="@string/c11898" />
+
+                            <CheckBox
                                 android:id="@+id/c11896"
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:checked="@{form.c118.equals(`96`)}"
-                                android:onClick="@{()->form.setC118(`96`)}"
-                                android:text="@string/c11896" />
-                        </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
+                                android:layout_height="wrap_content"
+                                android:checked="@{form.c11896.equals(`96`)}"
+                                android:enabled="@{!form.c11898.equals(`98`)}"
+                                android:onClick="@{()->form.setC11896(form.c11896.equals(`96`)?``:`96`)}"
+                                android:text="@{@string/c11896}"
+                                tools:text="@string/c11896" />
 
-                        <EditText
-                            android:id="@+id/c11896x"
-                            style="@style/Theme.AppStructure.EditTextStyle"
-                            android:layout_width="match_parent"
-                            android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
-                            android:hint="@string/c11896"
-                            android:inputType="text"
-                            android:maxLength="250"
-                            android:tag="c11896"
-                            android:text="@={form.c11896x}"
-                            android:visibility="@{form.c118.equals(`96`) ? View.VISIBLE : View.GONE}"
-                            tools:hint="@string/c11896"
-                            tools:ignore="Autofill" />
+                            <EditText
+                                android:id="@+id/c11896x"
+                                style="@style/Theme.AppStructure.EditTextStyle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:digits="@string/digits_all"
+                                android:hint="@{@string/c11896}"
+                                android:inputType="text"
+                                android:maxLength="250"
+                                android:tag="c11896"
+                                android:text="@={form.c11896x}"
+                                android:visibility="@{form.c11896.equals(`96`) ? View.VISIBLE : View.GONE}"
+                                tools:hint="@string/c11896"
+                                tools:ignore="Autofill" />
+                        </LinearLayout>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
+                <!--
+                                &lt;!&ndash; c118 Radio &ndash;&gt;
+                                <androidx.cardview.widget.CardView
+                                    android:id="@+id/fldGrpCVc118"
+                                    style="@style/cardView">
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical">
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:orientation="horizontal">
+
+                                            <TextView
+                                                style="@style/quesNum"
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="match_parent"
+                                                android:text="@string/Q_c118" />
+
+                                            <TextView
+                                                style="@style/labels"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:text="@string/c118" />
+                                        </LinearLayout>
+
+                                        <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
+                                            android:id="@+id/c118"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:orientation="vertical"
+                                            app:columnCount="2">
+
+                                            <RadioButton
+                                                android:id="@+id/c11801"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`1`)}"
+                                                android:onClick="@{()->form.setC118(`1`)}"
+                                                android:text="@string/c11801" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11802"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`2`)}"
+                                                android:onClick="@{()->form.setC118(`2`)}"
+                                                android:text="@string/c11802" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11803"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`3`)}"
+                                                android:onClick="@{()->form.setC118(`3`)}"
+                                                android:text="@string/c11803" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11804"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`4`)}"
+                                                android:onClick="@{()->form.setC118(`4`)}"
+                                                android:text="@string/c11804" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11805"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`5`)}"
+                                                android:onClick="@{()->form.setC118(`5`)}"
+                                                android:text="@string/c11805" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11806"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`6`)}"
+                                                android:onClick="@{()->form.setC118(`6`)}"
+                                                android:text="@string/c11806" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11807"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`7`)}"
+                                                android:onClick="@{()->form.setC118(`7`)}"
+                                                android:text="@string/c11807" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11898"
+                                                style="@style/dont_know"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`98`)}"
+                                                android:onClick="@{()->form.setC118(`98`)}"
+                                                android:text="@string/c11898" />
+
+                                            <RadioButton
+                                                android:id="@+id/c11896"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:checked="@{form.c118.equals(`96`)}"
+                                                android:onClick="@{()->form.setC118(`96`)}"
+                                                android:text="@string/c11896" />
+                                        </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
+
+                                        <EditText
+                                            android:id="@+id/c11896x"
+                                            style="@style/Theme.AppStructure.EditTextStyle"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="match_parent"
+                                            android:digits="@string/digits_all"
+                                            android:hint="@string/c11896"
+                                            android:inputType="text"
+                                            android:maxLength="250"
+                                            android:tag="c11896"
+                                            android:text="@={form.c11896x}"
+                                            android:visibility="@{form.c118.equals(`96`) ? View.VISIBLE : View.GONE}"
+                                            tools:hint="@string/c11896"
+                                            tools:ignore="Autofill" />
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>-->
 
                 <!--EndButtons Layout-->
                 <edu.aku.omarshoaib.renew.global.views.AppEndButtons

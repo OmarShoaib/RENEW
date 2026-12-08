@@ -42,7 +42,7 @@ public class SectionC extends BaseActivity {
     }
 
     private void initUI() {
-        bi.fldGrpCVc104.setVisibility(Integer.parseInt(MainApp.formKAP.getSA1().getA103m()) < 6 ? View.VISIBLE : View.GONE);
+//        bi.fldGrpCVc104.setVisibility(Integer.parseInt(MainApp.formKAP.getSA1().getA103m()) < 6 ? View.VISIBLE : View.GONE);
     }
 
     private boolean formValidation() {

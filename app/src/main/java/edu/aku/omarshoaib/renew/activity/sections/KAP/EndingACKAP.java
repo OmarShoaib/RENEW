@@ -27,7 +27,6 @@ import edu.aku.omarshoaib.renew.activity.ModuleAC;
 import edu.aku.omarshoaib.renew.database.AppDatabase;
 import edu.aku.omarshoaib.renew.databinding.ActivityEndingBinding;
 import edu.aku.omarshoaib.renew.databinding.KapEndingActivityBinding;
-import edu.aku.omarshoaib.renew.databinding.KapEndingActivityBindingImpl;
 import edu.aku.omarshoaib.renew.global.AppConstants;
 import edu.aku.omarshoaib.renew.global.DateUtils;
 import edu.aku.omarshoaib.renew.global.MainApp;

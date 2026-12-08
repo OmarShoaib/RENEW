@@ -1013,6 +1013,7 @@
     <string name="a10201">Yes</string>
     <string name="a10202">No</string>
     <string name="a103">How old is your younger child? (Age in months)</string>
+    <string name="a103y">Years</string>
     <string name="a103m">Months</string>
     <string name="a103d">Days</string>
     <string name="a104">Has written consent or assent been obtained?</string>
@@ -1707,6 +1708,7 @@ RECORD ALL MENTIONED</string>
     <string name="c10404">Animal milk</string>
     <string name="c10405">Juice/other drinks</string>
     <string name="c10406">Porridge/other foods</string>
+    <string name="c10407">No infant &lt;6 months in the household</string>
     <string name="c10498">Don’t know/no answer</string>
     <string name="c105">How confident do you feel that you can continue breastfeeding your baby during an emergency or stressful situation?</string>
     <string name="c10501">Not confident</string>
@@ -1735,6 +1737,7 @@ RECORD ALL MENTIONED</string>
     <string name="c10996">Other</string>
     <string name="c110">How many times did (name of the baby) eat foods, that is meals and snacks other than liquids yesterday during the day or at night?</string>
     <string name="c110n">Numbers</string>
+    <string name="c11002">Does not have a child under 2 years age</string>
     <string name="c11098">Don’t know</string>
     <string name="c111">Do you know any ways to encourage young children to eat? [Do not read; select all mentioned.]</string>
     <string name="c11101">Give attention/talk kindly</string>
@@ -1744,14 +1747,20 @@ RECORD ALL MENTIONED</string>
     <string name="c11105">Force/punish</string>
     <string name="c11198">Don’t know</string>
     <string name="c1t4">Section C. Maternal nutrition during pregnancy and lactation</string>
-    <string name="c112">For a pregnant woman: How should a pregnant woman eat in comparison with a non–pregnant woman to provide good nutrition to her baby and help him grow? Please list four practices she should do.
-For a lactating woman: How should a lactating woman eat in comparison with a non–lactating woman to be healthy and produce more breastmilk? Please list four practices she should do.</string>
+    <string name="c112">For a pregnant woman: How should a pregnant woman eat in comparison with a non–pregnant woman to provide good nutrition to her baby and help him grow? Please list four practices she should do.</string>
     <string name="c11201">Eat more/more frequently</string>
     <string name="c11202">Eat more protein–rich foods</string>
     <string name="c11203">Eat more iron–rich foods</string>
     <string name="c11204">Use iodized salt when preparing meals</string>
     <string name="c11298">Don’t know</string>
     <string name="c11296">Other</string>
+    <string name="c112a">For a lactating woman: How should a lactating woman eat in comparison with a non–lactating woman to be healthy and produce more breastmilk? Please list four practices she should do.</string>
+    <string name="c112a01">Eat more/more frequently</string>
+    <string name="c112a02">Eat more protein–rich foods</string>
+    <string name="c112a03">Eat more iron–rich foods</string>
+    <string name="c112a04">Use iodized salt when preparing meals</string>
+    <string name="c112a98">Don’t know</string>
+    <string name="c112a96">Other</string>
     <string name="c113">How good do you think it is for a pregnant woman to eat additional food or eat more frequently during pregnancy?</string>
     <string name="c11301">Not Good</string>
     <string name="c11302">Not Sure</string>
@@ -2446,6 +2455,7 @@ For a lactating woman: How should a lactating woman eat in comparison with a non
     <string name='Q_c110' translatable='false'>c110</string>
     <string name='Q_c111' translatable='false'>c111</string>
     <string name='Q_c112' translatable='false'>c112</string>
+    <string name='Q_c112a' translatable='false'>c112a</string>
     <string name='Q_c113' translatable='false'>c113</string>
     <string name='Q_c114' translatable='false'>c114</string>
     <string name='Q_c115' translatable='false'>c115</string>
