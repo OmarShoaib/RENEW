@@ -2093,6 +2093,7 @@ public class FormKAP extends FormBaseModel {
         public void setB303(String b303) {
             this.b303 = b303;
             if(!b303.equals("1")) {
+                setB30497("97");
                 setB30497(_EMPTY_);
                 clearB305();
             }
