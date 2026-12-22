@@ -325,7 +325,8 @@ public class FormKAP extends FormBaseModel {
 
         public void setA104(String a104) {
             this.a104 = a104;
-            setA105(a104.equals("1") ? this.a105 : _EMPTY_);
+//            setA105(a104.equals("1") ? this.a105 : _EMPTY_);
+            setA106(a104.equals("1") ? this.a106 : _EMPTY_);
             notifyPropertyChanged(BR.a104);
         }
 
@@ -336,7 +337,6 @@ public class FormKAP extends FormBaseModel {
 
         public void setA105(String a105) {
             this.a105 = a105;
-            setA106(a105.equals("1") ? this.a106 : _EMPTY_);
             notifyPropertyChanged(BR.a105);
         }
 
@@ -2092,6 +2092,34 @@ public class FormKAP extends FormBaseModel {
 
         public void setB303(String b303) {
             this.b303 = b303;
+            if (!b303.equals("1")) {
+                setB30401(_EMPTY_);
+                setB30402(_EMPTY_);
+                setB30403(_EMPTY_);
+                setB30404(_EMPTY_);
+                setB30405(_EMPTY_);
+                setB30406(_EMPTY_);
+                setB30407(_EMPTY_);
+                setB30408(_EMPTY_);
+                setB30409(_EMPTY_);
+                setB30410(_EMPTY_);
+                setB30411(_EMPTY_);
+                setB30497(_EMPTY_);
+                setB30496(_EMPTY_);
+                setB30496x(_EMPTY_);
+                setB30501(_EMPTY_);
+                setB30502(_EMPTY_);
+                setB30503(_EMPTY_);
+                setB30504(_EMPTY_);
+                setB30505(_EMPTY_);
+                setB30506(_EMPTY_);
+                setB30507(_EMPTY_);
+                setB30508(_EMPTY_);
+                setB30509(_EMPTY_);
+                setB30510(_EMPTY_);
+                setB30596(_EMPTY_);
+                setB30596x(_EMPTY_);
+            }
             notifyPropertyChanged(BR.b303);
         }
 
