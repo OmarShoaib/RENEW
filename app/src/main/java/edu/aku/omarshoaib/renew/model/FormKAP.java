@@ -2092,33 +2092,9 @@ public class FormKAP extends FormBaseModel {
 
         public void setB303(String b303) {
             this.b303 = b303;
-            if (!b303.equals("1")) {
-                setB30401(_EMPTY_);
-                setB30402(_EMPTY_);
-                setB30403(_EMPTY_);
-                setB30404(_EMPTY_);
-                setB30405(_EMPTY_);
-                setB30406(_EMPTY_);
-                setB30407(_EMPTY_);
-                setB30408(_EMPTY_);
-                setB30409(_EMPTY_);
-                setB30410(_EMPTY_);
-                setB30411(_EMPTY_);
+            if(!b303.equals("1")) {
                 setB30497(_EMPTY_);
-                setB30496(_EMPTY_);
-                setB30496x(_EMPTY_);
-                setB30501(_EMPTY_);
-                setB30502(_EMPTY_);
-                setB30503(_EMPTY_);
-                setB30504(_EMPTY_);
-                setB30505(_EMPTY_);
-                setB30506(_EMPTY_);
-                setB30507(_EMPTY_);
-                setB30508(_EMPTY_);
-                setB30509(_EMPTY_);
-                setB30510(_EMPTY_);
-                setB30596(_EMPTY_);
-                setB30596x(_EMPTY_);
+                clearB305();
             }
             notifyPropertyChanged(BR.b303);
         }
@@ -2276,6 +2252,20 @@ public class FormKAP extends FormBaseModel {
         public void setB30496x(String b30496x) {
             this.b30496x = b30496x;
             notifyPropertyChanged(BR.b30496x);
+        }
+
+        private void clearB305() {
+            setB30501(_EMPTY_);
+            setB30502(_EMPTY_);
+            setB30503(_EMPTY_);
+            setB30504(_EMPTY_);
+            setB30505(_EMPTY_);
+            setB30506(_EMPTY_);
+            setB30507(_EMPTY_);
+            setB30508(_EMPTY_);
+            setB30509(_EMPTY_);
+            setB30510(_EMPTY_);
+            setB30596(_EMPTY_);
         }
 
         @Bindable

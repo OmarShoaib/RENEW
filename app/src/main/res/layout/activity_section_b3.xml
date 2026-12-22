@@ -222,330 +222,335 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- b304 CheckBox -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVb304"
-                    style="@style/cardView"
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
                     android:visibility="@{form.b303.equals(`1`) ? View.VISIBLE : View.GONE}">
 
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                    <!-- b304 CheckBox -->
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/fldGrpCVb304"
+                        style="@style/cardView">
 
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="horizontal">
+                            android:orientation="vertical">
 
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_b304" />
-
-                            <TextView
-                                style="@style/labels"
+                            <LinearLayout
                                 android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/b304" />
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    style="@style/quesNum"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:text="@string/Q_b304" />
+
+                                <TextView
+                                    style="@style/labels"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="@string/b304" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/b304check"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:tag="0">
+
+                                <CheckBox
+                                    android:id="@+id/b30401"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30401.equals(`1`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30401(form.b30401.equals(`1`)?``:`1`)}"
+                                    android:text="@string/b30401" />
+
+                                <CheckBox
+                                    android:id="@+id/b30402"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30402.equals(`2`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30402(form.b30402.equals(`2`)?``:`2`)}"
+                                    android:text="@string/b30402" />
+
+                                <CheckBox
+                                    android:id="@+id/b30403"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30403.equals(`3`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30403(form.b30403.equals(`3`)?``:`3`)}"
+                                    android:text="@string/b30403" />
+
+                                <CheckBox
+                                    android:id="@+id/b30404"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30404.equals(`4`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30404(form.b30404.equals(`4`)?``:`4`)}"
+                                    android:text="@string/b30404" />
+
+                                <CheckBox
+                                    android:id="@+id/b30405"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30405.equals(`5`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30405(form.b30405.equals(`5`)?``:`5`)}"
+                                    android:text="@string/b30405" />
+
+                                <CheckBox
+                                    android:id="@+id/b30406"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30406.equals(`6`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30406(form.b30406.equals(`6`)?``:`6`)}"
+                                    android:text="@string/b30406" />
+
+                                <CheckBox
+                                    android:id="@+id/b30407"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30407.equals(`7`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30407(form.b30407.equals(`7`)?``:`7`)}"
+                                    android:text="@string/b30407" />
+
+                                <CheckBox
+                                    android:id="@+id/b30408"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30408.equals(`8`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30408(form.b30408.equals(`8`)?``:`8`)}"
+                                    android:text="@string/b30408" />
+
+                                <CheckBox
+                                    android:id="@+id/b30409"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30409.equals(`9`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30409(form.b30409.equals(`9`)?``:`9`)}"
+                                    android:text="@string/b30409" />
+
+                                <CheckBox
+                                    android:id="@+id/b30410"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30410.equals(`10`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30410(form.b30410.equals(`10`)?``:`10`)}"
+                                    android:text="@string/b30410" />
+
+                                <CheckBox
+                                    android:id="@+id/b30411"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30411.equals(`11`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30411(form.b30411.equals(`11`)?``:`11`)}"
+                                    android:text="@string/b30411" />
+
+                                <CheckBox
+                                    android:id="@+id/b30497"
+                                    style="@style/dont_know"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30497(form.b30497.equals(`97`)?``:`97`)}"
+
+                                    android:text="@string/b30497" />
+
+                                <CheckBox
+                                    android:id="@+id/b30496"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30496.equals(`96`)}"
+                                    android:enabled="@{!form.b30497.equals(`97`)}"
+                                    android:onClick="@{()->form.setB30496(form.b30496.equals(`96`)?``:`96`)}"
+                                    android:text="@string/b30496" />
+
+                                <EditText
+                                    android:id="@+id/b30496x"
+                                    style="@style/Theme.AppStructure.EditTextStyle"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:digits="@string/digits_all"
+                                    android:hint="@{@string/b30496}"
+                                    android:inputType="text"
+                                    android:maxLength="250"
+                                    android:tag="b30496"
+                                    android:text="@={form.b30496x}"
+                                    android:visibility="@{form.b30496.equals(`96`) ? View.VISIBLE : View.GONE}"
+                                    tools:hint="@string/b30496"
+                                    tools:ignore="Autofill" />
+                            </LinearLayout>
                         </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- b305 CheckBox -->
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/fldGrpCVb305"
+                        style="@style/cardView">
 
                         <LinearLayout
-                            android:id="@+id/b304check"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:tag="0">
+                            android:orientation="vertical">
 
-                            <CheckBox
-                                android:id="@+id/b30401"
+                            <LinearLayout
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:checked="@{form.b30401.equals(`1`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30401(form.b30401.equals(`1`)?``:`1`)}"
-                                android:text="@string/b30401" />
+                                android:orientation="horizontal">
 
-                            <CheckBox
-                                android:id="@+id/b30402"
+                                <TextView
+                                    style="@style/quesNum"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:text="@string/Q_b305" />
+
+                                <TextView
+                                    style="@style/labels"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="@string/b305" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/b305check"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:checked="@{form.b30402.equals(`2`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30402(form.b30402.equals(`2`)?``:`2`)}"
-                                android:text="@string/b30402" />
+                                android:orientation="vertical"
+                                android:tag="0">
 
-                            <CheckBox
-                                android:id="@+id/b30403"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30403.equals(`3`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30403(form.b30403.equals(`3`)?``:`3`)}"
-                                android:text="@string/b30403" />
+                                <CheckBox
+                                    android:id="@+id/b30501"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30501.equals(`1`)}"
+                                    android:onClick="@{()->form.setB30501(form.b30501.equals(`1`)?``:`1`)}"
 
-                            <CheckBox
-                                android:id="@+id/b30404"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30404.equals(`4`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30404(form.b30404.equals(`4`)?``:`4`)}"
-                                android:text="@string/b30404" />
+                                    android:text="@string/b30501" />
 
-                            <CheckBox
-                                android:id="@+id/b30405"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30405.equals(`5`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30405(form.b30405.equals(`5`)?``:`5`)}"
-                                android:text="@string/b30405" />
+                                <CheckBox
+                                    android:id="@+id/b30502"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30502.equals(`2`)}"
+                                    android:onClick="@{()->form.setB30502(form.b30502.equals(`2`)?``:`2`)}"
 
-                            <CheckBox
-                                android:id="@+id/b30406"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30406.equals(`6`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30406(form.b30406.equals(`6`)?``:`6`)}"
-                                android:text="@string/b30406" />
+                                    android:text="@string/b30502" />
 
-                            <CheckBox
-                                android:id="@+id/b30407"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30407.equals(`7`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30407(form.b30407.equals(`7`)?``:`7`)}"
-                                android:text="@string/b30407" />
+                                <CheckBox
+                                    android:id="@+id/b30503"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30503.equals(`3`)}"
+                                    android:onClick="@{()->form.setB30503(form.b30503.equals(`3`)?``:`3`)}"
 
-                            <CheckBox
-                                android:id="@+id/b30408"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30408.equals(`8`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30408(form.b30408.equals(`8`)?``:`8`)}"
-                                android:text="@string/b30408" />
+                                    android:text="@string/b30503" />
 
-                            <CheckBox
-                                android:id="@+id/b30409"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30409.equals(`9`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30409(form.b30409.equals(`9`)?``:`9`)}"
-                                android:text="@string/b30409" />
+                                <CheckBox
+                                    android:id="@+id/b30504"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30504.equals(`4`)}"
+                                    android:onClick="@{()->form.setB30504(form.b30504.equals(`4`)?``:`4`)}"
 
-                            <CheckBox
-                                android:id="@+id/b30410"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30410.equals(`10`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30410(form.b30410.equals(`10`)?``:`10`)}"
-                                android:text="@string/b30410" />
+                                    android:text="@string/b30504" />
 
-                            <CheckBox
-                                android:id="@+id/b30411"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30411.equals(`11`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30411(form.b30411.equals(`11`)?``:`11`)}"
-                                android:text="@string/b30411" />
+                                <CheckBox
+                                    android:id="@+id/b30505"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30505.equals(`5`)}"
+                                    android:onClick="@{()->form.setB30505(form.b30505.equals(`5`)?``:`5`)}"
 
-                            <CheckBox
-                                android:id="@+id/b30497"
-                                style="@style/dont_know"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30497(form.b30497.equals(`97`)?``:`97`)}"
+                                    android:text="@string/b30505" />
 
-                                android:text="@string/b30497" />
+                                <CheckBox
+                                    android:id="@+id/b30506"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30506.equals(`6`)}"
+                                    android:onClick="@{()->form.setB30506(form.b30506.equals(`6`)?``:`6`)}"
 
-                            <CheckBox
-                                android:id="@+id/b30496"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30496.equals(`96`)}"
-                                android:enabled="@{!form.b30497.equals(`97`)}"
-                                android:onClick="@{()->form.setB30496(form.b30496.equals(`96`)?``:`96`)}"
-                                android:text="@string/b30496" />
+                                    android:text="@string/b30506" />
 
-                            <EditText
-                                android:id="@+id/b30496x"
-                                style="@style/Theme.AppStructure.EditTextStyle"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:digits="@string/digits_all"
-                                android:hint="@{@string/b30496}"
-                                android:inputType="text"
-                                android:maxLength="250"
-                                android:tag="b30496"
-                                android:text="@={form.b30496x}"
-                                android:visibility="@{form.b30496.equals(`96`) ? View.VISIBLE : View.GONE}"
-                                tools:hint="@string/b30496"
-                                tools:ignore="Autofill" />
+                                <CheckBox
+                                    android:id="@+id/b30507"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30507.equals(`7`)}"
+                                    android:onClick="@{()->form.setB30507(form.b30507.equals(`7`)?``:`7`)}"
+
+                                    android:text="@string/b30507" />
+
+                                <CheckBox
+                                    android:id="@+id/b30508"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30508.equals(`8`)}"
+                                    android:onClick="@{()->form.setB30508(form.b30508.equals(`8`)?``:`8`)}"
+
+                                    android:text="@string/b30508" />
+
+                                <CheckBox
+                                    android:id="@+id/b30509"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30509.equals(`9`)}"
+                                    android:onClick="@{()->form.setB30509(form.b30509.equals(`9`)?``:`9`)}"
+
+                                    android:text="@string/b30509" />
+
+                                <CheckBox
+                                    android:id="@+id/b30510"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:checked="@{form.b30510.equals(`10`)}"
+                                    android:onClick="@{()->form.setB30510(form.b30510.equals(`10`)?``:`10`)}"
+
+                                    android:text="@string/b30510" />
+
+                                <CheckBox
+                                    android:id="@+id/b30596"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+
+                                    android:checked="@{form.b30596.equals(`96`)}"
+                                    android:onClick="@{()->form.setB30596(form.b30596.equals(`96`)?``:`96`)}"
+                                    android:text="@string/b30596" />
+
+                                <EditText
+                                    android:id="@+id/b30596x"
+                                    style="@style/Theme.AppStructure.EditTextStyle"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:digits="@string/digits_all"
+                                    android:hint="@{@string/b30596}"
+                                    android:inputType="text"
+                                    android:maxLength="250"
+                                    android:tag="b30596"
+                                    android:text="@={form.b30596x}"
+                                    android:visibility="@{form.b30596.equals(`96`) ? View.VISIBLE : View.GONE}"
+                                    tools:hint="@string/b30596"
+                                    tools:ignore="Autofill" />
+                            </LinearLayout>
                         </LinearLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
-
-                <!-- b305 CheckBox -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVb305"
-                    style="@style/cardView"
-                    android:visibility="@{form.b303.equals(`1`) ? View.VISIBLE : View.GONE}">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_b305" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/b305" />
-                        </LinearLayout>
-
-                        <LinearLayout
-                            android:id="@+id/b305check"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:tag="0">
-
-                            <CheckBox
-                                android:id="@+id/b30501"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30501.equals(`1`)}"
-                                android:onClick="@{()->form.setB30501(form.b30501.equals(`1`)?``:`1`)}"
-
-                                android:text="@string/b30501" />
-
-                            <CheckBox
-                                android:id="@+id/b30502"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30502.equals(`2`)}"
-                                android:onClick="@{()->form.setB30502(form.b30502.equals(`2`)?``:`2`)}"
-
-                                android:text="@string/b30502" />
-
-                            <CheckBox
-                                android:id="@+id/b30503"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30503.equals(`3`)}"
-                                android:onClick="@{()->form.setB30503(form.b30503.equals(`3`)?``:`3`)}"
-
-                                android:text="@string/b30503" />
-
-                            <CheckBox
-                                android:id="@+id/b30504"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30504.equals(`4`)}"
-                                android:onClick="@{()->form.setB30504(form.b30504.equals(`4`)?``:`4`)}"
-
-                                android:text="@string/b30504" />
-
-                            <CheckBox
-                                android:id="@+id/b30505"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30505.equals(`5`)}"
-                                android:onClick="@{()->form.setB30505(form.b30505.equals(`5`)?``:`5`)}"
-
-                                android:text="@string/b30505" />
-
-                            <CheckBox
-                                android:id="@+id/b30506"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30506.equals(`6`)}"
-                                android:onClick="@{()->form.setB30506(form.b30506.equals(`6`)?``:`6`)}"
-
-                                android:text="@string/b30506" />
-
-                            <CheckBox
-                                android:id="@+id/b30507"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30507.equals(`7`)}"
-                                android:onClick="@{()->form.setB30507(form.b30507.equals(`7`)?``:`7`)}"
-
-                                android:text="@string/b30507" />
-
-                            <CheckBox
-                                android:id="@+id/b30508"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30508.equals(`8`)}"
-                                android:onClick="@{()->form.setB30508(form.b30508.equals(`8`)?``:`8`)}"
-
-                                android:text="@string/b30508" />
-
-                            <CheckBox
-                                android:id="@+id/b30509"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30509.equals(`9`)}"
-                                android:onClick="@{()->form.setB30509(form.b30509.equals(`9`)?``:`9`)}"
-
-                                android:text="@string/b30509" />
-
-                            <CheckBox
-                                android:id="@+id/b30510"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:checked="@{form.b30510.equals(`10`)}"
-                                android:onClick="@{()->form.setB30510(form.b30510.equals(`10`)?``:`10`)}"
-
-                                android:text="@string/b30510" />
-
-                            <CheckBox
-                                android:id="@+id/b30596"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-
-                                android:checked="@{form.b30596.equals(`96`)}"
-                                android:onClick="@{()->form.setB30596(form.b30596.equals(`96`)?``:`96`)}"
-                                android:text="@string/b30596" />
-
-                            <EditText
-                                android:id="@+id/b30596x"
-                                style="@style/Theme.AppStructure.EditTextStyle"
-                                android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:digits="@string/digits_all"
-                                android:hint="@{@string/b30596}"
-                                android:inputType="text"
-                                android:maxLength="250"
-                                android:tag="b30596"
-                                android:text="@={form.b30596x}"
-                                android:visibility="@{form.b30596.equals(`96`) ? View.VISIBLE : View.GONE}"
-                                tools:hint="@string/b30596"
-                                tools:ignore="Autofill" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
 
                 <!-- b306 Radio -->
                 <androidx.cardview.widget.CardView

@@ -17,6 +17,7 @@ import edu.aku.omarshoaib.renew.activity.IdentificationAC;
 import edu.aku.omarshoaib.renew.database.AppDatabase;
 import edu.aku.omarshoaib.renew.databinding.ActivitySectionA1Binding;
 import edu.aku.omarshoaib.renew.global.AppConstants;
+import edu.aku.omarshoaib.renew.global.AppTextWatcher;
 import edu.aku.omarshoaib.renew.global.DateUtils;
 import edu.aku.omarshoaib.renew.global.MainApp;
 import edu.aku.omarshoaib.renew.model.FormKAP;
@@ -59,6 +60,12 @@ public class SectionA1 extends BaseActivity {
         if(MainApp.formKAP.getSA2() != null) {
             AppConstants.disableViews(activity, Arrays.asList(bi.a102, bi.a104, bi.a105, bi.a106));
         }
+        bi.a103y.addTextChangedListener(new AppTextWatcher(bi.a103y.getId(), (viewId, text) -> {
+            if(text.isEmpty() || Integer.parseInt(text) >= 18) {
+                bi.fldGrpCVa105.setVisibility(View.GONE);
+                sA1.setA105("");
+            } else bi.fldGrpCVa105.setVisibility(View.VISIBLE);
+        }));
     }
 
     private boolean formValidation() {
