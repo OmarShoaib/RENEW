@@ -104,9 +104,7 @@
                             android:hint="###"
                             android:inputType="textCapCharacters|textVisiblePassword"
                             android:maxLength="3"
-                            android:text="@={form.scrid}"
-                            app:mask="###"
-                            app:pattern="[0-9]{3}" />
+                            android:text="@={form.scrid}" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
