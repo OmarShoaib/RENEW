@@ -35,7 +35,13 @@ import edu.aku.omarshoaib.renew.model.Villages;
 
 @Database(entities = {User.class, Villages.class, Cluster.class, EntryLog.class,
         Form1.class, Form2.class}, version = 1, exportSchema = false)
-@TypeConverters({SyncModel.ResponseDate.DataConverter.class, Form1.SF1.DataConverter.class,
+@TypeConverters({SyncModel.ResponseDate.DataConverter.class,
+        Form1.SA.DataConverter.class, Form1.SA2.DataConverter.class,
+        Form1.SA3.DataConverter.class, Form1.SB1.DataConverter.class,
+        Form1.SB2.DataConverter.class, Form1.SB3.DataConverter.class,
+        Form1.SB4.DataConverter.class, Form1.SC.DataConverter.class,
+        Form1.SD.DataConverter.class, Form1.SE1.DataConverter.class,
+        Form1.SE2.DataConverter.class, Form1.SF1.DataConverter.class,
         Form2.SF2.DataConverter.class})
 public abstract class AppDatabase extends RoomDatabase {
 

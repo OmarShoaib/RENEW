@@ -93,6 +93,19 @@
             android:name=".activity.EndingAC"
             android:exported="false" />
 
+        <!-- SECTION ACTIVITIES -->
+        <activity android:name=".activity.sections.SectionA1" android:exported="false" />
+        <activity android:name=".activity.sections.SectionA2" android:exported="false" />
+        <activity android:name=".activity.sections.SectionA3" android:exported="false" />
+        <activity android:name=".activity.sections.SectionB1" android:exported="false" />
+        <activity android:name=".activity.sections.SectionB2" android:exported="false" />
+        <activity android:name=".activity.sections.SectionB3" android:exported="false" />
+        <activity android:name=".activity.sections.SectionB4" android:exported="false" />
+        <activity android:name=".activity.sections.SectionC1" android:exported="false" />
+        <activity android:name=".activity.sections.SectionD1" android:exported="false" />
+        <activity android:name=".activity.sections.SectionE1" android:exported="false" />
+        <activity android:name=".activity.sections.SectionE2" android:exported="false" />
+
         <!-- META DATA -->
         <meta-data
             android:name="YEK_REVRES"

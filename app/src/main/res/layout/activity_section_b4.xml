@@ -10,7 +10,7 @@
 						
 						<variable
 							name="form"
-							type="edu.aku.omarshoaib.renew.model.Form" />
+							type="edu.aku.omarshoaib.renew.model.Form1.SB4" />
 					</data>
 					
 					<LinearLayout

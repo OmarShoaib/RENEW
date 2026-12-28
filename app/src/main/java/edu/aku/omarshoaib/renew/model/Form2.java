@@ -120,7 +120,7 @@ public class Form2 extends FormBaseModel {
 
     public void setEndingDate(String endingDate) {
         this.endingDate = endingDate;
-    }private SF2 sF;
+    }
 
     public SF2 getSF2() {
         return sF2;

@@ -58,6 +58,8 @@ public class Form1 extends FormBaseModel {
 
     /*JSON OBJECTS*/
     private SA sA;
+    private SA2 sA2;
+    private SA3 sA3;
     private SB1 sB1;
     private SB2 sB2;
     private SB3 sB3;
@@ -73,6 +75,22 @@ public class Form1 extends FormBaseModel {
 
     public void setSA(SA sA) {
         this.sA = sA;
+    }
+
+    public SA2 getSA2() {
+        return sA2;
+    }
+
+    public void setSA2(SA2 sA2) {
+        this.sA2 = sA2;
+    }
+
+    public SA3 getSA3() {
+        return sA3;
+    }
+
+    public void setSA3(SA3 sA3) {
+        this.sA3 = sA3;
     }
 
     public SB1 getSB1() {
@@ -142,7 +160,6 @@ public class Form1 extends FormBaseModel {
     /**
      * Part 1: Identification and eligibility screening
      */
-
     public static class SA extends BaseObservable {
         private String a101 = _EMPTY_;
         private String a102 = _EMPTY_;
@@ -162,92 +179,6 @@ public class Form1 extends FormBaseModel {
         private String a115 = _EMPTY_;
         private String a116 = _EMPTY_;
         private String a117 = _EMPTY_;
-        private String a201 = _EMPTY_;
-        private String a202 = _EMPTY_;
-        private String a20296x = _EMPTY_;
-        private String a203 = _EMPTY_;
-        private String a20396x = _EMPTY_;
-        private String a204 = _EMPTY_;
-        private String a20496x = _EMPTY_;
-        private String a205 = _EMPTY_;
-        private String a20596x = _EMPTY_;
-        private String a206 = _EMPTY_;
-        private String a207 = _EMPTY_;
-        private String a20796x = _EMPTY_;
-        private String a208 = _EMPTY_;
-        private String a20896x = _EMPTY_;
-        private String a209 = _EMPTY_;
-        private String a20996x = _EMPTY_;
-        private String a210 = _EMPTY_;
-        private String a21096x = _EMPTY_;
-        private String a211 = _EMPTY_;
-        private String a212 = _EMPTY_;
-        private String a21301 = _EMPTY_;
-        private String a21302 = _EMPTY_;
-        private String a21303 = _EMPTY_;
-        private String a21397 = _EMPTY_;
-        private String a21396 = _EMPTY_;
-        private String a21396x = _EMPTY_;
-        private String a214a = _EMPTY_;
-        private String a214b = _EMPTY_;
-        private String a214c = _EMPTY_;
-        private String a214d = _EMPTY_;
-        private String a214e = _EMPTY_;
-        private String a214f = _EMPTY_;
-        private String a214g = _EMPTY_;
-        private String a214h = _EMPTY_;
-        private String a214i = _EMPTY_;
-        private String a214j = _EMPTY_;
-        private String a214k = _EMPTY_;
-        private String a214l = _EMPTY_;
-        private String a214m = _EMPTY_;
-        private String a214n = _EMPTY_;
-        private String a214o = _EMPTY_;
-        private String a214p = _EMPTY_;
-        private String a214q = _EMPTY_;
-        private String a214r = _EMPTY_;
-        private String a215 = _EMPTY_;
-        private String a21596x = _EMPTY_;
-        private String a216 = _EMPTY_;
-        private String a21696x = _EMPTY_;
-        private String a217 = _EMPTY_;
-        private String a217a = _EMPTY_;
-        private String a217b = _EMPTY_;
-        private String a217c = _EMPTY_;
-        private String a217d = _EMPTY_;
-        private String a217e = _EMPTY_;
-        private String a217f = _EMPTY_;
-        private String a217g = _EMPTY_;
-        private String a217h = _EMPTY_;
-        private String a217i = _EMPTY_;
-        private String a218 = _EMPTY_;
-        private String a219 = _EMPTY_;
-        private String a220a = _EMPTY_;
-        private String a220b = _EMPTY_;
-        private String a220c = _EMPTY_;
-        private String a220d = _EMPTY_;
-        private String a220e = _EMPTY_;
-        private String a220f = _EMPTY_;
-        private String a220g = _EMPTY_;
-        private String a221 = _EMPTY_;
-        private String a22196x = _EMPTY_;
-        private String a301d = _EMPTY_;
-        private String a301m = _EMPTY_;
-        private String a301y = _EMPTY_;
-        private String a302 = _EMPTY_;
-        private String a303 = _EMPTY_;
-        private String a30396x = _EMPTY_;
-        private String a304 = _EMPTY_;
-        private String a30496x = _EMPTY_;
-        private String a305 = _EMPTY_;
-        private String a306 = _EMPTY_;
-        private String a307 = _EMPTY_;
-        private String a308 = _EMPTY_;
-        private String a30896x = _EMPTY_;
-        private String a309 = _EMPTY_;
-        private String a310a = _EMPTY_;
-        private String a310b = _EMPTY_;
-        private String a310c = _EMPTY_;
 
         public static class DataConverter extends AppDatabase.BaseConverter<SA> {
             public DataConverter() {
@@ -324,6 +255,7 @@ public class Form1 extends FormBaseModel {
 
         public void setA104(String a104) {
             this.a104 = a104;
+            setA105(a104.equals("1") ? this.a105 : _EMPTY_);
             notifyPropertyChanged(BR.a104);
         }
 
@@ -334,6 +266,7 @@ public class Form1 extends FormBaseModel {
 
         public void setA105(String a105) {
             this.a105 = a105;
+            setA106(a105.equals("1") ? this.a106 : _EMPTY_);
             notifyPropertyChanged(BR.a105);
         }
 
@@ -344,6 +277,16 @@ public class Form1 extends FormBaseModel {
 
         public void setA106(String a106) {
             this.a106 = a106;
+            setA107(a106.equals("1") ? this.a107 : _EMPTY_);
+            setA108(a106.equals("1") ? this.a108 : _EMPTY_);
+            setA109(a106.equals("1") ? this.a109 : _EMPTY_);
+            setA110(a106.equals("1") ? this.a110 : _EMPTY_);
+            setA111(a106.equals("1") ? this.a111 : _EMPTY_);
+            setA112(a106.equals("1") ? this.a112 : _EMPTY_);
+            setA113(a106.equals("1") ? this.a113 : _EMPTY_);
+            setA115(a106.equals("1") ? this.a115 : _EMPTY_);
+            setA116(a106.equals("1") ? this.a116 : _EMPTY_);
+            setA117(a106.equals("1") ? this.a117 : _EMPTY_);
             notifyPropertyChanged(BR.a106);
         }
 
@@ -445,6 +388,99 @@ public class Form1 extends FormBaseModel {
         public void setA117(String a117) {
             this.a117 = a117;
             notifyPropertyChanged(BR.a117);
+        }
+    }
+
+    /**
+     * Part 1: Identification and eligibility screening
+     */
+    public static class SA2 extends BaseObservable {
+        private String a201 = _EMPTY_;
+        private String a202 = _EMPTY_;
+        private String a20296x = _EMPTY_;
+        private String a203 = _EMPTY_;
+        private String a20396x = _EMPTY_;
+        private String a204 = _EMPTY_;
+        private String a20496x = _EMPTY_;
+        private String a205 = _EMPTY_;
+        private String a20596x = _EMPTY_;
+        private String a206 = _EMPTY_;
+        private String a207 = _EMPTY_;
+        private String a20796x = _EMPTY_;
+        private String a208 = _EMPTY_;
+        private String a20896x = _EMPTY_;
+        private String a209 = _EMPTY_;
+        private String a20996x = _EMPTY_;
+        private String a210 = _EMPTY_;
+        private String a21096x = _EMPTY_;
+        private String a211 = _EMPTY_;
+        private String a212 = _EMPTY_;
+        private String a21301 = _EMPTY_;
+        private String a21302 = _EMPTY_;
+        private String a21303 = _EMPTY_;
+        private String a21397 = _EMPTY_;
+        private String a21396 = _EMPTY_;
+        private String a21396x = _EMPTY_;
+        private String a214a = _EMPTY_;
+        private String a214b = _EMPTY_;
+        private String a214c = _EMPTY_;
+        private String a214d = _EMPTY_;
+        private String a214e = _EMPTY_;
+        private String a214f = _EMPTY_;
+        private String a214g = _EMPTY_;
+        private String a214h = _EMPTY_;
+        private String a214i = _EMPTY_;
+        private String a214j = _EMPTY_;
+        private String a214k = _EMPTY_;
+        private String a214l = _EMPTY_;
+        private String a214m = _EMPTY_;
+        private String a214n = _EMPTY_;
+        private String a214o = _EMPTY_;
+        private String a214p = _EMPTY_;
+        private String a214q = _EMPTY_;
+        private String a214r = _EMPTY_;
+        private String a215 = _EMPTY_;
+        private String a21596x = _EMPTY_;
+        private String a216 = _EMPTY_;
+        private String a21696x = _EMPTY_;
+        private String a217 = _EMPTY_;
+        private String a217a = _EMPTY_;
+        private String a217b = _EMPTY_;
+        private String a217c = _EMPTY_;
+        private String a217d = _EMPTY_;
+        private String a217e = _EMPTY_;
+        private String a217f = _EMPTY_;
+        private String a217g = _EMPTY_;
+        private String a217h = _EMPTY_;
+        private String a217i = _EMPTY_;
+        private String a218 = _EMPTY_;
+        private String a219 = _EMPTY_;
+        private String a220a = _EMPTY_;
+        private String a220b = _EMPTY_;
+        private String a220c = _EMPTY_;
+        private String a220d = _EMPTY_;
+        private String a220e = _EMPTY_;
+        private String a220f = _EMPTY_;
+        private String a220g = _EMPTY_;
+        private String a221 = _EMPTY_;
+        private String a22196x = _EMPTY_;
+
+        public static class DataConverter extends AppDatabase.BaseConverter<SA2> {
+            public DataConverter() {
+                super(new TypeToken<SA2>() {
+                }.getType());
+            }
+        }
+
+        // Save section object as json object in db
+        public static int saveData(SA2 data) {
+            MainApp.form1.setSA2(data);
+            return AppDatabase.getDBInstance().form1Dao().update(MainApp.form1);
+        }
+
+        // Get section object by parsing json
+        public static SA2 getData() {
+            return MainApp.form1.getSA2();
         }
 
         @Bindable
@@ -622,6 +658,7 @@ public class Form1 extends FormBaseModel {
         public void setA210(String a210) {
             this.a210 = a210;
             setA21096x(a210.equals("96") ? this.a21096x : _EMPTY_);
+            setA211(a210.equals("5") ? _EMPTY_ : this.a211);
             notifyPropertyChanged(BR.a210);
         }
 
@@ -642,6 +679,7 @@ public class Form1 extends FormBaseModel {
 
         public void setA211(String a211) {
             this.a211 = a211;
+            setA212(a211.equals("1") ? this.a212 : _EMPTY_);
             notifyPropertyChanged(BR.a211);
         }
 
@@ -1061,6 +1099,13 @@ public class Form1 extends FormBaseModel {
 
         public void setA219(String a219) {
             this.a219 = a219;
+            setA220a(a219.equals("2") ? _EMPTY_ : this.a220a);
+            setA220b(a219.equals("2") ? _EMPTY_ : this.a220b);
+            setA220c(a219.equals("2") ? _EMPTY_ : this.a220c);
+            setA220d(a219.equals("2") ? _EMPTY_ : this.a220d);
+            setA220e(a219.equals("2") ? _EMPTY_ : this.a220e);
+            setA220f(a219.equals("2") ? _EMPTY_ : this.a220f);
+            setA220g(a219.equals("2") ? _EMPTY_ : this.a220g);
             notifyPropertyChanged(BR.a219);
         }
 
@@ -1154,6 +1199,47 @@ public class Form1 extends FormBaseModel {
             this.a22196x = a22196x;
             notifyPropertyChanged(BR.a22196x);
         }
+    }
+
+    /**
+     * Part 1: Identification and eligibility screening
+     */
+    public static class SA3 extends BaseObservable {
+        private String a301d = _EMPTY_;
+        private String a301m = _EMPTY_;
+        private String a301y = _EMPTY_;
+        private String a302 = _EMPTY_;
+        private String a303 = _EMPTY_;
+        private String a30396x = _EMPTY_;
+        private String a304 = _EMPTY_;
+        private String a30496x = _EMPTY_;
+        private String a305 = _EMPTY_;
+        private String a306 = _EMPTY_;
+        private String a307 = _EMPTY_;
+        private String a308 = _EMPTY_;
+        private String a30896x = _EMPTY_;
+        private String a309 = _EMPTY_;
+        private String a310a = _EMPTY_;
+        private String a310b = _EMPTY_;
+        private String a310c = _EMPTY_;
+
+        public static class DataConverter extends AppDatabase.BaseConverter<SA3> {
+            public DataConverter() {
+                super(new TypeToken<SA3>() {
+                }.getType());
+            }
+        }
+
+        // Save section object as json object in db
+        public static int saveData(SA3 data) {
+            MainApp.form1.setSA3(data);
+            return AppDatabase.getDBInstance().form1Dao().update(MainApp.form1);
+        }
+
+        // Get section object by parsing json
+        public static SA3 getData() {
+            return MainApp.form1.getSA3();
+        }
 
         @Bindable
         public String getA301d() {
@@ -1244,6 +1330,8 @@ public class Form1 extends FormBaseModel {
 
         public void setA305(String a305) {
             this.a305 = a305;
+            setA306(a305.equals("2") ? _EMPTY_ : this.a306);
+            setA307(a305.equals("2") ? _EMPTY_ : this.a307);
             notifyPropertyChanged(BR.a305);
         }
 
@@ -1390,6 +1478,10 @@ public class Form1 extends FormBaseModel {
 
         public void setB102(String b102) {
             this.b102 = b102;
+            setB102a01(b102.equals("2") ? _EMPTY_ : this.b102a01);
+            setB102a02(b102.equals("2") ? _EMPTY_ : this.b102a02);
+            setB102a03(b102.equals("2") ? _EMPTY_ : this.b102a03);
+            setB102a96(b102.equals("2") ? _EMPTY_ : this.b102a96);
             notifyPropertyChanged(BR.b102);
         }
 
@@ -1461,6 +1553,7 @@ public class Form1 extends FormBaseModel {
 
         public void setB104(String b104) {
             this.b104 = b104;
+            setB105(b104.equals("2") ? _EMPTY_ : this.b105);
             notifyPropertyChanged(BR.b104);
         }
 
@@ -1660,6 +1753,10 @@ public class Form1 extends FormBaseModel {
 
         public void setB206(String b206) {
             this.b206 = b206;
+            setB206a01(b206.equals("2") ? _EMPTY_ : this.b206a01);
+            setB206a02(b206.equals("2") ? _EMPTY_ : this.b206a02);
+            setB206a96(b206.equals("2") ? _EMPTY_ : this.b206a96);
+            setB206b(b206.equals("2") ? _EMPTY_ : this.b206b);
             notifyPropertyChanged(BR.b206);
         }
 
@@ -2368,6 +2465,17 @@ public class Form1 extends FormBaseModel {
 
         public void setB303b(String b303b) {
             this.b303b = b303b;
+            setB304b01(b303b.equals("2") ? _EMPTY_ : this.b304b01);
+            setB304b02(b303b.equals("2") ? _EMPTY_ : this.b304b02);
+            setB304b03(b303b.equals("2") ? _EMPTY_ : this.b304b03);
+            setB304b04(b303b.equals("2") ? _EMPTY_ : this.b304b04);
+            setB304b05(b303b.equals("2") ? _EMPTY_ : this.b304b05);
+            setB304b06(b303b.equals("2") ? _EMPTY_ : this.b304b06);
+            setB304b07(b303b.equals("2") ? _EMPTY_ : this.b304b07);
+            setB304b08(b303b.equals("2") ? _EMPTY_ : this.b304b08);
+            setB304b09(b303b.equals("2") ? _EMPTY_ : this.b304b09);
+            setB304b10(b303b.equals("2") ? _EMPTY_ : this.b304b10);
+            setB304b96(b303b.equals("2") ? _EMPTY_ : this.b304b96);
             notifyPropertyChanged(BR.b303b);
         }
 
@@ -3290,6 +3398,7 @@ public class Form1 extends FormBaseModel {
         private String c106 = _EMPTY_;
         private String c10696x = _EMPTY_;
         private String c107 = _EMPTY_;
+        private String c10796 = _EMPTY_;
         private String c10796x = _EMPTY_;
         private String c108 = _EMPTY_;
         private String c10901 = _EMPTY_;
@@ -3557,8 +3666,19 @@ public class Form1 extends FormBaseModel {
 
         public void setC107(String c107) {
             this.c107 = c107;
-            setC10796x(c107.equals("96") ? this.c10796x : _EMPTY_);
+            setC10796(c107.equals("96") ? this.c10796 : _EMPTY_);
             notifyPropertyChanged(BR.c107);
+        }
+
+        @Bindable
+        public String getC10796() {
+            return c10796;
+        }
+
+        public void setC10796(String c10796) {
+            this.c10796 = c10796;
+            setC10796x(c10796.equals("96") ? this.c10796x : _EMPTY_);
+            notifyPropertyChanged(BR.c10796);
         }
 
         @Bindable
@@ -5379,6 +5499,14 @@ public class Form1 extends FormBaseModel {
 
     public void setSF(SF1 sF) {
         this.sF1 = sF;
+    }
+
+    public SF1 getSF1() {
+        return sF1;
+    }
+
+    public void setSF1(SF1 sF1) {
+        this.sF1 = sF1;
     }
 
     /**
