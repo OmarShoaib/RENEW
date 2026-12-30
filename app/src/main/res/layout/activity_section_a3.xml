@@ -78,92 +78,76 @@
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:baselineAligned="false"
                             android:orientation="horizontal">
 
-                            <LinearLayout
+                            <TextView
+                                style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_height="wrap_content"
+                                android:layout_height="match_parent"
                                 android:layout_weight="1"
-                                android:orientation="vertical">
+                                android:text="@string/a301d" />
 
-                                <TextView
-                                    style="@style/sub_labels"
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:text="@string/a301d" />
-
-                                <com.edittextpicker.aliazaz.EditTextPicker
-                                    android:id="@+id/a301d"
-                                    style="@style/Theme.AppStructure.EditTextStyle"
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:digits="@string/digits_number"
-                                    android:gravity="center"
-                                    android:hint="##"
-                                    android:inputType="number"
-                                    android:maxLength="2"
-                                    android:text="@={form.a301d}"
-                                    app:maxValue="31"
-                                    app:minValue="1"
-                                    app:type="range" />
-                            </LinearLayout>
-
-                            <LinearLayout
+                            <com.edittextpicker.aliazaz.EditTextPicker
+                                android:id="@+id/a301d"
+                                style="@style/Theme.AppStructure.EditTextStyle"
                                 android:layout_width="0dp"
-                                android:layout_height="wrap_content"
+                                android:layout_height="match_parent"
                                 android:layout_weight="1"
-                                android:orientation="vertical">
+                                android:digits="@string/digits_number"
+                                android:gravity="center"
+                                android:hint="##"
+                                android:inputType="number"
+                                android:maxLength="2"
+                                android:text="@={form.a301d}"
+                                app:maxValue="31"
+                                app:minValue="1"
+                                app:type="range" />
 
-                                <TextView
-                                    style="@style/sub_labels"
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:text="@string/a301m" />
-
-                                <com.edittextpicker.aliazaz.EditTextPicker
-                                    android:id="@+id/a301m"
-                                    style="@style/Theme.AppStructure.EditTextStyle"
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:digits="@string/digits_number"
-                                    android:gravity="center"
-                                    android:hint="##"
-                                    android:inputType="number"
-                                    android:maxLength="2"
-                                    android:text="@={form.a301m}"
-                                    app:maxValue="12"
-                                    app:minValue="1"
-                                    app:type="range" />
-                            </LinearLayout>
-
-                            <LinearLayout
+                            <TextView
+                                style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_height="wrap_content"
+                                android:layout_height="match_parent"
                                 android:layout_weight="1"
-                                android:orientation="vertical">
+                                android:text="@string/a301m" />
 
-                                <TextView
-                                    style="@style/sub_labels"
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:text="@string/a301y" />
+                            <com.edittextpicker.aliazaz.EditTextPicker
+                                android:id="@+id/a301m"
+                                style="@style/Theme.AppStructure.EditTextStyle"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:digits="@string/digits_number"
+                                android:gravity="center"
+                                android:hint="##"
+                                android:inputType="number"
+                                android:maxLength="2"
+                                android:text="@={form.a301m}"
+                                app:maxValue="12"
+                                app:minValue="1"
+                                app:type="range" />
 
-                                <com.edittextpicker.aliazaz.EditTextPicker
-                                    android:id="@+id/a301y"
-                                    style="@style/Theme.AppStructure.EditTextStyle"
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:digits="@string/digits_number"
-                                    android:gravity="center"
-                                    android:hint="YYYY"
-                                    android:inputType="number"
-                                    android:maxLength="4"
-                                    android:text="@={form.a301y}"
-                                    app:maxValue="2026"
-                                    app:minValue="1920"
-                                    app:type="range" />
-                            </LinearLayout>
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:text="@string/a301y" />
+
+                            <com.edittextpicker.aliazaz.EditTextPicker
+                                android:id="@+id/a301y"
+                                style="@style/Theme.AppStructure.EditTextStyle"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:digits="@string/digits_number"
+                                android:gravity="center"
+                                android:hint="####"
+                                android:inputType="number"
+                                android:maxLength="4"
+                                android:text="@={form.a301y}"
+                                app:maxValue="2026"
+                                app:minValue="1920"
+                                app:type="range" />
                         </LinearLayout>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>

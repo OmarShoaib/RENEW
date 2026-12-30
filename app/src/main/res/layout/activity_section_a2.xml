@@ -208,6 +208,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="2"
                                 android:text="@string/a203t1" />
 
                             <RadioButton
@@ -230,6 +231,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="2"
                                 android:text="@string/a203t2" />
 
                             <RadioButton
@@ -252,6 +254,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="2"
                                 android:text="@string/a203t3" />
 
                             <RadioButton
@@ -383,6 +386,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="2"
                                 android:text="@string/a204t1" />
 
                             <RadioButton
@@ -413,6 +417,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="2"
                                 android:text="@string/a204t2" />
 
                             <RadioButton
@@ -451,6 +456,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="2"
                                 android:text="@string/a204t3" />
 
                             <RadioButton
@@ -559,13 +565,14 @@
                             android:id="@+id/a205"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            app:columnCount="2"
+                            app:columnCount="3"
                             android:orientation="vertical">
 
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="3"
                                 android:text="@string/a205t1" />
 
                             <RadioButton
@@ -612,6 +619,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="3"
                                 android:text="@string/a205t2" />
 
                             <RadioButton
@@ -682,6 +690,7 @@
                                 style="@style/sub_labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                app:layout_span="3"
                                 android:text="@string/a205t3" />
 
                             <RadioButton
