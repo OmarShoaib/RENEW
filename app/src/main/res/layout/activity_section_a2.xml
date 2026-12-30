@@ -2,7 +2,7 @@
 <layout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    tools:context=".activity.sections.SectionA2">
+    tools:context=".activity.sections.Section">
 
     <data>
 
@@ -54,29 +54,30 @@
                             style="@style/quesNum"
                             android:layout_width="wrap_content"
                             android:layout_height="match_parent"
-                            android:text="@string/Q_a201" />
+                            android:text="@string/Q_a201"  />
 
                         <TextView
                             style="@style/labels"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:text="@string/a201" />
+                            android:text="@string/a201"  />
 
                         <com.edittextpicker.aliazaz.EditTextPicker
                             style="@style/Theme.AppStructure.EditTextStyle"
+                            android:id="@+id/a201"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:digits="@string/digits_number"
-                            android:gravity="center"
                             android:hint="##"
                             android:inputType="number"
+                            android:digits="@string/digits_number"
+                            android:gravity="center"
                             android:maxLength="2"
-                            android:text="@={form.a201}"
                             app:maxValue="20"
                             app:minValue="2"
-                            app:type="range" />
+                            app:type="range"
+                            android:text="@={form.a201}" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
@@ -88,7 +89,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -99,23 +100,23 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a202" />
+                                android:text="@string/Q_a202"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a202" />
+                                android:text="@string/a202"  />
                         </LinearLayout>
 
                         <RadioGroup
-
+                            android:id="@+id/a202"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
 
                             <RadioButton
-
+                                android:id="@+id/a20201"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -124,7 +125,7 @@
                                 android:text="@string/a20201" />
 
                             <RadioButton
-
+                                android:id="@+id/a20202"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -133,34 +134,33 @@
                                 android:text="@string/a20202" />
 
                             <RadioButton
-
-                                style="@style/dont_know"
+                                android:id="@+id/a20203"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
                                 android:checked="@{form.a202.equals(`98`)}"
-                                android:onClick="@{()->form.setA202(`98`)}"
+                                android:onClick="@{()->form.setA202(`98`)}" style="@style/dont_know"
                                 android:text="@string/a20203" />
 
                             <RadioButton
-
+                                android:id="@+id/a20296"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
                                 android:checked="@{form.a202.equals(`96`)}"
                                 android:onClick="@{()->form.setA202(`96`)}"
-                                android:text="@string/a20296" />
+                                android:text="@string/a20296"  />
                         </RadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a20296x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a20296"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a20296"
                             android:text="@={form.a20296x}"
                             android:visibility="@{form.a202.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -177,7 +177,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -188,21 +188,21 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a203" />
+                                android:text="@string/Q_a203"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a203" />
+                                android:text="@string/a203"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a203"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <TextView
                                 style="@style/sub_labels"
@@ -211,7 +211,7 @@
                                 android:text="@string/a203t1" />
 
                             <RadioButton
-
+                                android:id="@+id/a20301"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`1`)}"
@@ -219,7 +219,7 @@
                                 android:text="@string/a20301" />
 
                             <RadioButton
-
+                                android:id="@+id/a20302"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`2`)}"
@@ -233,7 +233,7 @@
                                 android:text="@string/a203t2" />
 
                             <RadioButton
-
+                                android:id="@+id/a20303"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`3`)}"
@@ -241,7 +241,7 @@
                                 android:text="@string/a20303" />
 
                             <RadioButton
-
+                                android:id="@+id/a20304"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`4`)}"
@@ -255,7 +255,7 @@
                                 android:text="@string/a203t3" />
 
                             <RadioButton
-
+                                android:id="@+id/a20305"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`5`)}"
@@ -263,7 +263,7 @@
                                 android:text="@string/a20305" />
 
                             <RadioButton
-
+                                android:id="@+id/a20306"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`6`)}"
@@ -271,7 +271,7 @@
                                 android:text="@string/a20306" />
 
                             <RadioButton
-
+                                android:id="@+id/a20307"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`7`)}"
@@ -279,7 +279,7 @@
                                 android:text="@string/a20307" />
 
                             <RadioButton
-
+                                android:id="@+id/a20308"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`8`)}"
@@ -287,7 +287,7 @@
                                 android:text="@string/a20308" />
 
                             <RadioButton
-
+                                android:id="@+id/a20309"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`9`)}"
@@ -295,7 +295,7 @@
                                 android:text="@string/a20309" />
 
                             <RadioButton
-
+                                android:id="@+id/a20310"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`10`)}"
@@ -303,7 +303,7 @@
                                 android:text="@string/a20310" />
 
                             <RadioButton
-
+                                android:id="@+id/a20311"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`11`)}"
@@ -311,7 +311,7 @@
                                 android:text="@string/a20311" />
 
                             <RadioButton
-
+                                android:id="@+id/a20312"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`12`)}"
@@ -319,23 +319,23 @@
                                 android:text="@string/a20312" />
 
                             <RadioButton
-
+                                android:id="@+id/a20396"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a203.equals(`96`)}"
                                 android:onClick="@{()->form.setA203(`96`)}"
-                                android:text="@string/a20396" />
+                                android:text="@string/a20396"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a20396x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a20396"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a20396"
                             android:text="@={form.a20396x}"
                             android:visibility="@{form.a203.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -352,7 +352,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -363,21 +363,21 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a204" />
+                                android:text="@string/Q_a204"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a204" />
+                                android:text="@string/a204"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a204"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <TextView
                                 style="@style/sub_labels"
@@ -386,7 +386,7 @@
                                 android:text="@string/a204t1" />
 
                             <RadioButton
-
+                                android:id="@+id/a20401"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`1`)}"
@@ -394,7 +394,7 @@
                                 android:text="@string/a20401" />
 
                             <RadioButton
-
+                                android:id="@+id/a20402"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`2`)}"
@@ -402,7 +402,7 @@
                                 android:text="@string/a20402" />
 
                             <RadioButton
-
+                                android:id="@+id/a20403"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`3`)}"
@@ -416,7 +416,7 @@
                                 android:text="@string/a204t2" />
 
                             <RadioButton
-
+                                android:id="@+id/a20404"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`4`)}"
@@ -424,7 +424,7 @@
                                 android:text="@string/a20404" />
 
                             <RadioButton
-
+                                android:id="@+id/a20405"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`5`)}"
@@ -432,7 +432,7 @@
                                 android:text="@string/a20405" />
 
                             <RadioButton
-
+                                android:id="@+id/a20406"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`6`)}"
@@ -440,7 +440,7 @@
                                 android:text="@string/a20406" />
 
                             <RadioButton
-
+                                android:id="@+id/a20407"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`7`)}"
@@ -454,7 +454,7 @@
                                 android:text="@string/a204t3" />
 
                             <RadioButton
-
+                                android:id="@+id/a20408"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`8`)}"
@@ -462,7 +462,7 @@
                                 android:text="@string/a20408" />
 
                             <RadioButton
-
+                                android:id="@+id/a20409"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`9`)}"
@@ -470,7 +470,7 @@
                                 android:text="@string/a20409" />
 
                             <RadioButton
-
+                                android:id="@+id/a20410"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`10`)}"
@@ -478,7 +478,7 @@
                                 android:text="@string/a20410" />
 
                             <RadioButton
-
+                                android:id="@+id/a20411"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`11`)}"
@@ -486,7 +486,7 @@
                                 android:text="@string/a20411" />
 
                             <RadioButton
-
+                                android:id="@+id/a20412"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`12`)}"
@@ -494,7 +494,7 @@
                                 android:text="@string/a20412" />
 
                             <RadioButton
-
+                                android:id="@+id/a20413"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`13`)}"
@@ -502,23 +502,23 @@
                                 android:text="@string/a20413" />
 
                             <RadioButton
-
+                                android:id="@+id/a20496"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a204.equals(`96`)}"
                                 android:onClick="@{()->form.setA204(`96`)}"
-                                android:text="@string/a20496" />
+                                android:text="@string/a20496"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a20496x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a20496"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a20496"
                             android:text="@={form.a20496x}"
                             android:visibility="@{form.a204.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -535,7 +535,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -546,21 +546,21 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a205" />
+                                android:text="@string/Q_a205"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a205" />
+                                android:text="@string/a205"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a205"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <TextView
                                 style="@style/sub_labels"
@@ -569,6 +569,7 @@
                                 android:text="@string/a205t1" />
 
                             <RadioButton
+                                android:id="@+id/a20501"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`1`)}"
@@ -576,7 +577,7 @@
                                 android:text="@string/a20501" />
 
                             <RadioButton
-
+                                android:id="@+id/a20502"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`2`)}"
@@ -584,7 +585,7 @@
                                 android:text="@string/a20502" />
 
                             <RadioButton
-
+                                android:id="@+id/a20503"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`3`)}"
@@ -592,7 +593,7 @@
                                 android:text="@string/a20503" />
 
                             <RadioButton
-
+                                android:id="@+id/a20504"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`4`)}"
@@ -600,7 +601,7 @@
                                 android:text="@string/a20504" />
 
                             <RadioButton
-
+                                android:id="@+id/a20505"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`5`)}"
@@ -614,7 +615,7 @@
                                 android:text="@string/a205t2" />
 
                             <RadioButton
-
+                                android:id="@+id/a20506"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`6`)}"
@@ -622,7 +623,7 @@
                                 android:text="@string/a20506" />
 
                             <RadioButton
-
+                                android:id="@+id/a20507"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`7`)}"
@@ -630,7 +631,7 @@
                                 android:text="@string/a20507" />
 
                             <RadioButton
-
+                                android:id="@+id/a20508"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`8`)}"
@@ -638,7 +639,7 @@
                                 android:text="@string/a20508" />
 
                             <RadioButton
-
+                                android:id="@+id/a20509"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`9`)}"
@@ -646,7 +647,7 @@
                                 android:text="@string/a20509" />
 
                             <RadioButton
-
+                                android:id="@+id/a20510"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`10`)}"
@@ -654,7 +655,7 @@
                                 android:text="@string/a20510" />
 
                             <RadioButton
-
+                                android:id="@+id/a20511"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`11`)}"
@@ -662,7 +663,7 @@
                                 android:text="@string/a20511" />
 
                             <RadioButton
-
+                                android:id="@+id/a20512"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`12`)}"
@@ -670,7 +671,7 @@
                                 android:text="@string/a20512" />
 
                             <RadioButton
-
+                                android:id="@+id/a20513"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`13`)}"
@@ -684,7 +685,7 @@
                                 android:text="@string/a205t3" />
 
                             <RadioButton
-
+                                android:id="@+id/a20514"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`14`)}"
@@ -692,7 +693,7 @@
                                 android:text="@string/a20514" />
 
                             <RadioButton
-
+                                android:id="@+id/a20515"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`15`)}"
@@ -700,7 +701,7 @@
                                 android:text="@string/a20515" />
 
                             <RadioButton
-
+                                android:id="@+id/a20516"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`16`)}"
@@ -708,7 +709,7 @@
                                 android:text="@string/a20516" />
 
                             <RadioButton
-
+                                android:id="@+id/a20517"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`17`)}"
@@ -716,7 +717,7 @@
                                 android:text="@string/a20517" />
 
                             <RadioButton
-
+                                android:id="@+id/a20518"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`18`)}"
@@ -724,7 +725,7 @@
                                 android:text="@string/a20518" />
 
                             <RadioButton
-
+                                android:id="@+id/a20519"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`19`)}"
@@ -732,7 +733,7 @@
                                 android:text="@string/a20519" />
 
                             <RadioButton
-
+                                android:id="@+id/a20520"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`20`)}"
@@ -740,7 +741,7 @@
                                 android:text="@string/a20520" />
 
                             <RadioButton
-
+                                android:id="@+id/a20521"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`21`)}"
@@ -748,23 +749,23 @@
                                 android:text="@string/a20521" />
 
                             <RadioButton
-
+                                android:id="@+id/a20596"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a205.equals(`96`)}"
                                 android:onClick="@{()->form.setA205(`96`)}"
-                                android:text="@string/a20596" />
+                                android:text="@string/a20596"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a20596x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a20596"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a20596"
                             android:text="@={form.a20596x}"
                             android:visibility="@{form.a205.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -787,29 +788,30 @@
                             style="@style/quesNum"
                             android:layout_width="wrap_content"
                             android:layout_height="match_parent"
-                            android:text="@string/Q_a206" />
+                            android:text="@string/Q_a206"  />
 
                         <TextView
                             style="@style/labels"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:text="@string/a206" />
+                            android:text="@string/a206"  />
 
                         <com.edittextpicker.aliazaz.EditTextPicker
                             style="@style/Theme.AppStructure.EditTextStyle"
+                            android:id="@+id/a206"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:digits="@string/digits_number"
-                            android:gravity="center"
                             android:hint="##"
                             android:inputType="number"
+                            android:digits="@string/digits_number"
+                            android:gravity="center"
                             android:maxLength="2"
-                            android:text="@={form.a206}"
                             app:maxValue="10"
                             app:minValue="1"
-                            app:type="range" />
+                            app:type="range"
+                            android:text="@={form.a206}" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
@@ -821,7 +823,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -832,24 +834,24 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a207" />
+                                android:text="@string/Q_a207"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a207" />
+                                android:text="@string/a207"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a207"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <RadioButton
-
+                                android:id="@+id/a20701"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`1`)}"
@@ -857,7 +859,7 @@
                                 android:text="@string/a20701" />
 
                             <RadioButton
-
+                                android:id="@+id/a20702"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`2`)}"
@@ -865,7 +867,7 @@
                                 android:text="@string/a20702" />
 
                             <RadioButton
-
+                                android:id="@+id/a20703"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`3`)}"
@@ -873,7 +875,7 @@
                                 android:text="@string/a20703" />
 
                             <RadioButton
-
+                                android:id="@+id/a20704"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`4`)}"
@@ -881,7 +883,7 @@
                                 android:text="@string/a20704" />
 
                             <RadioButton
-
+                                android:id="@+id/a20705"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`5`)}"
@@ -889,7 +891,7 @@
                                 android:text="@string/a20705" />
 
                             <RadioButton
-
+                                android:id="@+id/a20706"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`6`)}"
@@ -897,7 +899,7 @@
                                 android:text="@string/a20706" />
 
                             <RadioButton
-
+                                android:id="@+id/a20707"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`7`)}"
@@ -905,7 +907,7 @@
                                 android:text="@string/a20707" />
 
                             <RadioButton
-
+                                android:id="@+id/a20708"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`8`)}"
@@ -913,7 +915,7 @@
                                 android:text="@string/a20708" />
 
                             <RadioButton
-
+                                android:id="@+id/a20709"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`9`)}"
@@ -921,7 +923,7 @@
                                 android:text="@string/a20709" />
 
                             <RadioButton
-
+                                android:id="@+id/a20710"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`10`)}"
@@ -929,7 +931,7 @@
                                 android:text="@string/a20710" />
 
                             <RadioButton
-
+                                android:id="@+id/a20711"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`11`)}"
@@ -937,23 +939,23 @@
                                 android:text="@string/a20711" />
 
                             <RadioButton
-
+                                android:id="@+id/a20796"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a207.equals(`96`)}"
                                 android:onClick="@{()->form.setA207(`96`)}"
-                                android:text="@string/a20796" />
+                                android:text="@string/a20796"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a20796x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a20796"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a20796"
                             android:text="@={form.a20796x}"
                             android:visibility="@{form.a207.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -970,7 +972,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -981,24 +983,24 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a208" />
+                                android:text="@string/Q_a208"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a208" />
+                                android:text="@string/a208"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a208"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <RadioButton
-
+                                android:id="@+id/a20801"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`1`)}"
@@ -1006,7 +1008,7 @@
                                 android:text="@string/a20801" />
 
                             <RadioButton
-
+                                android:id="@+id/a20802"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`2`)}"
@@ -1014,7 +1016,7 @@
                                 android:text="@string/a20802" />
 
                             <RadioButton
-
+                                android:id="@+id/a20803"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`3`)}"
@@ -1022,7 +1024,7 @@
                                 android:text="@string/a20803" />
 
                             <RadioButton
-
+                                android:id="@+id/a20804"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`4`)}"
@@ -1030,7 +1032,7 @@
                                 android:text="@string/a20804" />
 
                             <RadioButton
-
+                                android:id="@+id/a20805"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`5`)}"
@@ -1038,7 +1040,7 @@
                                 android:text="@string/a20805" />
 
                             <RadioButton
-
+                                android:id="@+id/a20806"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`6`)}"
@@ -1046,7 +1048,7 @@
                                 android:text="@string/a20806" />
 
                             <RadioButton
-
+                                android:id="@+id/a20807"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`7`)}"
@@ -1054,7 +1056,7 @@
                                 android:text="@string/a20807" />
 
                             <RadioButton
-
+                                android:id="@+id/a20808"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`8`)}"
@@ -1062,7 +1064,7 @@
                                 android:text="@string/a20808" />
 
                             <RadioButton
-
+                                android:id="@+id/a20809"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`9`)}"
@@ -1070,7 +1072,7 @@
                                 android:text="@string/a20809" />
 
                             <RadioButton
-
+                                android:id="@+id/a20810"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`10`)}"
@@ -1078,23 +1080,23 @@
                                 android:text="@string/a20810" />
 
                             <RadioButton
-
+                                android:id="@+id/a20896"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a208.equals(`96`)}"
                                 android:onClick="@{()->form.setA208(`96`)}"
-                                android:text="@string/a20896" />
+                                android:text="@string/a20896"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a20896x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a20896"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a20896"
                             android:text="@={form.a20896x}"
                             android:visibility="@{form.a208.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -1111,7 +1113,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -1122,24 +1124,24 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a209" />
+                                android:text="@string/Q_a209"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a209" />
+                                android:text="@string/a209"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a209"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <RadioButton
-
+                                android:id="@+id/a20901"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`1`)}"
@@ -1147,7 +1149,7 @@
                                 android:text="@string/a20901" />
 
                             <RadioButton
-
+                                android:id="@+id/a20902"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`2`)}"
@@ -1155,7 +1157,7 @@
                                 android:text="@string/a20902" />
 
                             <RadioButton
-
+                                android:id="@+id/a20903"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`3`)}"
@@ -1163,7 +1165,7 @@
                                 android:text="@string/a20903" />
 
                             <RadioButton
-
+                                android:id="@+id/a20904"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`4`)}"
@@ -1171,7 +1173,7 @@
                                 android:text="@string/a20904" />
 
                             <RadioButton
-
+                                android:id="@+id/a20905"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`5`)}"
@@ -1179,7 +1181,7 @@
                                 android:text="@string/a20905" />
 
                             <RadioButton
-
+                                android:id="@+id/a20906"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`6`)}"
@@ -1187,7 +1189,7 @@
                                 android:text="@string/a20906" />
 
                             <RadioButton
-
+                                android:id="@+id/a20907"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`7`)}"
@@ -1195,23 +1197,23 @@
                                 android:text="@string/a20907" />
 
                             <RadioButton
-
+                                android:id="@+id/a20996"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a209.equals(`96`)}"
                                 android:onClick="@{()->form.setA209(`96`)}"
-                                android:text="@string/a20996" />
+                                android:text="@string/a20996"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a20996x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a20996"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a20996"
                             android:text="@={form.a20996x}"
                             android:visibility="@{form.a209.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -1228,7 +1230,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -1239,24 +1241,24 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a210" />
+                                android:text="@string/Q_a210"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a210" />
+                                android:text="@string/a210"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a210"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <RadioButton
-
+                                android:id="@+id/a21001"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a210.equals(`1`)}"
@@ -1264,7 +1266,7 @@
                                 android:text="@string/a21001" />
 
                             <RadioButton
-
+                                android:id="@+id/a21002"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a210.equals(`2`)}"
@@ -1272,7 +1274,7 @@
                                 android:text="@string/a21002" />
 
                             <RadioButton
-
+                                android:id="@+id/a21003"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a210.equals(`3`)}"
@@ -1280,7 +1282,7 @@
                                 android:text="@string/a21003" />
 
                             <RadioButton
-
+                                android:id="@+id/a21004"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a210.equals(`4`)}"
@@ -1288,7 +1290,7 @@
                                 android:text="@string/a21004" />
 
                             <RadioButton
-
+                                android:id="@+id/a21005"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a210.equals(`5`)}"
@@ -1296,23 +1298,23 @@
                                 android:text="@string/a21005" />
 
                             <RadioButton
-
+                                android:id="@+id/a21096"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a210.equals(`96`)}"
                                 android:onClick="@{()->form.setA210(`96`)}"
-                                android:text="@string/a21096" />
+                                android:text="@string/a21096"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a21096x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a21096"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a21096"
                             android:text="@={form.a21096x}"
                             android:visibility="@{form.a210.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -1324,13 +1326,12 @@
                 <!-- a211 Radio -->
                 <androidx.cardview.widget.CardView
                     android:id="@+id/fldGrpCVa211"
-                    style="@style/cardView"
-                    android:visibility="@{!form.a210.isEmpty() &amp;&amp; !form.a210.equals(`5`) ? View.VISIBLE : View.GONE}">
+                    style="@style/cardView">
 
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -1341,23 +1342,23 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a211" />
+                                android:text="@string/Q_a211"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a211" />
+                                android:text="@string/a211"  />
                         </LinearLayout>
 
                         <RadioGroup
-
+                            android:id="@+id/a211"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
 
                             <RadioButton
-
+                                android:id="@+id/a21101"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -1366,7 +1367,7 @@
                                 android:text="@string/a21101" />
 
                             <RadioButton
-
+                                android:id="@+id/a21102"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -1380,8 +1381,7 @@
                 <!-- a212 Input-Numeric -->
                 <androidx.cardview.widget.CardView
                     android:id="@+id/fldGrpCVa212"
-                    style="@style/cardView"
-                    android:visibility="@{form.a211.equals(`1`) ? View.VISIBLE : View.GONE}">
+                    style="@style/cardView">
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -1392,29 +1392,30 @@
                             style="@style/quesNum"
                             android:layout_width="wrap_content"
                             android:layout_height="match_parent"
-                            android:text="@string/Q_a212" />
+                            android:text="@string/Q_a212"  />
 
                         <TextView
                             style="@style/labels"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:text="@string/a212" />
+                            android:text="@string/a212"  />
 
                         <com.edittextpicker.aliazaz.EditTextPicker
                             style="@style/Theme.AppStructure.EditTextStyle"
+                            android:id="@+id/a212"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:digits="@string/digits_number"
-                            android:gravity="center"
                             android:hint="##"
                             android:inputType="number"
+                            android:digits="@string/digits_number"
+                            android:gravity="center"
                             android:maxLength="2"
-                            android:text="@={form.a212}"
                             app:maxValue="10"
                             app:minValue="1"
-                            app:type="range" />
+                            app:type="range"
+                            android:text="@={form.a212}" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
@@ -1426,7 +1427,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -1437,52 +1438,52 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a213" />
+                                android:text="@string/Q_a213"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a213" />
+                                android:text="@string/a213"  />
                         </LinearLayout>
 
                         <LinearLayout
-
+                            android:id="@+id/a213check"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="vertical"
                             android:tag="0">
 
                             <CheckBox
-
+                                android:id="@+id/a21301"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:checked="@{form.a21301.equals(`1`)}"
-                                android:enabled="@{!form.a21397.equals(`97`)}"
                                 android:onClick="@{()->form.setA21301(form.a21301.equals(`1`)?``:`1`)}"
+                                android:enabled="@{!form.a21397.equals(`97`)}"
                                 android:text="@string/a21301" />
 
                             <CheckBox
-
+                                android:id="@+id/a21302"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:checked="@{form.a21302.equals(`2`)}"
-                                android:enabled="@{!form.a21397.equals(`97`)}"
                                 android:onClick="@{()->form.setA21302(form.a21302.equals(`2`)?``:`2`)}"
+                                android:enabled="@{!form.a21397.equals(`97`)}"
                                 android:text="@string/a21302" />
 
                             <CheckBox
-
+                                android:id="@+id/a21303"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:checked="@{form.a21303.equals(`3`)}"
-                                android:enabled="@{!form.a21397.equals(`97`)}"
                                 android:onClick="@{()->form.setA21303(form.a21303.equals(`3`)?``:`3`)}"
+                                android:enabled="@{!form.a21397.equals(`97`)}"
                                 android:text="@string/a21303" />
 
                             <CheckBox
                                 style="@style/dont_know"
-
+                                android:id="@+id/a21397"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:checked="@{form.a21397.equals(`97`)}"
@@ -1491,22 +1492,23 @@
                                 android:text="@string/a21397" />
 
                             <CheckBox
-
+                                android:id="@+id/a21396"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:checked="@{form.a21396.equals(`96`)}"
                                 android:enabled="@{!form.a21397.equals(`97`)}"
+                                android:checked="@{form.a21396.equals(`96`)}"
                                 android:onClick="@{()->form.setA21396(form.a21396.equals(`96`)?``:`96`)}"
                                 android:text="@string/a21396" />
 
                             <EditText
                                 style="@style/Theme.AppStructure.EditTextStyle"
+                                android:id="@+id/a21396x"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:digits="@string/digits_all"
                                 android:hint="@string/a21396"
-                                android:inputType="text"
+                                android:digits="@string/digits_all"
                                 android:maxLength="250"
+                                android:inputType="text"
                                 android:tag="a21396"
                                 android:text="@={form.a21396x}"
                                 android:visibility="@{form.a21396.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -1516,14 +1518,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- a214 Title -->
-                <TextView
-                    style="@style/info"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/a214" />
-
-                <!-- a214a Radio -->
+                <!-- a214 Radio Matrix -->
                 <androidx.cardview.widget.CardView
                     android:id="@+id/fldGrpCVa214"
                     style="@style/cardView">
@@ -1551,8 +1546,9 @@
                                 android:text="@string/a214" />
                         </LinearLayout>
 
-                        <!-- a214a Radio -->
+                        <!-- a214a Row -->
                         <RadioGroup
+                            android:id="@+id/a214a"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1560,12 +1556,11 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214a" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -1574,7 +1569,6 @@
                                 android:text="@string/a214a01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -1583,8 +1577,9 @@
                                 android:text="@string/a214a02" />
                         </RadioGroup>
 
-                        <!-- a214b Radio -->
+                        <!-- a214b Row -->
                         <RadioGroup
+                            android:id="@+id/a214b"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1592,8 +1587,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214b" />
 
                             <RadioButton
@@ -1613,8 +1608,9 @@
                                 android:text="@string/a214b02" />
                         </RadioGroup>
 
-                        <!-- a214c Radio -->
+                        <!-- a214c Row -->
                         <RadioGroup
+                            android:id="@+id/a214c"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1622,8 +1618,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214c" />
 
                             <RadioButton
@@ -1643,8 +1639,9 @@
                                 android:text="@string/a214c02" />
                         </RadioGroup>
 
-                        <!-- a214d Radio -->
+                        <!-- a214d Row -->
                         <RadioGroup
+                            android:id="@+id/a214d"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1652,8 +1649,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214d" />
 
                             <RadioButton
@@ -1673,8 +1670,9 @@
                                 android:text="@string/a214d02" />
                         </RadioGroup>
 
-                        <!-- a214e Radio -->
+                        <!-- a214e Row -->
                         <RadioGroup
+                            android:id="@+id/a214e"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1682,8 +1680,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214e" />
 
                             <RadioButton
@@ -1703,8 +1701,9 @@
                                 android:text="@string/a214e02" />
                         </RadioGroup>
 
-                        <!-- a214f Radio -->
+                        <!-- a214f Row -->
                         <RadioGroup
+                            android:id="@+id/a214f"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1712,8 +1711,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214f" />
 
                             <RadioButton
@@ -1733,8 +1732,9 @@
                                 android:text="@string/a214f02" />
                         </RadioGroup>
 
-                        <!-- a214g Radio -->
+                        <!-- a214g Row -->
                         <RadioGroup
+                            android:id="@+id/a214g"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1742,8 +1742,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214g" />
 
                             <RadioButton
@@ -1763,8 +1763,9 @@
                                 android:text="@string/a214g02" />
                         </RadioGroup>
 
-                        <!-- a214h Radio -->
+                        <!-- a214h Row -->
                         <RadioGroup
+                            android:id="@+id/a214h"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1772,8 +1773,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214h" />
 
                             <RadioButton
@@ -1793,8 +1794,9 @@
                                 android:text="@string/a214h02" />
                         </RadioGroup>
 
-                        <!-- a214i Radio -->
+                        <!-- a214i Row -->
                         <RadioGroup
+                            android:id="@+id/a214i"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1802,8 +1804,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214i" />
 
                             <RadioButton
@@ -1823,8 +1825,9 @@
                                 android:text="@string/a214i02" />
                         </RadioGroup>
 
-                        <!-- a214j Radio -->
+                        <!-- a214j Row -->
                         <RadioGroup
+                            android:id="@+id/a214j"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1832,8 +1835,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214j" />
 
                             <RadioButton
@@ -1853,8 +1856,9 @@
                                 android:text="@string/a214j02" />
                         </RadioGroup>
 
-                        <!-- a214k Radio -->
+                        <!-- a214k Row -->
                         <RadioGroup
+                            android:id="@+id/a214k"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1862,8 +1866,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214k" />
 
                             <RadioButton
@@ -1883,8 +1887,9 @@
                                 android:text="@string/a214k02" />
                         </RadioGroup>
 
-                        <!-- a214l Radio -->
+                        <!-- a214l Row -->
                         <RadioGroup
+                            android:id="@+id/a214l"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1892,8 +1897,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214l" />
 
                             <RadioButton
@@ -1913,8 +1918,9 @@
                                 android:text="@string/a214l02" />
                         </RadioGroup>
 
-                        <!-- a214m Radio -->
+                        <!-- a214m Row -->
                         <RadioGroup
+                            android:id="@+id/a214m"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1922,8 +1928,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214m" />
 
                             <RadioButton
@@ -1943,8 +1949,9 @@
                                 android:text="@string/a214m02" />
                         </RadioGroup>
 
-                        <!-- a214n Radio -->
+                        <!-- a214n Row -->
                         <RadioGroup
+                            android:id="@+id/a214n"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1952,8 +1959,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214n" />
 
                             <RadioButton
@@ -1973,8 +1980,9 @@
                                 android:text="@string/a214n02" />
                         </RadioGroup>
 
-                        <!-- a214o Radio -->
+                        <!-- a214o Row -->
                         <RadioGroup
+                            android:id="@+id/a214o"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -1982,8 +1990,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214o" />
 
                             <RadioButton
@@ -2003,8 +2011,9 @@
                                 android:text="@string/a214o02" />
                         </RadioGroup>
 
-                        <!-- a214p Radio -->
+                        <!-- a214p Row -->
                         <RadioGroup
+                            android:id="@+id/a214p"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -2012,8 +2021,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214p" />
 
                             <RadioButton
@@ -2033,8 +2042,9 @@
                                 android:text="@string/a214p02" />
                         </RadioGroup>
 
-                        <!-- a214q Radio -->
+                        <!-- a214q Row -->
                         <RadioGroup
+                            android:id="@+id/a214q"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -2042,8 +2052,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214q" />
 
                             <RadioButton
@@ -2063,8 +2073,9 @@
                                 android:text="@string/a214q02" />
                         </RadioGroup>
 
-                        <!-- a214r Radio -->
+                        <!-- a214r Row -->
                         <RadioGroup
+                            android:id="@+id/a214r"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
@@ -2072,8 +2083,8 @@
                             <TextView
                                 style="@style/sub_labels"
                                 android:layout_width="0dp"
-                                android:layout_weight="2"
                                 android:layout_height="match_parent"
+                                android:layout_weight="2"
                                 android:text="@string/a214r" />
 
                             <RadioButton
@@ -2103,7 +2114,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -2114,24 +2125,24 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a215" />
+                                android:text="@string/Q_a215"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a215" />
+                                android:text="@string/a215"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a215"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <RadioButton
-
+                                android:id="@+id/a21501"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`1`)}"
@@ -2139,7 +2150,7 @@
                                 android:text="@string/a21501" />
 
                             <RadioButton
-
+                                android:id="@+id/a21502"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`2`)}"
@@ -2147,7 +2158,7 @@
                                 android:text="@string/a21502" />
 
                             <RadioButton
-
+                                android:id="@+id/a21503"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`3`)}"
@@ -2155,7 +2166,7 @@
                                 android:text="@string/a21503" />
 
                             <RadioButton
-
+                                android:id="@+id/a21504"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`4`)}"
@@ -2163,7 +2174,7 @@
                                 android:text="@string/a21504" />
 
                             <RadioButton
-
+                                android:id="@+id/a21505"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`5`)}"
@@ -2171,7 +2182,7 @@
                                 android:text="@string/a21505" />
 
                             <RadioButton
-
+                                android:id="@+id/a21506"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`6`)}"
@@ -2179,7 +2190,7 @@
                                 android:text="@string/a21506" />
 
                             <RadioButton
-
+                                android:id="@+id/a21507"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`7`)}"
@@ -2187,7 +2198,7 @@
                                 android:text="@string/a21507" />
 
                             <RadioButton
-
+                                android:id="@+id/a21508"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`8`)}"
@@ -2195,7 +2206,7 @@
                                 android:text="@string/a21508" />
 
                             <RadioButton
-
+                                android:id="@+id/a21509"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`9`)}"
@@ -2203,7 +2214,7 @@
                                 android:text="@string/a21509" />
 
                             <RadioButton
-
+                                android:id="@+id/a21510"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`10`)}"
@@ -2211,7 +2222,7 @@
                                 android:text="@string/a21510" />
 
                             <RadioButton
-
+                                android:id="@+id/a21511"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`11`)}"
@@ -2219,23 +2230,23 @@
                                 android:text="@string/a21511" />
 
                             <RadioButton
-
+                                android:id="@+id/a21596"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a215.equals(`96`)}"
                                 android:onClick="@{()->form.setA215(`96`)}"
-                                android:text="@string/a21596" />
+                                android:text="@string/a21596"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a21596x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a21596"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a21596"
                             android:text="@={form.a21596x}"
                             android:visibility="@{form.a215.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -2252,7 +2263,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -2263,23 +2274,23 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a216" />
+                                android:text="@string/Q_a216"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a216" />
+                                android:text="@string/a216"  />
                         </LinearLayout>
 
                         <RadioGroup
-
+                            android:id="@+id/a216"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
 
                             <RadioButton
-
+                                android:id="@+id/a21601"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2288,7 +2299,7 @@
                                 android:text="@string/a21601" />
 
                             <RadioButton
-
+                                android:id="@+id/a21602"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2297,7 +2308,7 @@
                                 android:text="@string/a21602" />
 
                             <RadioButton
-
+                                android:id="@+id/a21603"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2306,24 +2317,24 @@
                                 android:text="@string/a21603" />
 
                             <RadioButton
-
+                                android:id="@+id/a21696"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
                                 android:checked="@{form.a216.equals(`96`)}"
                                 android:onClick="@{()->form.setA216(`96`)}"
-                                android:text="@string/a21696" />
+                                android:text="@string/a21696"  />
                         </RadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a21696x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a21696"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a21696"
                             android:text="@={form.a21696x}"
                             android:visibility="@{form.a216.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -2332,33 +2343,9 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- a217 Radio -->
+                <!-- a217 Radio Matrix -->
                 <androidx.cardview.widget.CardView
                     android:id="@+id/fldGrpCVa217"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            style="@style/quesNum"
-                            android:layout_width="wrap_content"
-                            android:layout_height="match_parent"
-                            android:text="@string/Q_a217" />
-
-                        <TextView
-                            style="@style/labels"
-                            android:layout_width="match_parent"
-                            android:layout_height="match_parent"
-                            android:text="@string/a217" />
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
-
-                <!-- a217a Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217a"
                     style="@style/cardView">
 
                     <LinearLayout
@@ -2375,23 +2362,30 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a217a" />
+                                android:text="@string/Q_a217" />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a217a" />
+                                android:text="@string/a217" />
                         </LinearLayout>
 
+                        <!-- a217a Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217a"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
 
-                            <RadioButton
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217a" />
 
+                            <RadioButton
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2400,7 +2394,6 @@
                                 android:text="@string/a217a01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2408,45 +2401,22 @@
                                 android:onClick="@{()->form.setA217a(`2`)}"
                                 android:text="@string/a217a02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217b Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217b"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217b" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217b" />
-                        </LinearLayout>
-
+                        <!-- a217b Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217b"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217b" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2455,7 +2425,6 @@
                                 android:text="@string/a217b01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2463,45 +2432,22 @@
                                 android:onClick="@{()->form.setA217b(`2`)}"
                                 android:text="@string/a217b02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217c Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217c"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217c" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217c" />
-                        </LinearLayout>
-
+                        <!-- a217c Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217c"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217c" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2510,7 +2456,6 @@
                                 android:text="@string/a217c01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2518,45 +2463,22 @@
                                 android:onClick="@{()->form.setA217c(`2`)}"
                                 android:text="@string/a217c02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217d Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217d"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217d" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217d" />
-                        </LinearLayout>
-
+                        <!-- a217d Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217d"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217d" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2565,7 +2487,6 @@
                                 android:text="@string/a217d01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2573,45 +2494,22 @@
                                 android:onClick="@{()->form.setA217d(`2`)}"
                                 android:text="@string/a217d02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217e Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217e"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217e" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217e" />
-                        </LinearLayout>
-
+                        <!-- a217e Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217e"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217e" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2620,7 +2518,6 @@
                                 android:text="@string/a217e01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2628,45 +2525,22 @@
                                 android:onClick="@{()->form.setA217e(`2`)}"
                                 android:text="@string/a217e02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217f Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217f"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217f" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217f" />
-                        </LinearLayout>
-
+                        <!-- a217f Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217f"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217f" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2675,7 +2549,6 @@
                                 android:text="@string/a217f01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2683,45 +2556,22 @@
                                 android:onClick="@{()->form.setA217f(`2`)}"
                                 android:text="@string/a217f02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217g Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217g"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217g" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217g" />
-                        </LinearLayout>
-
+                        <!-- a217g Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217g"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217g" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2730,7 +2580,6 @@
                                 android:text="@string/a217g01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2738,45 +2587,22 @@
                                 android:onClick="@{()->form.setA217g(`2`)}"
                                 android:text="@string/a217g02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217h Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217h"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217h" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217h" />
-                        </LinearLayout>
-
+                        <!-- a217h Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217h"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217h" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2785,7 +2611,6 @@
                                 android:text="@string/a217h01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2793,45 +2618,22 @@
                                 android:onClick="@{()->form.setA217h(`2`)}"
                                 android:text="@string/a217h02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a217i Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa217i"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a217i" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a217i" />
-                        </LinearLayout>
-
+                        <!-- a217i Row -->
                         <RadioGroup
-
+                            android:id="@+id/a217i"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a217i" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2840,7 +2642,6 @@
                                 android:text="@string/a217i01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2859,7 +2660,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -2870,23 +2671,23 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a218" />
+                                android:text="@string/Q_a218"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a218" />
+                                android:text="@string/a218"  />
                         </LinearLayout>
 
                         <RadioGroup
-
+                            android:id="@+id/a218"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
 
                             <RadioButton
-
+                                android:id="@+id/a21801"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2895,7 +2696,7 @@
                                 android:text="@string/a21801" />
 
                             <RadioButton
-
+                                android:id="@+id/a21802"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2914,7 +2715,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -2925,23 +2726,23 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a219" />
+                                android:text="@string/Q_a219"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a219" />
+                                android:text="@string/a219"  />
                         </LinearLayout>
 
                         <RadioGroup
-
+                            android:id="@+id/a219"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
 
                             <RadioButton
-
+                                android:id="@+id/a21901"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2950,7 +2751,7 @@
                                 android:text="@string/a21901" />
 
                             <RadioButton
-
+                                android:id="@+id/a21902"
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -2961,24 +2762,9 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- a220 wrapper -->
-                <LinearLayout
-                    android:id="@+id/fldGrpLLa220"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:visibility="@{!form.a219.isEmpty() &amp;&amp; !form.a219.equals(`2`) ? View.VISIBLE : View.GONE}">
-
-                <!-- a220 Title -->
-                <TextView
-                    style="@style/info"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/a220" />
-
-                <!-- a220a Radio -->
+                <!-- a220 Radio Matrix -->
                 <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa220a"
+                    android:id="@+id/fldGrpCVa220"
                     style="@style/cardView">
 
                     <LinearLayout
@@ -2995,23 +2781,30 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a220a" />
+                                android:text="@string/Q_a220" />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a220a" />
+                                android:text="@string/a220" />
                         </LinearLayout>
 
+                        <!-- a220a Row -->
                         <RadioGroup
-
+                            android:id="@+id/a220a"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
 
-                            <RadioButton
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a220a" />
 
+                            <RadioButton
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3020,7 +2813,6 @@
                                 android:text="@string/a220a01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3028,45 +2820,22 @@
                                 android:onClick="@{()->form.setA220a(`2`)}"
                                 android:text="@string/a220a02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a220b Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa220b"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a220b" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a220b" />
-                        </LinearLayout>
-
+                        <!-- a220b Row -->
                         <RadioGroup
-
+                            android:id="@+id/a220b"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a220b" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3075,7 +2844,6 @@
                                 android:text="@string/a220b01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3083,45 +2851,22 @@
                                 android:onClick="@{()->form.setA220b(`2`)}"
                                 android:text="@string/a220b02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a220c Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa220c"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a220c" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a220c" />
-                        </LinearLayout>
-
+                        <!-- a220c Row -->
                         <RadioGroup
-
+                            android:id="@+id/a220c"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a220c" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3130,7 +2875,6 @@
                                 android:text="@string/a220c01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3138,45 +2882,22 @@
                                 android:onClick="@{()->form.setA220c(`2`)}"
                                 android:text="@string/a220c02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a220d Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa220d"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a220d" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a220d" />
-                        </LinearLayout>
-
+                        <!-- a220d Row -->
                         <RadioGroup
-
+                            android:id="@+id/a220d"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a220d" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3185,7 +2906,6 @@
                                 android:text="@string/a220d01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3193,45 +2913,22 @@
                                 android:onClick="@{()->form.setA220d(`2`)}"
                                 android:text="@string/a220d02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a220e Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa220e"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a220e" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a220e" />
-                        </LinearLayout>
-
+                        <!-- a220e Row -->
                         <RadioGroup
-
+                            android:id="@+id/a220e"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a220e" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3240,7 +2937,6 @@
                                 android:text="@string/a220e01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3248,45 +2944,22 @@
                                 android:onClick="@{()->form.setA220e(`2`)}"
                                 android:text="@string/a220e02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a220f Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa220f"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a220f" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a220f" />
-                        </LinearLayout>
-
+                        <!-- a220f Row -->
                         <RadioGroup
-
+                            android:id="@+id/a220f"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a220f" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3295,7 +2968,6 @@
                                 android:text="@string/a220f01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3303,45 +2975,22 @@
                                 android:onClick="@{()->form.setA220f(`2`)}"
                                 android:text="@string/a220f02" />
                         </RadioGroup>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <!-- a220g Radio -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/fldGrpCVa220g"
-                    style="@style/cardView">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                style="@style/quesNum"
-                                android:layout_width="wrap_content"
-                                android:layout_height="match_parent"
-                                android:text="@string/Q_a220g" />
-
-                            <TextView
-                                style="@style/labels"
-                                android:layout_width="match_parent"
-                                android:layout_height="match_parent"
-                                android:text="@string/a220g" />
-                        </LinearLayout>
-
+                        <!-- a220g Row -->
                         <RadioGroup
-
+                            android:id="@+id/a220g"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/sub_labels"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="2"
+                                android:text="@string/a220g" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3350,7 +2999,6 @@
                                 android:text="@string/a220g01" />
 
                             <RadioButton
-
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
                                 android:layout_weight="1"
@@ -3361,8 +3009,6 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                </LinearLayout>
-
                 <!-- a221 Radio -->
                 <androidx.cardview.widget.CardView
                     android:id="@+id/fldGrpCVa221"
@@ -3371,7 +3017,7 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical" >
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -3382,24 +3028,24 @@
                                 style="@style/quesNum"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent"
-                                android:text="@string/Q_a221" />
+                                android:text="@string/Q_a221"  />
 
                             <TextView
                                 style="@style/labels"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:text="@string/a221" />
+                                android:text="@string/a221"  />
                         </LinearLayout>
 
                         <edu.aku.omarshoaib.renew.global.views.AppRadioGroup
-
+                            android:id="@+id/a221"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            app:columnCount="2">
+                            app:columnCount="2"
+                            android:orientation="vertical">
 
                             <RadioButton
-
+                                android:id="@+id/a22101"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a221.equals(`1`)}"
@@ -3407,7 +3053,7 @@
                                 android:text="@string/a22101" />
 
                             <RadioButton
-
+                                android:id="@+id/a22102"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a221.equals(`2`)}"
@@ -3415,7 +3061,7 @@
                                 android:text="@string/a22102" />
 
                             <RadioButton
-
+                                android:id="@+id/a22103"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a221.equals(`3`)}"
@@ -3423,7 +3069,7 @@
                                 android:text="@string/a22103" />
 
                             <RadioButton
-
+                                android:id="@+id/a22104"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a221.equals(`4`)}"
@@ -3431,7 +3077,7 @@
                                 android:text="@string/a22104" />
 
                             <RadioButton
-
+                                android:id="@+id/a22105"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a221.equals(`5`)}"
@@ -3439,7 +3085,7 @@
                                 android:text="@string/a22105" />
 
                             <RadioButton
-
+                                android:id="@+id/a22106"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a221.equals(`6`)}"
@@ -3447,23 +3093,23 @@
                                 android:text="@string/a22106" />
 
                             <RadioButton
-
+                                android:id="@+id/a22196"
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
                                 android:checked="@{form.a221.equals(`96`)}"
                                 android:onClick="@{()->form.setA221(`96`)}"
-                                android:text="@string/a22196" />
+                                android:text="@string/a22196"  />
                         </edu.aku.omarshoaib.renew.global.views.AppRadioGroup>
 
                         <EditText
                             style="@style/Theme.AppStructure.EditTextStyle"
-
+                            android:id="@+id/a22196x"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:digits="@string/digits_all"
                             android:hint="@string/a22196"
-                            android:inputType="text"
+                            android:digits="@string/digits_all"
                             android:maxLength="250"
+                            android:inputType="text"
                             android:tag="a22196"
                             android:text="@={form.a22196x}"
                             android:visibility="@{form.a221.equals(`96`) ? View.VISIBLE : View.GONE}"
@@ -3474,7 +3120,7 @@
 
                 <!--EndButtons Layout-->
                 <edu.aku.omarshoaib.renew.global.views.AppEndButtons
-
+                    android:id="@+id/endButtonsLayout"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content" />
                 <!--EndButtons Layout-->
